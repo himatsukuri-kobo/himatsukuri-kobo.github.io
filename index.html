@@ -46,7 +46,7 @@
 
     <section class="strengths">
       <div class="wrap grid3">
-        <div class="strength"><span class="num">7<small>年</small></span><p>Web システムの開発経験（バックエンド・C# が中心）</p></div>
+        <div class="strength"><span class="num"><span data-years-since="2018-10">8</span><small>年</small></span><p>エンジニア歴（2018年10月から。Web システムの開発・バックエンド・C# が中心）</p></div>
         <div class="strength"><span class="num">AI</span><p>AI を使って速く作るので、小さな仕事も手ごろな価格で</p></div>
         <div class="strength"><span class="num">0<small>円</small></span><p>ご相談・お見積もりは無料。やり取りはチャットが中心</p></div>
       </div>
@@ -244,6 +244,15 @@
   </footer>
 
   <script>
+    // エンジニア歴: 開始年月から今日までの満年数（ページを開いた日で計算する）
+    document.querySelectorAll('[data-years-since]').forEach(el => {
+      const [y, m] = el.dataset.yearsSince.split('-').map(Number);
+      const now = new Date();
+      let years = now.getFullYear() - y;
+      if (now.getMonth() + 1 < m) years--;
+      el.textContent = String(years);
+    });
+
     // 作品の絞り込み（JavaScript がなくても全部表示される）
     const chips = document.querySelectorAll('.filters .chip');
     const works = document.querySelectorAll('.work');
