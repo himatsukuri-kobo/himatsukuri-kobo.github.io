@@ -3,328 +3,326 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ひまつくり工房｜業務の自動化を、メニューから選んで相談</title>
-  <meta name="description" content="スプレッドシートの自動化、小さな業務 Web ツール、AI・LINE を使った業務の自動化、iOS アプリの開発・リリース代行。料金を先に表示し、メニューから選んで相談できる個人の開発工房です。">
+  <title>ひまつくり工房｜業務の自動化と、小さなツール開発</title>
+  <meta name="description" content="スプレッドシートの自動化、予約・在庫などの業務 Web ツール、AI・LINE を使った業務の自動化、iOS アプリの開発・申請代行。小さなお店・会社の手作業を減らす仕組みを、個人で作っています。">
   <meta property="og:title" content="ひまつくり工房">
-  <meta property="og:description" content="業務の自動化を、メニューから選んで相談。料金は先に表示、返事は24時間以内。">
+  <meta property="og:description" content="業務の自動化と、小さなツール開発。相談・見積もりは無料、返事は24時間以内。">
   <meta property="og:image" content="https://himatsukuri-kobo.github.io/images/logo-512.png">
   <meta property="og:type" content="website">
-  <meta name="theme-color" content="#24272b">
+  <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="images/logo.svg" type="image/svg+xml">
-  <link rel="preload" href="fonts/zen-kaku-gothic-new-900-sub.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/noto-sans-jp-sub.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/schibsted-grotesk-sub.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
-  <a class="skip" href="#machine">メニューへ移動</a>
+  <a class="skip" href="#main">本文へ移動</a>
 
-  <!-- 看板（ヘッダー） -->
-  <header class="sign">
-    <a class="sign-brand" href="#top"><img src="images/logo.svg" alt="" width="30" height="30"><b>ひまつくり工房</b></a>
-    <nav class="sign-nav" aria-label="ページ内">
-      <a href="#works">作品</a>
-      <a href="#cost">毎月の費用</a>
-      <a href="#flow">ご利用方法</a>
-      <a href="#faq">よくある質問</a>
-    </nav>
-    <a class="sign-cta" href="#contact">相談する</a>
+  <header class="hd">
+    <div class="wrap hd-inner">
+      <a class="brand" href="#top"><img src="images/logo.svg" alt="" width="28" height="28"><span>ひまつくり工房</span></a>
+      <nav class="hd-nav" aria-label="ページ内">
+        <a href="#works">作品</a>
+        <a href="#service">料金</a>
+        <a href="#cost">毎月の費用</a>
+        <a href="#flow">進め方</a>
+        <a href="#faq">よくある質問</a>
+      </nav>
+      <a class="btn btn-dark btn-sm" href="#contact">無料で相談する</a>
+    </div>
   </header>
 
-  <main id="top">
-    <!-- 1. 食券機 -->
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <h1 id="hero-title" class="display"><span class="nw">業務の自動化を、</span><span class="nw">メニューから</span><span class="nw">選んで相談。</span></h1>
-        <p class="hero-lead">スプレッドシートの集計、予約・在庫の管理画面、AI での問い合わせ対応、LINE、iOS アプリ。料金は先に表示しています。</p>
-        <div class="howto">
-          <p class="howto-title">ご利用のしかた</p>
-          <ol>
-            <li><span class="howto-no">1</span>困っている作業に近いメニューを押す</li>
-            <li><span class="howto-no">2</span>下の取出口に、メニューと料金の券が出る</li>
-            <li><span class="howto-no">3</span>「この券で相談する」から送る（相談・見積もりは無料）</li>
-          </ol>
+  <main id="main">
+    <!-- 1. ヒーロー -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <h1 id="hero-title" class="h1"><span class="nw">業務の自動化と、</span><span class="nw">小さなツール開発。</span></h1>
+          <p class="hero-lead">スプレッドシートの集計、予約・在庫の管理画面、AI での問い合わせ対応、LINE、iOS アプリ。小さなお店・会社の手作業を減らす仕組みを、個人で作っています。</p>
+          <div class="hero-actions">
+            <a class="btn btn-accent" href="#contact">無料で相談する<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+            <a class="btn btn-line" href="#works">作品を見る</a>
+          </div>
+          <ul class="facts">
+            <li><b>無料</b>相談・お見積もり</li>
+            <li><b>24時間以内</b>のお返事</li>
+            <li><b>0円〜</b>毎月のサーバー費</li>
+          </ul>
+        </div>
+        <div class="stage" aria-hidden="true">
+          <div class="glow"></div>
+          <figure class="win win-a"><div class="win-bar"><i></i><i></i><i></i><span>予約管理ツール</span></div><img src="images/works/booking-manager.jpg" alt="" width="1200" height="750"></figure>
+          <figure class="win win-b"><div class="win-bar"><i></i><i></i><i></i><span>在庫・発注の管理ツール</span></div><img src="images/hero/inventory-kpi.jpg" alt="" width="1240" height="775"></figure>
+          <figure class="win win-c"><div class="win-bar"><i></i><i></i><i></i><span>問い合わせの分類（AI）</span></div><img src="images/hero/inquiry-result.jpg" alt="" width="1000" height="752"></figure>
         </div>
       </div>
+      <div class="wrap">
+        <ul class="tags" aria-label="できること">
+          <li>スプレッドシート・Excel の自動化</li><li>業務 Web ツール</li><li>AI 活用</li><li>LINE 連携</li><li>iOS アプリ</li><li>ChatGPT・Gemini・Claude</li>
+        </ul>
+      </div>
+    </section>
 
-      <div class="machine" id="machine">
-        <div class="machine-top">
-          <p class="machine-name"><img src="images/logo.svg" alt="" width="22" height="22">ひまつくり工房 自動化の券売機</p>
-          <div class="led" aria-label="お知らせ">
-            <p class="led-track"><span class="led-set"><span>ご相談・お見積もり 無料</span><span>お返事 24時間以内</span><span>毎月のサーバー費 0円〜</span><span>公開中の作品 9件</span><span>対応 平日夜・土日</span></span><span class="led-set" aria-hidden="true"><span>ご相談・お見積もり 無料</span><span>お返事 24時間以内</span><span>毎月のサーバー費 0円〜</span><span>公開中の作品 9件</span><span>対応 平日夜・土日</span></span></p>
-          </div>
+    <!-- 2. 作品 -->
+    <section id="works" class="works" aria-labelledby="works-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 id="works-title" class="h2">作品</h2>
+          <p class="sec-lead">実際のお店・会社を想定して作ったものです。9件のうち、ほとんどはブラウザで触れて、ソースコードも公開しています。</p>
         </div>
-        <div class="machine-panel">
-          <div class="keys">
-            <button type="button" class="key is-lit" style="--c:#c21d15;--fg:#ffffff" aria-pressed="false"
-              data-topic="AI 導入のスポット相談" data-name="AI 導入のスポット相談" data-price="60分 5,000円" data-menu="" data-works="0">
-              <span class="key-face"><span class="key-badge">おすすめ</span><span class="key-name"><span class="ph">AI</span> <span class="ph">導入の</span><span class="ph">スポット相談</span></span><span class="key-desc"><span class="ph">60分・</span><span class="ph">オンライン通話か</span><span class="ph">チャット。</span><span class="ph">ご依頼時は</span><span class="ph">相談料を</span><span class="ph">開発費から</span><span class="ph">差し引き。</span></span></span>
-              <span class="key-price"><span class="num">60分 5,000円</span></span>
-            </button>
-            <button type="button" class="key" style="--c:#17783f;--fg:#ffffff" aria-pressed="false"
-              data-topic="スプレッドシート・Excel の自動化" data-name="スプレッドシート・Excel の自動化" data-price="1万円〜" data-menu="sheet" data-works="3">
-              <span class="key-face"><span class="key-name"><span class="ph">スプレッドシート・</span><span class="ph">Excel</span> <span class="ph">の</span><span class="ph">自動化</span></span><span class="key-desc"><span class="ph">集計・</span><span class="ph">転記・</span><span class="ph">帳票</span><span class="ph">（PDF）・</span><span class="ph">定期メール・</span><span class="ph">フォームの</span><span class="ph">自動処理</span></span><span class="key-works">作品 3件</span></span>
-              <span class="key-price"><span class="num">1万円〜</span></span>
-            </button>
-            <button type="button" class="key" style="--c:#2563c9;--fg:#ffffff" aria-pressed="false"
-              data-topic="小さな業務 Web ツール" data-name="小さな業務 Web ツール" data-price="8万円〜" data-menu="web" data-works="2">
-              <span class="key-face"><span class="key-name"><span class="ph">小さな</span><span class="ph">業務</span> <span class="ph">Web</span> <span class="ph">ツール</span></span><span class="key-desc"><span class="ph">予約・</span><span class="ph">在庫・</span><span class="ph">申込み・</span><span class="ph">顧客の</span><span class="ph">管理画面。</span><span class="ph">スマホ対応・</span><span class="ph">ログイン付き</span></span><span class="key-works">作品 2件</span></span>
-              <span class="key-price"><span class="num">8万円〜</span></span>
-            </button>
-            <button type="button" class="key" style="--c:#6c3aa8;--fg:#ffffff" aria-pressed="false"
-              data-topic="AI を使った業務の自動化" data-name="AI を使った業務の自動化" data-price="3万円〜" data-menu="ai" data-works="3">
-              <span class="key-face"><span class="key-name"><span class="ph">AI</span> <span class="ph">を</span><span class="ph">使った</span><span class="ph">業務の</span><span class="ph">自動化</span></span><span class="key-desc"><span class="ph">問い合わせの</span><span class="ph">振り分け・</span><span class="ph">返信の</span><span class="ph">下書き・</span><span class="ph">社内マニュアルの</span><span class="ph"></span> <span class="ph">Q&amp;A</span></span><span class="key-works">作品 3件</span></span>
-              <span class="key-price"><span class="num">3万円〜</span></span>
-            </button>
-            <button type="button" class="key" style="--c:#ffd23a;--fg:#1b1b1b" aria-pressed="false"
-              data-topic="LINE 連携" data-name="LINE 連携" data-price="3万円〜" data-menu="line" data-works="1">
-              <span class="key-face"><span class="key-name"><span class="ph">LINE</span> <span class="ph">連携</span></span><span class="key-desc"><span class="ph">よく</span><span class="ph">ある</span><span class="ph">質問への</span><span class="ph">自動返信、</span><span class="ph">予約の</span><span class="ph">前日リマインド</span></span><span class="key-works">作品 1件</span></span>
-              <span class="key-price"><span class="num">3万円〜</span></span>
-            </button>
-            <button type="button" class="key" style="--c:#f07a1c;--fg:#1b1b1b" aria-pressed="false"
-              data-topic="iOS アプリの開発・リリース代行" data-name="iOS アプリの申請・審査対応の代行" data-price="3万円〜" data-menu="ios" data-works="0">
-              <span class="key-face"><span class="key-name"><span class="ph">iOS</span> <span class="ph">アプリの</span><span class="ph">申請・</span><span class="ph">審査対応の</span><span class="ph">代行</span></span><span class="key-desc"><span class="ph">App</span> <span class="ph">Store・</span><span class="ph">TestFlight</span> <span class="ph">への</span><span class="ph">申請と、</span><span class="ph">審査で</span><span class="ph">落ちた</span><span class="ph">ときの</span><span class="ph">対応</span></span></span>
-              <span class="key-price"><span class="num">3万円〜</span></span>
-            </button>
-            <button type="button" class="key" style="--c:#0d6f78;--fg:#ffffff" aria-pressed="false"
-              data-topic="iOS アプリの開発・リリース代行" data-name="iOS アプリの開発" data-price="10万円〜" data-menu="ios_dev" data-works="0">
-              <span class="key-face"><span class="key-name"><span class="ph">iOS</span> <span class="ph">アプリの</span><span class="ph">開発</span></span><span class="key-desc"><span class="ph">Swift</span> <span class="ph">/</span> <span class="ph">SwiftUI</span> <span class="ph">で</span><span class="ph">小さな</span><span class="ph">アプリを</span><span class="ph">作り、</span><span class="ph">申請まで</span><span class="ph">まとめて</span></span></span>
-              <span class="key-price"><span class="num">10万円〜</span></span>
-            </button>
-          </div>
-          <p class="machine-note">価格は最低限の目安です。内容をうかがってからお見積もりします。</p>
-        </div>
-        <div class="outlet">
-          <div class="coin">
-            <span class="coin-slot" aria-hidden="true"></span>
-            <p><b>相談・見積もり</b><span class="num">0<small>円</small></span></p>
-          </div>
-          <div class="outlet-main">
-          <p class="outlet-label">食券取出口</p>
-          <div class="outlet-slot">
-            <div class="ticket" id="ticket" hidden>
-              <p class="ticket-shop"><img src="images/logo.svg" alt="" width="16" height="16">ひまつくり工房 <span class="ticket-no">No.<b>0001</b></span></p>
-              <p class="ticket-name"></p>
-              <p class="ticket-price"></p>
-              <div class="ticket-actions">
-                <a class="ticket-go" href="#contact">この券で相談する</a>
-                <a class="ticket-works" href="#works">作品を見る</a>
-              </div>
+        <div class="chips" role="group" aria-label="種類で絞り込む"><button type="button" class="chip" data-filter="all" aria-pressed="true">すべて</button><button type="button" class="chip" data-filter="sheet" aria-pressed="false">スプレッドシート・Excel の自動化</button><button type="button" class="chip" data-filter="web" aria-pressed="false">小さな業務 Web ツール</button><button type="button" class="chip" data-filter="ai" aria-pressed="false">AI を使った業務の自動化</button><button type="button" class="chip" data-filter="line" aria-pressed="false">LINE 連携</button></div>
+        <div class="work-list">
+          <article class="work is-feature" id="w-worktree-kanban" data-menu="ai">
+            <a class="work-shot" href="#contact" tabindex="-1" aria-hidden="true">
+              <img src="images/works/worktree-kanban.jpg" alt="" loading="lazy" width="1200" height="750">
+            </a>
+            <div class="work-body">
+              <h3 class="work-title"><span class="ph">Worktree</span> <span class="ph">Kanban</span><span class="work-sub"><span class="ph">AI</span> <span class="ph">エージェントの</span><span class="ph">作業ボード</span></span></h3>
+              <p class="work-cat">AI を使った業務の自動化</p>
+              <p class="work-lead"><span class="ph">Claude</span> <span class="ph">Code</span> <span class="ph">や</span><span class="ph"></span> <span class="ph">Codex</span> <span class="ph">などの</span><span class="ph"></span> <span class="ph">AI</span> <span class="ph">に、</span><span class="ph">複数の</span><span class="ph">作業を</span><span class="ph">同時に</span><span class="ph">任せて、</span><span class="ph">カンバンボードで</span><span class="ph">進み具合を</span><span class="ph">見られる</span><span class="ph">デスクトップアプリ。</span><span class="ph">自分で</span><span class="ph">作り、</span><span class="ph">一般に</span><span class="ph">公開・</span><span class="ph">配布しています</span><span class="ph">（Mac</span> <span class="ph">/</span> <span class="ph">Windows</span> <span class="ph">/</span> <span class="ph">Linux）。</span></p><ul class="work-points"><li>1つの作業ごとに別の作業場所（git worktree）を作り、AI 同士がぶつからない</li><li>「Codex が作って Claude が見直す」などの流れを、言葉や図で組み立てられる</li><li>AI が使うコマンドの許可や、取り込む前の差分の確認は人が行う</li><li>Mac と Windows の間で、別の PC からボードを操作できる</li><li>画面は日本語・英語など5か国語に対応</li></ul>
+              <ul class="work-stack" aria-label="使った技術"><li>Electron</li><li>Node.js</li><li>JavaScript</li><li>Claude Code / Codex など10種のAI</li></ul><p class="work-note">個人で開発・公開しているアプリです。詳しくはご相談のときにご案内します。</p>
+              <div class="work-links"><a class="btn btn-light btn-sm" href="#contact">相談する<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></div>
             </div>
-            <p class="outlet-empty">ボタンを押すと、ここに券が出ます</p>
+          </article>
+          <article class="work" id="w-booking-manager" data-menu="web">
+            <a class="work-shot" href="demos/booking-manager/" tabindex="-1" aria-hidden="true">
+              <img src="images/works/booking-manager.jpg" alt="" loading="lazy" width="1200" height="750">
+            </a>
+            <div class="work-body">
+              <h3 class="work-title"><span class="ph">小さな</span><span class="ph">お店・</span><span class="ph">教室向け</span> <span class="ph">予約管理ツール</span></h3>
+              <p class="work-cat">小さな業務 Web ツール</p>
+              <p class="work-lead"><span class="ph">ヨガ教室・</span><span class="ph">美容室・</span><span class="ph">整体院の</span><span class="ph">3業種に</span><span class="ph">切り替えられる</span><span class="ph"></span> <span class="ph">Web</span> <span class="ph">予約。</span><span class="ph">担当の</span><span class="ph">指名・</span><span class="ph">クラスの</span><span class="ph">定員・</span><span class="ph">確認メールと</span><span class="ph">前日の</span><span class="ph">お知らせ・</span><span class="ph">お客さま自身の</span><span class="ph">変更キャンセル・</span><span class="ph">電話予約。</span></p>
+              <ul class="work-stack" aria-label="使った技術"><li>C#</li><li>ASP.NET Core</li><li>SQLite</li></ul>
+              <div class="work-links"><a class="btn btn-light btn-sm" href="demos/booking-manager/">デモを触る<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><a class="link-ext" href="https://github.com/himatsukuri-kobo/booking-manager" target="_blank" rel="noopener">ソースコード<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a></div>
+            </div>
+          </article>
+          <article class="work" id="w-inventory-manager" data-menu="web">
+            <a class="work-shot" href="demos/inventory-manager/" tabindex="-1" aria-hidden="true">
+              <img src="images/works/inventory-manager.jpg" alt="" loading="lazy" width="1200" height="750">
+            </a>
+            <div class="work-body">
+              <h3 class="work-title"><span class="ph">在庫・</span><span class="ph">発注の</span><span class="ph">管理ツール</span></h3>
+              <p class="work-cat">小さな業務 Web ツール</p>
+              <p class="work-lead"><span class="ph">在庫が</span><span class="ph">発注点を</span><span class="ph">下回ったら</span><span class="ph">知らせ、</span><span class="ph">仕入先ごとの</span><span class="ph">発注リストと</span><span class="ph">発注書を</span><span class="ph">作る、</span><span class="ph">お店の</span><span class="ph">PC・</span><span class="ph">タブレット向けの</span><span class="ph"></span> <span class="ph">Web</span> <span class="ph">ツール。</span></p>
+              <ul class="work-stack" aria-label="使った技術"><li>C#</li><li>Blazor</li><li>SQLite</li></ul>
+              <div class="work-links"><a class="btn btn-light btn-sm" href="demos/inventory-manager/">デモを触る<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><a class="link-ext" href="https://github.com/himatsukuri-kobo/inventory-manager" target="_blank" rel="noopener">ソースコード<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a></div>
+            </div>
+          </article>
+          <article class="work" id="w-gas-sales-report" data-menu="sheet">
+            <a class="work-shot" href="demos/gas-sales-report/" tabindex="-1" aria-hidden="true">
+              <img src="images/works/gas-sales-report.jpg" alt="" loading="lazy" width="1200" height="750">
+            </a>
+            <div class="work-body">
+              <h3 class="work-title"><span class="ph">売上日報の</span><span class="ph">週報</span> <span class="ph">自動作成</span></h3>
+              <p class="work-cat">スプレッドシート・Excel の自動化</p>
+              <p class="work-lead"><span class="ph">日報シートを</span><span class="ph">週ごとに</span><span class="ph">集計し、</span><span class="ph">PDF</span> <span class="ph">の</span><span class="ph">週報を</span><span class="ph">作って</span><span class="ph">毎週</span><span class="ph">月曜の</span><span class="ph">朝に</span><span class="ph">メールで</span><span class="ph">自動送信。</span></p>
+              <ul class="work-stack" aria-label="使った技術"><li>Google Apps Script</li><li>スプレッドシート</li></ul>
+              <div class="work-links"><a class="btn btn-light btn-sm" href="demos/gas-sales-report/">デモを触る<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><a class="link-ext" href="https://github.com/himatsukuri-kobo/gas-sales-report" target="_blank" rel="noopener">ソースコード<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a></div>
+            </div>
+          </article>
+          <article class="work" id="w-gas-invoice" data-menu="sheet">
+            <a class="work-shot" href="demos/gas-invoice/" tabindex="-1" aria-hidden="true">
+              <img src="images/works/gas-invoice.jpg" alt="" loading="lazy" width="1200" height="750">
+            </a>
+            <div class="work-body">
+              <h3 class="work-title"><span class="ph">見積書・</span><span class="ph">請求書の</span><span class="ph">自動作成</span></h3>
+              <p class="work-cat">スプレッドシート・Excel の自動化</p>
+              <p class="work-lead"><span class="ph">スプレッドシートの</span><span class="ph">一覧から、</span><span class="ph">インボイス制度の</span><span class="ph">記載事項を</span><span class="ph">満たした</span><span class="ph">見積書・</span><span class="ph">請求書の</span><span class="ph"></span> <span class="ph">PDF</span> <span class="ph">を</span><span class="ph">作り、</span><span class="ph">メールで</span><span class="ph">送る。</span></p>
+              <ul class="work-stack" aria-label="使った技術"><li>Google Apps Script</li><li>スプレッドシート</li></ul>
+              <div class="work-links"><a class="btn btn-light btn-sm" href="demos/gas-invoice/">デモを触る<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><a class="link-ext" href="https://github.com/himatsukuri-kobo/gas-invoice" target="_blank" rel="noopener">ソースコード<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a></div>
+            </div>
+          </article>
+          <article class="work is-more" id="w-gas-form-router" data-menu="sheet">
+            <a class="work-shot" href="demos/gas-form-router/" tabindex="-1" aria-hidden="true">
+              <img src="images/works/gas-form-router.jpg" alt="" loading="lazy" width="1200" height="750">
+            </a>
+            <div class="work-body">
+              <h3 class="work-title"><span class="ph">フォームの</span><span class="ph">自動仕分け・</span><span class="ph">通知</span></h3>
+              <p class="work-cat">スプレッドシート・Excel の自動化</p>
+              <p class="work-lead"><span class="ph">Google</span> <span class="ph">フォームの</span><span class="ph">回答を</span><span class="ph">整理・</span><span class="ph">仕分けし、</span><span class="ph">担当を</span><span class="ph">順番に</span><span class="ph">割り</span><span class="ph">振って</span><span class="ph"></span> <span class="ph">Slack・</span><span class="ph">Chatwork</span> <span class="ph">に</span><span class="ph">通知。</span><span class="ph">自動返信と</span><span class="ph">毎朝の</span><span class="ph">未対応まとめも。</span></p>
+              <ul class="work-stack" aria-label="使った技術"><li>Google Apps Script</li><li>Slack</li><li>Chatwork</li></ul>
+              <div class="work-links"><a class="btn btn-light btn-sm" href="demos/gas-form-router/">デモを触る<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><a class="link-ext" href="https://github.com/himatsukuri-kobo/gas-form-router" target="_blank" rel="noopener">ソースコード<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a></div>
+            </div>
+          </article>
+          <article class="work is-more" id="w-inquiry-assistant" data-menu="ai">
+            <a class="work-shot" href="demos/inquiry-assistant/" tabindex="-1" aria-hidden="true">
+              <img src="images/works/inquiry-assistant.jpg" alt="" loading="lazy" width="1200" height="750">
+            </a>
+            <div class="work-body">
+              <h3 class="work-title"><span class="ph">問い合わせの</span><span class="ph">分類・</span><span class="ph">返信の</span><span class="ph">下書き</span><span class="work-sub"><span class="ph">AI</span></span></h3>
+              <p class="work-cat">AI を使った業務の自動化</p>
+              <p class="work-lead"><span class="ph">問い合わせメールを</span><span class="ph">カテゴリと</span><span class="ph">緊急度に</span><span class="ph">振り分け、</span><span class="ph">返信の</span><span class="ph">下書きを</span><span class="ph">作成。</span><span class="ph">企業向けは</span><span class="ph"></span> <span class="ph">API、</span><span class="ph">個人向けは</span><span class="ph">お客さま自身の</span><span class="ph"></span> <span class="ph">Claude</span> <span class="ph">の</span><span class="ph">契約で</span><span class="ph">動く</span><span class="ph">コマンド版。</span></p>
+              <ul class="work-stack" aria-label="使った技術"><li>Python</li><li>Claude</li><li>Flask</li></ul>
+              <div class="work-links"><a class="btn btn-light btn-sm" href="demos/inquiry-assistant/">デモを触る<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><a class="link-ext" href="https://github.com/himatsukuri-kobo/inquiry-assistant" target="_blank" rel="noopener">ソースコード<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a></div>
+            </div>
+          </article>
+          <article class="work is-more" id="w-manual-qa" data-menu="ai">
+            <a class="work-shot" href="demos/manual-qa/" tabindex="-1" aria-hidden="true">
+              <img src="images/works/manual-qa.jpg" alt="" loading="lazy" width="1200" height="750">
+            </a>
+            <div class="work-body">
+              <h3 class="work-title"><span class="ph">社内マニュアル</span> <span class="ph">AI</span> <span class="ph">チャット</span></h3>
+              <p class="work-cat">AI を使った業務の自動化</p>
+              <p class="work-lead"><span class="ph">就業規則・</span><span class="ph">経費精算などの</span><span class="ph">社内資料を</span><span class="ph">読み込ませて、</span><span class="ph">出典つきで</span><span class="ph">答える</span><span class="ph"></span> <span class="ph">AI</span> <span class="ph">チャット。</span><span class="ph">資料に</span><span class="ph">ない</span><span class="ph">ことは</span><span class="ph">「書かれていません」と</span><span class="ph">答える。</span></p>
+              <ul class="work-stack" aria-label="使った技術"><li>Python</li><li>Claude</li><li>RAG</li></ul>
+              <div class="work-links"><a class="btn btn-light btn-sm" href="demos/manual-qa/">デモを触る<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><a class="link-ext" href="https://github.com/himatsukuri-kobo/manual-qa" target="_blank" rel="noopener">ソースコード<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a></div>
+            </div>
+          </article>
+          <article class="work is-more" id="w-line-assistant" data-menu="line">
+            <a class="work-shot" href="demos/line-assistant/" tabindex="-1" aria-hidden="true">
+              <img src="images/works/line-assistant.jpg" alt="" loading="lazy" width="1200" height="750">
+            </a>
+            <div class="work-body">
+              <h3 class="work-title"><span class="ph">LINE</span> <span class="ph">自動応答と</span><span class="ph">前日リマインド</span></h3>
+              <p class="work-cat">LINE 連携</p>
+              <p class="work-lead"><span class="ph">LINE</span> <span class="ph">公式アカウントで、</span><span class="ph">よく</span><span class="ph">ある</span><span class="ph">質問に</span><span class="ph">自動で</span><span class="ph">答え、</span><span class="ph">予約の</span><span class="ph">前日に</span><span class="ph">お知らせカードを</span><span class="ph">送る。</span><span class="ph">営業時間外の</span><span class="ph">案内も。</span></p>
+              <ul class="work-stack" aria-label="使った技術"><li>TypeScript</li><li>LINE Messaging API</li><li>Hono</li></ul>
+              <div class="work-links"><a class="btn btn-light btn-sm" href="demos/line-assistant/">デモを触る<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><a class="link-ext" href="https://github.com/himatsukuri-kobo/line-assistant" target="_blank" rel="noopener">ソースコード<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a></div>
+            </div>
+          </article>
+        </div>
+        <div class="more-wrap"><button type="button" class="btn btn-ghost-light more-btn" aria-expanded="false">すべての作品を見る（9件）</button></div>
+      </div>
+    </section>
+
+    <!-- 3. 料金 -->
+    <section id="service" class="service" aria-labelledby="service-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 id="service-title" class="h2">できることと料金</h2>
+          <p class="sec-lead">価格は最低限の目安です。内容をうかがってから、作るものの範囲・金額・納期をお見積もりします。</p>
+        </div>
+        <ul class="price-list">
+          <li class="pr">
+            <div class="pr-main"><h3><span class="ph">スプレッドシート・</span><span class="ph">Excel</span> <span class="ph">の</span><span class="ph">自動化</span></h3><p><span class="ph">集計・</span><span class="ph">転記・</span><span class="ph">帳票</span><span class="ph">（PDF）・</span><span class="ph">定期メール・</span><span class="ph">フォームの</span><span class="ph">自動処理</span></p></div>
+            <span class="pr-works">作品 3件</span>
+            <p class="pr-price">1万円〜</p>
+            <a class="pr-go" href="#contact" data-topic="スプレッドシート・Excel の自動化" aria-label="スプレッドシート・Excel の自動化について相談する">相談する<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          </li>
+          <li class="pr">
+            <div class="pr-main"><h3><span class="ph">小さな</span><span class="ph">業務</span> <span class="ph">Web</span> <span class="ph">ツール</span></h3><p><span class="ph">予約・</span><span class="ph">在庫・</span><span class="ph">申込み・</span><span class="ph">顧客の</span><span class="ph">管理画面。</span><span class="ph">スマホ対応・</span><span class="ph">ログイン付き</span></p></div>
+            <span class="pr-works">作品 2件</span>
+            <p class="pr-price">8万円〜</p>
+            <a class="pr-go" href="#contact" data-topic="小さな業務 Web ツール" aria-label="小さな業務 Web ツールについて相談する">相談する<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          </li>
+          <li class="pr">
+            <div class="pr-main"><h3><span class="ph">AI</span> <span class="ph">を</span><span class="ph">使った</span><span class="ph">業務の</span><span class="ph">自動化</span></h3><p><span class="ph">問い合わせの</span><span class="ph">振り分け・</span><span class="ph">返信の</span><span class="ph">下書き・</span><span class="ph">社内マニュアルの</span><span class="ph"></span> <span class="ph">Q&amp;A</span></p></div>
+            <span class="pr-works">作品 3件</span>
+            <p class="pr-price">3万円〜</p>
+            <a class="pr-go" href="#contact" data-topic="AI を使った業務の自動化" aria-label="AI を使った業務の自動化について相談する">相談する<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          </li>
+          <li class="pr">
+            <div class="pr-main"><h3><span class="ph">LINE</span> <span class="ph">連携</span></h3><p><span class="ph">よく</span><span class="ph">ある</span><span class="ph">質問への</span><span class="ph">自動返信、</span><span class="ph">予約の</span><span class="ph">前日リマインド</span></p></div>
+            <span class="pr-works">作品 1件</span>
+            <p class="pr-price">3万円〜</p>
+            <a class="pr-go" href="#contact" data-topic="LINE 連携" aria-label="LINE 連携について相談する">相談する<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          </li>
+          <li class="pr">
+            <div class="pr-main"><h3><span class="ph">iOS</span> <span class="ph">アプリの</span><span class="ph">申請・</span><span class="ph">審査対応の</span><span class="ph">代行</span></h3><p><span class="ph">App</span> <span class="ph">Store・</span><span class="ph">TestFlight</span> <span class="ph">への</span><span class="ph">申請と、</span><span class="ph">審査で</span><span class="ph">落ちた</span><span class="ph">ときの</span><span class="ph">対応</span></p></div>
+            <span class="pr-works is-none">ご相談ください</span>
+            <p class="pr-price">3万円〜</p>
+            <a class="pr-go" href="#contact" data-topic="iOS アプリの開発・リリース代行" aria-label="iOS アプリの申請・審査対応の代行について相談する">相談する<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          </li>
+          <li class="pr">
+            <div class="pr-main"><h3><span class="ph">iOS</span> <span class="ph">アプリの</span><span class="ph">開発</span></h3><p><span class="ph">Swift</span> <span class="ph">/</span> <span class="ph">SwiftUI</span> <span class="ph">で</span><span class="ph">小さな</span><span class="ph">アプリを</span><span class="ph">作り、</span><span class="ph">申請まで</span><span class="ph">まとめて</span></p></div>
+            <span class="pr-works is-none">ご相談ください</span>
+            <p class="pr-price">10万円〜</p>
+            <a class="pr-go" href="#contact" data-topic="iOS アプリの開発・リリース代行" aria-label="iOS アプリの開発について相談する">相談する<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          </li>
+        </ul>
+        <div class="consult">
+          <div class="consult-main">
+            <h3>AI 導入のスポット相談</h3>
+            <p class="consult-for">エンジニアではないけれど、AI を使って仕事の仕組みを入れたい方に。60分・オンライン通話かチャット。</p>
+            <ul class="checks"><li>いまの業務をうかがい、AI や自動化で楽になるところを一緒に洗い出す</li><li>ChatGPT・Gemini・Claude・既製のサービス・作る、のどれが合うかを整理</li><li>かかる費用（月額・利用料・作る場合の目安）と、注意点（情報の扱い）をお伝え</li><li>相談のあとに、次にやることをまとめたメモをお送り</li></ul>
           </div>
+          <div class="consult-side">
+            <p class="consult-price"><b>5,000円</b><span>/ 60分</span></p>
+            <p class="consult-note">ご依頼時は相談料を開発費から差し引き</p>
+            <a class="btn btn-accent" href="#contact" data-topic="AI 導入のスポット相談">申し込む<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 2. 作品（写真つきメニュー） -->
-    <section id="works" class="board" aria-labelledby="works-title">
-      <div class="board-head">
-        <h2 id="works-title" class="display">作品メニュー</h2>
-        <p>実際のお店・会社を想定して作ったものです。9件のうち、ほとんどはブラウザで触れて、ソースコードも公開しています。</p>
-        <div class="chips" role="group" aria-label="種類で絞り込む"><button type="button" class="chip" data-filter="all" aria-pressed="true">すべて</button><button type="button" class="chip" data-filter="sheet" aria-pressed="false" style="--c:#17783f;--fg:#ffffff">スプレッドシート・Excel の自動化</button><button type="button" class="chip" data-filter="web" aria-pressed="false" style="--c:#2563c9;--fg:#ffffff">小さな業務 Web ツール</button><button type="button" class="chip" data-filter="ai" aria-pressed="false" style="--c:#6c3aa8;--fg:#ffffff">AI を使った業務の自動化</button><button type="button" class="chip" data-filter="line" aria-pressed="false" style="--c:#ffd23a;--fg:#1b1b1b">LINE 連携</button></div>
-      </div>
-      <div class="dishes">
-        <article class="dish is-big" id="w-worktree-kanban" data-menu="ai" style="--c:#6c3aa8;--fg:#ffffff">
-          <a class="dish-photo" href="#contact" tabindex="-1" aria-hidden="true">
-            <img src="images/works/worktree-kanban.jpg" alt="" loading="lazy" width="1200" height="750">
-          </a>
-          <div class="dish-label">
-            <h3 class="dish-name"><span class="dish-no">1</span><span><span class="ph">Worktree</span> <span class="ph">Kanban</span><span class="ph">（AI</span> <span class="ph">エージェントの</span><span class="ph">作業ボード）</span></span></h3>
-            <p class="dish-plate">AI を使った業務の自動化</p>
-            <p class="dish-lead"><span class="ph">Claude</span> <span class="ph">Code</span> <span class="ph">や</span><span class="ph"></span> <span class="ph">Codex</span> <span class="ph">などの</span><span class="ph"></span> <span class="ph">AI</span> <span class="ph">に、</span><span class="ph">複数の</span><span class="ph">作業を</span><span class="ph">同時に</span><span class="ph">任せて、</span><span class="ph">カンバンボードで</span><span class="ph">進み具合を</span><span class="ph">見られる</span><span class="ph">デスクトップアプリ。</span><span class="ph">自分で</span><span class="ph">作り、</span><span class="ph">一般に</span><span class="ph">公開・</span><span class="ph">配布しています</span><span class="ph">（Mac</span> <span class="ph">/</span> <span class="ph">Windows</span> <span class="ph">/</span> <span class="ph">Linux）。</span></p><p class="dish-note">個人で開発・公開しているアプリです。詳しくはご相談のときにご案内します。</p>
-            <details class="dish-more"><summary>できること・使った技術</summary>
-              <ul class="dish-points"><li>1つの作業ごとに別の作業場所（git worktree）を作り、AI 同士がぶつからない</li><li>「Codex が作って Claude が見直す」などの流れを、言葉や図で組み立てられる</li><li>AI が使うコマンドの許可や、取り込む前の差分の確認は人が行う</li><li>Mac と Windows の間で、別の PC からボードを操作できる</li><li>画面は日本語・英語など5か国語に対応</li></ul>
-              <ul class="dish-stack" aria-label="使った技術"><li>Electron</li><li>Node.js</li><li>JavaScript</li><li>Claude Code / Codex など10種のAI</li></ul>
-            </details>
-            <div class="dish-links"><a class="dish-btn is-primary" href="#contact">相談する<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a></div>
-          </div>
-        </article>
-        <article class="dish" id="w-booking-manager" data-menu="web" style="--c:#2563c9;--fg:#ffffff">
-          <a class="dish-photo" href="demos/booking-manager/" tabindex="-1" aria-hidden="true">
-            <img src="images/works/booking-manager.jpg" alt="" loading="lazy" width="1200" height="750">
-          </a>
-          <div class="dish-label">
-            <h3 class="dish-name"><span class="dish-no">2</span><span><span class="ph">小さな</span><span class="ph">お店・</span><span class="ph">教室向け</span> <span class="ph">予約管理ツール</span></span></h3>
-            <p class="dish-plate">小さな業務 Web ツール</p>
-            <p class="dish-lead"><span class="ph">ヨガ教室・</span><span class="ph">美容室・</span><span class="ph">整体院の</span><span class="ph">3業種に</span><span class="ph">切り替えられる</span><span class="ph"></span> <span class="ph">Web</span> <span class="ph">予約。</span><span class="ph">担当の</span><span class="ph">指名・</span><span class="ph">クラスの</span><span class="ph">定員・</span><span class="ph">確認メールと</span><span class="ph">前日の</span><span class="ph">お知らせ・</span><span class="ph">お客さま自身の</span><span class="ph">変更キャンセル・</span><span class="ph">電話予約。</span></p>
-            <details class="dish-more"><summary>できること・使った技術</summary>
-              <ul class="dish-points"><li>二重予約を同時アクセスでも防止</li><li>ホットペッパー・楽天の予約を通知メールから取り込み一元管理</li><li>経路ごとの売上・手数料の集計</li></ul>
-              <ul class="dish-stack" aria-label="使った技術"><li>C#</li><li>ASP.NET Core</li><li>SQLite</li></ul>
-            </details>
-            <div class="dish-links"><a class="dish-btn is-primary" href="demos/booking-manager/">デモを触る<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><a class="dish-btn" href="https://github.com/himatsukuri-kobo/booking-manager" target="_blank" rel="noopener">ソースコード<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a></div>
-          </div>
-        </article>
-        <article class="dish" id="w-inventory-manager" data-menu="web" style="--c:#2563c9;--fg:#ffffff">
-          <a class="dish-photo" href="demos/inventory-manager/" tabindex="-1" aria-hidden="true">
-            <img src="images/works/inventory-manager.jpg" alt="" loading="lazy" width="1200" height="750">
-          </a>
-          <div class="dish-label">
-            <h3 class="dish-name"><span class="dish-no">3</span><span><span class="ph">在庫・</span><span class="ph">発注の</span><span class="ph">管理ツール</span></span></h3>
-            <p class="dish-plate">小さな業務 Web ツール</p>
-            <p class="dish-lead"><span class="ph">在庫が</span><span class="ph">発注点を</span><span class="ph">下回ったら</span><span class="ph">知らせ、</span><span class="ph">仕入先ごとの</span><span class="ph">発注リストと</span><span class="ph">発注書を</span><span class="ph">作る、</span><span class="ph">お店の</span><span class="ph">PC・</span><span class="ph">タブレット向けの</span><span class="ph"></span> <span class="ph">Web</span> <span class="ph">ツール。</span></p>
-            <details class="dish-more"><summary>できること・使った技術</summary>
-              <ul class="dish-points"><li>同時に出庫しても在庫がマイナスにならない</li><li>発注点アラートは画面・メール・Slack・Chatwork へ</li><li>タブレットで棚卸、差異をその場で表示</li></ul>
-              <ul class="dish-stack" aria-label="使った技術"><li>C#</li><li>Blazor</li><li>SQLite</li></ul>
-            </details>
-            <div class="dish-links"><a class="dish-btn is-primary" href="demos/inventory-manager/">デモを触る<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><a class="dish-btn" href="https://github.com/himatsukuri-kobo/inventory-manager" target="_blank" rel="noopener">ソースコード<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a></div>
-          </div>
-        </article>
-        <article class="dish" id="w-gas-sales-report" data-menu="sheet" style="--c:#17783f;--fg:#ffffff">
-          <a class="dish-photo" href="demos/gas-sales-report/" tabindex="-1" aria-hidden="true">
-            <img src="images/works/gas-sales-report.jpg" alt="" loading="lazy" width="1200" height="750">
-          </a>
-          <div class="dish-label">
-            <h3 class="dish-name"><span class="dish-no">4</span><span><span class="ph">売上日報の</span><span class="ph">週報</span> <span class="ph">自動作成</span></span></h3>
-            <p class="dish-plate">スプレッドシート・Excel の自動化</p>
-            <p class="dish-lead"><span class="ph">日報シートを</span><span class="ph">週ごとに</span><span class="ph">集計し、</span><span class="ph">PDF</span> <span class="ph">の</span><span class="ph">週報を</span><span class="ph">作って</span><span class="ph">毎週</span><span class="ph">月曜の</span><span class="ph">朝に</span><span class="ph">メールで</span><span class="ph">自動送信。</span></p>
-            <details class="dish-more"><summary>できること・使った技術</summary>
-              <ul class="dish-points"><li>毎週30分の手作業が0分に</li><li>前週比・商品別ランキング</li><li>テストモード・送信履歴つき</li></ul>
-              <ul class="dish-stack" aria-label="使った技術"><li>Google Apps Script</li><li>スプレッドシート</li></ul>
-            </details>
-            <div class="dish-links"><a class="dish-btn is-primary" href="demos/gas-sales-report/">デモを触る<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><a class="dish-btn" href="https://github.com/himatsukuri-kobo/gas-sales-report" target="_blank" rel="noopener">ソースコード<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a></div>
-          </div>
-        </article>
-        <article class="dish" id="w-gas-invoice" data-menu="sheet" style="--c:#17783f;--fg:#ffffff">
-          <a class="dish-photo" href="demos/gas-invoice/" tabindex="-1" aria-hidden="true">
-            <img src="images/works/gas-invoice.jpg" alt="" loading="lazy" width="1200" height="750">
-          </a>
-          <div class="dish-label">
-            <h3 class="dish-name"><span class="dish-no">5</span><span><span class="ph">見積書・</span><span class="ph">請求書の</span><span class="ph">自動作成</span></span></h3>
-            <p class="dish-plate">スプレッドシート・Excel の自動化</p>
-            <p class="dish-lead"><span class="ph">スプレッドシートの</span><span class="ph">一覧から、</span><span class="ph">インボイス制度の</span><span class="ph">記載事項を</span><span class="ph">満たした</span><span class="ph">見積書・</span><span class="ph">請求書の</span><span class="ph"></span> <span class="ph">PDF</span> <span class="ph">を</span><span class="ph">作り、</span><span class="ph">メールで</span><span class="ph">送る。</span></p>
-            <details class="dish-more"><summary>できること・使った技術</summary>
-              <ul class="dish-points"><li>10%・8% の混在と税率ごとの端数処理</li><li>番号の自動採番と支払期限の計算</li><li>見積から請求をワンクリックで作成</li></ul>
-              <ul class="dish-stack" aria-label="使った技術"><li>Google Apps Script</li><li>スプレッドシート</li></ul>
-            </details>
-            <div class="dish-links"><a class="dish-btn is-primary" href="demos/gas-invoice/">デモを触る<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><a class="dish-btn" href="https://github.com/himatsukuri-kobo/gas-invoice" target="_blank" rel="noopener">ソースコード<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a></div>
-          </div>
-        </article>
-        <article class="dish" id="w-gas-form-router" data-menu="sheet" style="--c:#17783f;--fg:#ffffff">
-          <a class="dish-photo" href="demos/gas-form-router/" tabindex="-1" aria-hidden="true">
-            <img src="images/works/gas-form-router.jpg" alt="" loading="lazy" width="1200" height="750">
-          </a>
-          <div class="dish-label">
-            <h3 class="dish-name"><span class="dish-no">6</span><span><span class="ph">フォームの</span><span class="ph">自動仕分け・</span><span class="ph">通知</span></span></h3>
-            <p class="dish-plate">スプレッドシート・Excel の自動化</p>
-            <p class="dish-lead"><span class="ph">Google</span> <span class="ph">フォームの</span><span class="ph">回答を</span><span class="ph">整理・</span><span class="ph">仕分けし、</span><span class="ph">担当を</span><span class="ph">順番に</span><span class="ph">割り</span><span class="ph">振って</span><span class="ph"></span> <span class="ph">Slack・</span><span class="ph">Chatwork</span> <span class="ph">に</span><span class="ph">通知。</span><span class="ph">自動返信と</span><span class="ph">毎朝の</span><span class="ph">未対応まとめも。</span></p>
-            <details class="dish-more"><summary>できること・使った技術</summary>
-              <ul class="dish-points"><li>表記ゆれの整理と重複の検出</li><li>休みの人を飛ばして担当を割り振り</li><li>24時間未対応は赤く表示</li></ul>
-              <ul class="dish-stack" aria-label="使った技術"><li>Google Apps Script</li><li>Slack</li><li>Chatwork</li></ul>
-            </details>
-            <div class="dish-links"><a class="dish-btn is-primary" href="demos/gas-form-router/">デモを触る<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><a class="dish-btn" href="https://github.com/himatsukuri-kobo/gas-form-router" target="_blank" rel="noopener">ソースコード<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a></div>
-          </div>
-        </article>
-        <article class="dish" id="w-inquiry-assistant" data-menu="ai" style="--c:#6c3aa8;--fg:#ffffff">
-          <a class="dish-photo" href="demos/inquiry-assistant/" tabindex="-1" aria-hidden="true">
-            <img src="images/works/inquiry-assistant.jpg" alt="" loading="lazy" width="1200" height="750">
-          </a>
-          <div class="dish-label">
-            <h3 class="dish-name"><span class="dish-no">7</span><span><span class="ph">問い合わせの</span><span class="ph">分類・</span><span class="ph">返信の</span><span class="ph">下書き</span><span class="ph">（AI）</span></span></h3>
-            <p class="dish-plate">AI を使った業務の自動化</p>
-            <p class="dish-lead"><span class="ph">問い合わせメールを</span><span class="ph">カテゴリと</span><span class="ph">緊急度に</span><span class="ph">振り分け、</span><span class="ph">返信の</span><span class="ph">下書きを</span><span class="ph">作成。</span><span class="ph">企業向けは</span><span class="ph"></span> <span class="ph">API、</span><span class="ph">個人向けは</span><span class="ph">お客さま自身の</span><span class="ph"></span> <span class="ph">Claude</span> <span class="ph">の</span><span class="ph">契約で</span><span class="ph">動く</span><span class="ph">コマンド版。</span></p>
-            <details class="dish-more"><summary>できること・使った技術</summary>
-              <ul class="dish-points"><li>個人情報を伏せてから AI に送る</li><li>出力の形を検証して自動でやり直し</li><li>お試しモードはキー不要</li></ul>
-              <ul class="dish-stack" aria-label="使った技術"><li>Python</li><li>Claude</li><li>Flask</li></ul>
-            </details>
-            <div class="dish-links"><a class="dish-btn is-primary" href="demos/inquiry-assistant/">デモを触る<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><a class="dish-btn" href="https://github.com/himatsukuri-kobo/inquiry-assistant" target="_blank" rel="noopener">ソースコード<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a></div>
-          </div>
-        </article>
-        <article class="dish" id="w-manual-qa" data-menu="ai" style="--c:#6c3aa8;--fg:#ffffff">
-          <a class="dish-photo" href="demos/manual-qa/" tabindex="-1" aria-hidden="true">
-            <img src="images/works/manual-qa.jpg" alt="" loading="lazy" width="1200" height="750">
-          </a>
-          <div class="dish-label">
-            <h3 class="dish-name"><span class="dish-no">8</span><span><span class="ph">社内マニュアル</span> <span class="ph">AI</span> <span class="ph">チャット</span></span></h3>
-            <p class="dish-plate">AI を使った業務の自動化</p>
-            <p class="dish-lead"><span class="ph">就業規則・</span><span class="ph">経費精算などの</span><span class="ph">社内資料を</span><span class="ph">読み込ませて、</span><span class="ph">出典つきで</span><span class="ph">答える</span><span class="ph"></span> <span class="ph">AI</span> <span class="ph">チャット。</span><span class="ph">資料に</span><span class="ph">ない</span><span class="ph">ことは</span><span class="ph">「書かれていません」と</span><span class="ph">答える。</span></p>
-            <details class="dish-more"><summary>できること・使った技術</summary>
-              <ul class="dish-points"><li>答えの根拠を押すと資料の該当部分が開く</li><li>PDF・Markdown をそのまま読み込み</li><li>AI に送るのは必要な抜粋だけ</li></ul>
-              <ul class="dish-stack" aria-label="使った技術"><li>Python</li><li>Claude</li><li>RAG</li></ul>
-            </details>
-            <div class="dish-links"><a class="dish-btn is-primary" href="demos/manual-qa/">デモを触る<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><a class="dish-btn" href="https://github.com/himatsukuri-kobo/manual-qa" target="_blank" rel="noopener">ソースコード<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a></div>
-          </div>
-        </article>
-        <article class="dish" id="w-line-assistant" data-menu="line" style="--c:#ffd23a;--fg:#1b1b1b">
-          <a class="dish-photo" href="demos/line-assistant/" tabindex="-1" aria-hidden="true">
-            <img src="images/works/line-assistant.jpg" alt="" loading="lazy" width="1200" height="750">
-          </a>
-          <div class="dish-label">
-            <h3 class="dish-name"><span class="dish-no">9</span><span><span class="ph">LINE</span> <span class="ph">自動応答と</span><span class="ph">前日リマインド</span></span></h3>
-            <p class="dish-plate">LINE 連携</p>
-            <p class="dish-lead"><span class="ph">LINE</span> <span class="ph">公式アカウントで、</span><span class="ph">よく</span><span class="ph">ある</span><span class="ph">質問に</span><span class="ph">自動で</span><span class="ph">答え、</span><span class="ph">予約の</span><span class="ph">前日に</span><span class="ph">お知らせカードを</span><span class="ph">送る。</span><span class="ph">営業時間外の</span><span class="ph">案内も。</span></p>
-            <details class="dish-more"><summary>できること・使った技術</summary>
-              <ul class="dish-points"><li>言い回しが違っても答えを見つける</li><li>前日のお知らせは二重に送らない</li><li>アカウントなしで試せるお試し画面</li></ul>
-              <ul class="dish-stack" aria-label="使った技術"><li>TypeScript</li><li>LINE Messaging API</li><li>Hono</li></ul>
-            </details>
-            <div class="dish-links"><a class="dish-btn is-primary" href="demos/line-assistant/">デモを触る<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><a class="dish-btn" href="https://github.com/himatsukuri-kobo/line-assistant" target="_blank" rel="noopener">ソースコード<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a></div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- 3. 毎月の費用（レシート） -->
+    <!-- 4. 毎月の費用 -->
     <section id="cost" class="cost" aria-labelledby="cost-title">
-      <div class="cost-copy">
-        <h2 id="cost-title" class="display">作ったあとの<br>毎月の費用</h2>
-        <p>作ったものを動かすのに毎月かかる費用を、できるだけ小さくします。いま使っているサービスを活かし、使っていない時間はお金がかからない仕組みを選びます。</p>
-        <dl class="cost-notes">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 id="cost-title" class="h2">作ったあとの、毎月の費用</h2>
+          <p class="sec-lead">作ったものを動かすのに毎月かかる費用を、できるだけ小さくします。いま使っているサービスを活かし、使っていない時間はお金がかからない仕組みを選びます。</p>
+        </div>
+        <div class="scale" role="list">
+          <div class="scale-track" aria-hidden="true"><span>0円</span><span>数百円</span><span>数千円</span></div>
+          <article class="tier" role="listitem">
+            <p class="tier-cost">月 0円〜</p>
+            <h3>スプレッドシート＋自動処理</h3>
+            <p>Google スプレッドシートと Apps Script で動かします。サーバーは借りません。</p>
+            <p class="tier-ex">週報・見積書・請求書・フォームの自動処理</p>
+          </article>
+          <article class="tier is-main" role="listitem">
+            <p class="tier-cost">月 0〜数百円<span class="pill">いちばん多い形</span></p>
+            <h3>使った分だけのクラウド</h3>
+            <p>使われていない時間は止まり、動いた分だけ払う仕組みに置きます。小さなお店なら無料枠に収まることも多いです。</p>
+            <p class="tier-ex">予約管理・在庫管理・LINE 自動応答・静的なサイト</p>
+          </article>
+          <article class="tier" role="listitem">
+            <p class="tier-cost">月 数千円〜</p>
+            <h3>常に動く小さなサーバー</h3>
+            <p>大人数で一日中使う管理画面や、すぐに返事が要る仕組みのときだけ選びます。</p>
+            <p class="tier-ex">大人数の業務システム・常に動かす連携</p>
+          </article>
+        </div>
+        <dl class="notes">
           <div><dt>AI の利用料</dt><dd>ChatGPT・Gemini・Claude など、目的と予算に合う AI を選びます。どれも使った分だけの料金なので、月の上限を決めて使いすぎを防ぎます。個人のお客さまは、ご自身の契約で動く形も選べます。</dd></div>
           <div><dt>いま使っているものを活かす</dt><dd>Google Workspace・LINE・Slack・Chatwork など、お持ちのサービスの上に作ります。</dd></div>
           <div><dt>費用は先にお見積もり</dt><dd>毎月の費用の目安も、作る前にお出しします。クラウドの料金や無料枠は、そのときの条件で確かめます。</dd></div>
         </dl>
       </div>
-      <div class="receipt" role="table" aria-label="毎月のサーバー費用の目安">
-        <p class="receipt-shop">ひまつくり工房<small>毎月のサーバー費用の目安</small></p>
-        <div class="receipt-row" role="row">
-          <div role="cell"><b>スプレッドシート＋自動処理</b><small>Google スプレッドシートと Apps Script で動かします。サーバーは借りません。<br>週報・見積書・請求書・フォームの自動処理</small></div>
-          <p class="num" role="cell">月 0円〜</p>
-        </div>
-        <div class="receipt-row is-main" role="row">
-          <div role="cell"><b>使った分だけのクラウド <em>いちばん多い形</em></b><small>使われていない時間は止まり、動いた分だけ払う仕組みに置きます。小さなお店なら無料枠に収まることも多いです。<br>予約管理・在庫管理・LINE 自動応答・静的なサイト</small></div>
-          <p class="num" role="cell">月 0〜数百円</p>
-        </div>
-        <div class="receipt-row" role="row">
-          <div role="cell"><b>常に動く小さなサーバー</b><small>大人数で一日中使う管理画面や、すぐに返事が要る仕組みのときだけ選びます。</small></div>
-          <p class="num" role="cell">月 数千円〜</p>
-        </div>
-        <p class="receipt-total"><span>相談・お見積もり</span><span class="num">0円</span></p>
-        <p class="receipt-foot">金額は目安です。作る前に、お客さまの使い方で計算してお出しします。</p>
-      </div>
     </section>
 
-    <!-- 4. ご利用方法（券売機に貼ってあるシール） -->
+    <!-- 5. 進め方 -->
     <section id="flow" class="flow" aria-labelledby="flow-title">
-      <div class="sticker">
-        <h2 id="flow-title" class="display">ご利用方法</h2>
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 id="flow-title" class="h2">進め方</h2>
+        </div>
         <ol class="steps">
-          <li><span class="step-no" aria-hidden="true">1</span><h3>ご相談</h3><p>いまの作業のしかたと、困っていることを教えてください。</p><span class="step-tag">無料・チャットで</span></li>
-          <li><span class="step-no" aria-hidden="true">2</span><h3>お見積もり</h3><p>作るものの範囲・金額・納期・毎月の費用を、文章でお出しします。</p><span class="step-tag">無料・2〜3日</span></li>
-          <li><span class="step-no" aria-hidden="true">3</span><h3>開発</h3><p>週に1回、途中の画面をお見せします。直したいところはその場で。</p><span class="step-tag">週1回の確認</span></li>
-          <li><span class="step-no" aria-hidden="true">4</span><h3>納品・サポート</h3><p>使い方の説明と手順書つき。納品後の不具合は無料で直します。</p><span class="step-tag">手順書つき</span></li>
+          <li><span class="step-no">1</span><h3>ご相談</h3><p>いまの作業のしかたと、困っていることを教えてください。</p><span class="step-tag">無料・チャットで</span></li>
+          <li><span class="step-no">2</span><h3>お見積もり</h3><p>作るものの範囲・金額・納期・毎月の費用を、文章でお出しします。</p><span class="step-tag">無料・2〜3日</span></li>
+          <li><span class="step-no">3</span><h3>開発</h3><p>週に1回、途中の画面をお見せします。直したいところはその場で。</p><span class="step-tag">週1回の確認</span></li>
+          <li><span class="step-no">4</span><h3>納品・サポート</h3><p>使い方の説明と手順書つき。納品後の不具合は無料で直します。</p><span class="step-tag">手順書つき</span></li>
         </ol>
       </div>
     </section>
 
-    <!-- 5. よくある質問（貼り紙） -->
+    <!-- 6. よくある質問 -->
     <section id="faq" class="faq" aria-labelledby="faq-title">
-      <h2 id="faq-title" class="display">よくある質問</h2>
-      <div class="faq-list">
-        <details><summary>どんな依頼が向いていますか？</summary><p>「毎週・毎月、同じ手作業をしている」「紙や Excel で管理していて、何人かで使えない」「問い合わせの対応に時間がかかる」といったお悩みです。</p></details>
-        <details><summary>打ち合わせはできますか？</summary><p>メッセージでのやり取りが基本です。必要なら土日にオンライン通話でお話しできます。対応時間は平日 20:00〜23:00、土日は終日で、24時間以内に返信します。</p></details>
-        <details><summary>月々の費用はかかりますか？</summary><p>作ったものを動かすためのサーバー代・サービスの利用料（お客さまのご契約）だけです。上の「毎月の費用」をご覧ください。保守はご希望の場合のみ、月額でお受けします。</p></details>
-        <details><summary>AI に社内のデータを送っても大丈夫ですか？</summary><p>送る前に、名前・メールアドレス・電話番号などを伏せる仕組みを入れます。何を送るかは、事前にお客さまと決めて、了承をいただいてから進めます。</p></details>
-        <details><summary>作ったものは自分で直せますか？</summary><p>ソースコード一式と手順書をお渡しします。ほかのエンジニアにも引き継げる、一般的な作りにします。</p></details>
+      <div class="wrap faq-inner">
+        <h2 id="faq-title" class="h2">よくある質問</h2>
+        <div class="faq-list">
+          <details><summary>どんな依頼が向いていますか？</summary><p>「毎週・毎月、同じ手作業をしている」「紙や Excel で管理していて、何人かで使えない」「問い合わせの対応に時間がかかる」といったお悩みです。</p></details>
+          <details><summary>打ち合わせはできますか？</summary><p>メッセージでのやり取りが基本です。必要なら土日にオンライン通話でお話しできます。対応時間は平日 20:00〜23:00、土日は終日で、24時間以内に返信します。</p></details>
+          <details><summary>月々の費用はかかりますか？</summary><p>作ったものを動かすためのサーバー代・サービスの利用料（お客さまのご契約）だけです。上の「毎月の費用」をご覧ください。保守はご希望の場合のみ、月額でお受けします。</p></details>
+          <details><summary>AI に社内のデータを送っても大丈夫ですか？</summary><p>送る前に、名前・メールアドレス・電話番号などを伏せる仕組みを入れます。何を送るかは、事前にお客さまと決めて、了承をいただいてから進めます。</p></details>
+          <details><summary>作ったものは自分で直せますか？</summary><p>ソースコード一式と手順書をお渡しします。ほかのエンジニアにも引き継げる、一般的な作りにします。</p></details>
+        </div>
       </div>
     </section>
 
-    <!-- 6. ご相談（カウンター） -->
-    <section id="contact" class="counter" aria-labelledby="contact-title">
-      <div class="counter-inner">
-      <div class="counter-side">
-        <h2 id="contact-title" class="display">ご相談</h2>
-        <p>「これって自動化できる？」の段階でもかまいません。フォーム・メール・LINE のどれからでも。24時間以内にお返事します（平日夜・土日に対応）。</p>
-        <div class="channels">
+    <!-- 7. 締めの案内 -->
+    <section class="cta" aria-labelledby="cta-title">
+      <div class="wrap cta-inner">
+        <div class="cta-copy">
+        <h2 id="cta-title" class="h2"><span class="nw">「これって自動化できる？」</span><span class="nw">から、どうぞ。</span></h2>
+        <p>相談・お見積もりは無料です。フォーム・メール・LINE のどれからでも、24時間以内にお返事します。</p>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="#contact">無料で相談する<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          <a class="btn btn-ghost-light" href="#service" data-topic="AI 導入のスポット相談">スポット相談 60分 5,000円</a>
+        </div>
+        </div>
+        <div class="channels channels-dark">
           <a class="channel is-ready" href="#contact-form">
             <span class="channel-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16v4zM13 7l4 4"/></svg></span>
             <span><strong>問い合わせフォーム</strong><small>このページから送れます</small></span>
@@ -339,8 +337,16 @@
           </a>
         </div>
       </div>
-      <form id="contact-form" class="contact-form slip" data-endpoint="https://script.google.com/macros/s/AKfycbzt_cjOGCYT5Gx51NqX_6wdNSXUB8rDLdgxc5PuD6NVgCkVaC2G5_GXRPyV67fO6dgF/exec" novalidate>
-        <p class="slip-head"><span>ご相談票</span><span class="slip-ticket" aria-live="polite">食券 No.<b>----</b>　券売機でメニューを押すと入ります</span></p>
+    </section>
+
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-inner">
+      <div class="contact-side">
+        <h2 id="contact-title" class="h2">ご相談</h2>
+        <p>「これって自動化できる？」の段階でもかまいません。フォーム・メール・LINE のどれからでも。24時間以内にお返事します（平日夜・土日に対応）。</p>
+        <p class="contact-alt">メール・LINE でも受け付けています：<a class="js-mail" href="#contact" data-u="himatsukuri.kobo" data-d="gmail.com">メールで相談</a> <a href="https://lin.ee/okZEWGE" target="_blank" rel="noopener">LINE 公式アカウント</a></p>
+      </div>
+      <form id="contact-form" class="contact-form" data-endpoint="https://script.google.com/macros/s/AKfycbzt_cjOGCYT5Gx51NqX_6wdNSXUB8rDLdgxc5PuD6NVgCkVaC2G5_GXRPyV67fO6dgF/exec" novalidate>
         <div class="f-row">
           <label>お名前<span class="req">必須</span><input name="name" autocomplete="name" required maxlength="50"></label>
           <label>会社名・屋号<span class="opt">任意</span><input name="company" autocomplete="organization" maxlength="80"></label>
@@ -360,7 +366,7 @@
         <label>ご相談の内容<span class="req">必須</span><textarea name="message" rows="6" required maxlength="2000" placeholder="例）毎週、3つのシートから売上をまとめて報告書を作るのに1時間かかっています。"></textarea></label>
         <label class="hp" aria-hidden="true">この欄は空のままにしてください<input name="website" tabindex="-1" autocomplete="off"></label>
         <label class="agree"><input type="checkbox" name="agree" required> いただいた情報は、このご相談への返信のためだけに使います（同意する）</label>
-        <button type="submit" class="submit"><span class="btn-label">送信する</span><span class="btn-icon" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></button>
+        <button type="submit" class="submit btn btn-accent"><span class="btn-label">送信する</span><span class="btn-icon" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></button>
         <p class="form-status" role="status" aria-live="polite"></p>
       </form>
       </div>
@@ -368,48 +374,50 @@
   </main>
 
   <footer class="ft">
-    <a class="sign-brand" href="#top"><img src="images/logo.svg" alt="" width="24" height="24"><b>ひまつくり工房</b></a>
-    <p>作品の中のお店・会社・人物・データはすべて架空です。作品の写真の出典は各作品の README にあります。</p>
+    <div class="wrap ft-inner">
+      <div class="ft-brand">
+        <a class="brand" href="#top"><img src="images/logo.svg" alt="" width="24" height="24"><span>ひまつくり工房</span></a>
+        <p>業務の自動化と、小さなツール開発。</p>
+      </div>
+      <nav class="ft-nav" aria-label="フッター">
+        <a href="#works">作品</a><a href="#service">料金</a><a href="#cost">毎月の費用</a><a href="#flow">進め方</a><a href="#faq">よくある質問</a><a href="#contact">ご相談</a>
+      </nav>
+      <div class="ft-contact"><a class="js-mail" href="#contact" data-u="himatsukuri.kobo" data-d="gmail.com">メールで相談</a><a href="https://lin.ee/okZEWGE" target="_blank" rel="noopener">LINE 公式アカウント</a><a href="#contact-form">問い合わせフォーム</a></div>
+      <p class="ft-note">作品の中のお店・会社・人物・データはすべて架空です。作品の画像の出典は各作品の README にあります。<br>© 2026 ひまつくり工房</p>
+    </div>
   </footer>
 
   <script>
-    // 食券機: ボタンを押すと券が出る。券の「この券で相談する」で、フォームの種類に入る
     const form = document.getElementById('contact-form');
-    const ticket = document.getElementById('ticket');
-    const outlet = document.querySelector('.outlet');
-    const slipTicket = form.querySelector('.slip-ticket');
-    let serial = 0, current = null;
-    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    document.querySelectorAll('.key').forEach(k => k.addEventListener('click', () => {
-      document.querySelectorAll('.key.is-on').forEach(o => { o.classList.remove('is-on'); o.setAttribute('aria-pressed', 'false'); });
-      k.classList.add('is-on'); k.setAttribute('aria-pressed', 'true');
-      serial++; current = k.dataset;
-      ticket.hidden = false;
-      ticket.style.setProperty('--c', getComputedStyle(k).getPropertyValue('--c'));
-      ticket.querySelector('.ticket-no b').textContent = String(serial).padStart(4, '0');
-      ticket.querySelector('.ticket-name').textContent = k.dataset.name;
-      ticket.querySelector('.ticket-price').textContent = k.dataset.price;
-      ticket.querySelector('.ticket-works').hidden = !k.dataset.menu || k.dataset.works === '0';
-      ticket.querySelector('.ticket-works').dataset.filter = k.dataset.menu || 'all';
-      outlet.classList.add('has-ticket');
-      if (!reduce) { ticket.classList.remove('is-printing'); void ticket.offsetWidth; ticket.classList.add('is-printing'); }
-      if (innerWidth < 760) outlet.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'center' });
-    }));
-    ticket.querySelector('.ticket-go').addEventListener('click', () => {
-      if (!current) return;
-      form.topic.value = current.topic;
-      slipTicket.innerHTML = ''; const b = document.createElement('b'); b.textContent = String(serial).padStart(4, '0'); slipTicket.append('食券 No.', b, '　' + current.name);
-      setTimeout(() => form.name.focus({ preventScroll: true }), 600);
-    });
-    ticket.querySelector('.ticket-works').addEventListener('click', e => { applyFilter(e.currentTarget.dataset.filter); });
+    // 料金の「この内容で相談する」: ご相談の種類を選んでおく
+    document.querySelectorAll('[data-topic]').forEach(a => a.addEventListener('click', () => { if (a.dataset.topicValue || a.dataset.topic) form.topic.value = a.dataset.topicValue || a.dataset.topic; }));
 
-    // 作品メニュー: 種類で絞り込む
+    // 作品: はじめは5件。「すべて見る」か、種類で絞り込むと全部出す
+    const list = document.querySelector('.work-list'), more = document.querySelector('.more-btn');
+    more.addEventListener('click', () => { list.classList.add('is-all'); more.parentElement.hidden = true; more.setAttribute('aria-expanded', 'true'); });
     const chips = document.querySelectorAll('.chip');
-    function applyFilter(f) {
-      chips.forEach(c => c.setAttribute('aria-pressed', String(c.dataset.filter === f)));
-      document.querySelectorAll('.dish').forEach(d => { d.hidden = !(f === 'all' || d.dataset.menu === f); });
+    chips.forEach(c => c.addEventListener('click', () => {
+      if (c.dataset.filter !== 'all') { list.classList.add('is-all'); more.parentElement.hidden = true; }
+      chips.forEach(x => x.setAttribute('aria-pressed', String(x === c)));
+      document.querySelectorAll('.work').forEach(w => { w.hidden = !(c.dataset.filter === 'all' || w.dataset.menu === c.dataset.filter); });
+    }));
+
+    // ヘッダー: スクロールしたら線を出す
+    const hd = document.querySelector('.hd');
+    const onScroll = () => hd.classList.toggle('is-scrolled', scrollY > 8);
+    onScroll(); addEventListener('scroll', onScroll, { passive: true });
+
+    // ヒーローの画面: 読み込みで並び、スクロールで少しだけ傾きが変わる
+    const stage = document.querySelector('.stage');
+    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    requestAnimationFrame(() => stage.classList.add('is-ready'));
+    if (!still) {
+      let ticking = false;
+      addEventListener('scroll', () => {
+        if (ticking) return; ticking = true;
+        requestAnimationFrame(() => { stage.style.setProperty('--p', Math.min(scrollY / 600, 1).toFixed(3)); ticking = false; });
+      }, { passive: true });
     }
-    chips.forEach(c => c.addEventListener('click', () => applyFilter(c.dataset.filter)));
 
     // メールアドレスは、押したときに組み立てる（迷惑メール対策）
     document.querySelectorAll('.js-mail').forEach(a => a.addEventListener('click', e => {
