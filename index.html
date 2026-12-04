@@ -471,20 +471,48 @@
     document.querySelectorAll('[data-topic]').forEach(a => a.addEventListener('click', () => { form.topic.value = a.dataset.topic; }));
 
     // 問い合わせフォーム: Google Apps Script（サーバー費0円）に送る
+    const LABELS = { name: 'お名前', email: 'メールアドレス', message: 'ご相談の内容', agree: '情報の取り扱いへの同意' };
+    form.querySelectorAll('input, textarea, select').forEach(el => el.addEventListener('input', () => {
+      const f = el.closest('label'); if (f && el.checkValidity()) f.classList.remove('is-invalid');
+    }));
     form.addEventListener('submit', async e => {
       e.preventDefault();
       const status = form.querySelector('.form-status');
+      const btn = form.querySelector('button[type=submit]');
+      const label = btn.querySelector('.btn-label');
+      const say = (text, kind) => { status.textContent = text; status.className = 'form-status' + (kind ? ' is-' + kind : ''); };
       const endpoint = form.dataset.endpoint;
-      if (!endpoint) { status.textContent = 'フォームは準備中です。お手数ですが、ほかの方法でご連絡ください。'; return; }
-      if (!form.checkValidity()) { form.reportValidity(); return; }
+      if (!endpoint) { say('フォームは準備中です。お手数ですが、ほかの方法でご連絡ください。', 'error'); return; }
       if (form.website.value) return;
+      // 足りない項目を、ふきだしに頼らず画面に出す（iPhone の Safari はふきだしを出さないため）
+      const bad = [...form.querySelectorAll('input, textarea')].filter(el => !el.checkValidity());
+      form.querySelectorAll('label.is-invalid').forEach(l => l.classList.remove('is-invalid'));
+      if (bad.length) {
+        bad.forEach(el => el.closest('label')?.classList.add('is-invalid'));
+        const names = [...new Set(bad.map(el => el.name === 'email' && el.value ? 'メールアドレスの形' : LABELS[el.name] || el.name))];
+        say('入力が足りません：' + names.join('・') + ' を確認してください。', 'error');
+        const first = bad[0]; first.scrollIntoView({ behavior: 'smooth', block: 'center' }); setTimeout(() => first.focus({ preventScroll: true }), 400);
+        return;
+      }
       const data = Object.fromEntries(new FormData(form)); data.page = location.href;
-      const btn = form.querySelector('button'); btn.disabled = true; status.textContent = '送信しています…';
+      btn.disabled = true; btn.classList.add('is-sending'); label.textContent = '送信中…';
+      say('送信しています。数秒かかることがあります…');
+      const ctrl = new AbortController();
+      const slow = setTimeout(() => say('送信しています。少し時間がかかっています。このままお待ちください…'), 8000);
+      const timer = setTimeout(() => ctrl.abort(), 60000);
       try {
-        await fetch(endpoint, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(data) });
-        form.reset(); status.textContent = '送信しました。確認のメールをお送りします。24時間以内にお返事します。';
-      } catch { status.textContent = '送信できませんでした。時間をおいて、もう一度お試しください。'; }
-      finally { btn.disabled = false; }
+        await fetch(endpoint, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(data), signal: ctrl.signal });
+        form.reset(); say('');
+        form.classList.add('is-done');
+        form.insertAdjacentHTML('beforeend', '<div class="form-done" role="status"><span class="form-done-mark" aria-hidden="true">✓</span><strong>送信しました</strong><p>ご相談ありがとうございます。入力いただいたメールアドレスに、受け付けのメールをお送りしました。24時間以内にお返事します。</p><p class="small muted">確認のメールが届かないときは、迷惑メールのフォルダもご確認ください。</p><button type="button" class="more form-again">もう1件送る</button></div>');
+        form.querySelector('.form-again').addEventListener('click', () => { form.querySelector('.form-done').remove(); form.classList.remove('is-done'); say(''); });
+        form.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      } catch (err) {
+        console.error(err);
+        say('送信できませんでした。通信の状態を確かめて、もう一度お試しください。うまくいかないときは、メールか LINE でご連絡ください。', 'error');
+      } finally {
+        clearTimeout(timer); clearTimeout(slow); btn.disabled = false; btn.classList.remove('is-sending'); label.textContent = '送信する';
+      }
     });
   </script>
 </body>

@@ -352,3 +352,21 @@ h1.poem { font-size: clamp(1.6rem, 2.7vw, 2.6rem); }
 .contact-form label.agree { display: flex !important; align-items: flex-start; gap: 12px; line-height: 1.7; cursor: pointer; }
 .contact-form label.agree > input[type="checkbox"] { display: block; width: 18px; height: 18px; flex: none; margin: 3px 0 0; padding: 0; border: 0; accent-color: var(--ink); }
 .story-note { font-size: .82rem; color: var(--muted, #666); margin: 10px 0 18px; padding-left: 12px; border-left: 2px solid currentColor; }
+
+/* 問い合わせフォーム: 送信中・エラー・完了の見え方 */
+.contact-form { position: relative; }
+.form-status { font-size: .9rem; }
+.form-status.is-error { color: #b3261e; font-weight: 600; }
+.contact-form label.is-invalid { color: #b3261e; }
+.contact-form label.is-invalid input:not([type=checkbox]), .contact-form label.is-invalid textarea { border-color: #b3261e !important; background: #fbeeee; }
+.contact-form label.agree.is-invalid { outline: 1px solid #b3261e; outline-offset: 6px; }
+.btn-fancy.submit.is-sending { opacity: 1; }
+.btn-fancy.submit.is-sending .btn-icon svg { display: none; }
+.btn-fancy.submit.is-sending .btn-icon::after { content: ""; width: 14px; height: 14px; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: form-spin .8s linear infinite; }
+@keyframes form-spin { to { transform: rotate(360deg); } }
+.contact-form.is-done > :not(.form-done) { visibility: hidden; }
+.form-done { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 10px; padding: 32px; background: var(--paper); }
+.form-done-mark { width: 56px; height: 56px; border-radius: 50%; background: var(--ink); color: #fff; display: grid; place-items: center; font-size: 1.6rem; margin-bottom: 6px; }
+.form-done strong { font-family: var(--serif); font-size: 1.5rem; font-weight: 400; letter-spacing: .08em; }
+.form-done p { margin: 0; max-width: 30em; line-height: 1.9; }
+.form-done .form-again { margin-top: 14px; background: none; border: 0; border-bottom: 1px solid var(--ink); cursor: pointer; font-family: inherit; color: inherit; }
