@@ -67,15 +67,31 @@
         <div class="side-sticky">
           <p class="label">— Works</p>
           <h2 class="side-title">作品</h2>
-          <p class="side-note">実際のお店・会社を想定したデモです。どれもブラウザで触れて、ソースコードを公開しています。</p>
-          <ol class="side-index"><li><a href="#w-booking-manager" data-index="0"><span>01</span>小さなお店・教室向け 予約管理ツール</a></li><li><a href="#w-inventory-manager" data-index="1"><span>02</span>在庫・発注の管理ツール</a></li><li><a href="#w-gas-sales-report" data-index="2"><span>03</span>売上日報の週報 自動作成</a></li><li><a href="#w-gas-invoice" data-index="3"><span>04</span>見積書・請求書の自動作成</a></li><li><a href="#w-gas-form-router" data-index="4"><span>05</span>フォームの自動仕分け・通知</a></li><li><a href="#w-inquiry-assistant" data-index="5"><span>06</span>問い合わせの分類・返信の下書き（AI）</a></li><li><a href="#w-manual-qa" data-index="6"><span>07</span>社内マニュアル AI チャット</a></li><li><a href="#w-line-assistant" data-index="7"><span>08</span>LINE 自動応答と前日リマインド</a></li></ol>
-          <p class="side-count"><span class="cur">01</span><i></i><span>8</span></p>
+          <p class="side-note">実際のお店・会社を想定したデモです。ほとんどはブラウザで触れて、ソースコードも公開しています。</p>
+          <ol class="side-index"><li><a href="#w-worktree-kanban" data-index="0"><span>01</span>Worktree Kanban（AI エージェントの作業ボード）</a></li><li><a href="#w-booking-manager" data-index="1"><span>02</span>小さなお店・教室向け 予約管理ツール</a></li><li><a href="#w-inventory-manager" data-index="2"><span>03</span>在庫・発注の管理ツール</a></li><li><a href="#w-gas-sales-report" data-index="3"><span>04</span>売上日報の週報 自動作成</a></li><li><a href="#w-gas-invoice" data-index="4"><span>05</span>見積書・請求書の自動作成</a></li><li><a href="#w-gas-form-router" data-index="5"><span>06</span>フォームの自動仕分け・通知</a></li><li><a href="#w-inquiry-assistant" data-index="6"><span>07</span>問い合わせの分類・返信の下書き（AI）</a></li><li><a href="#w-manual-qa" data-index="7"><span>08</span>社内マニュアル AI チャット</a></li><li><a href="#w-line-assistant" data-index="8"><span>09</span>LINE 自動応答と前日リマインド</a></li></ol>
+          <p class="side-count"><span class="cur">01</span><i></i><span>9</span></p>
         </div>
       </aside>
       <div class="works-list">
-        <article class="story" id="w-booking-manager" data-index="0">
+        <article class="story" id="w-worktree-kanban" data-index="0">
           <header class="story-head">
             <span class="story-no">(01)</span>
+            <span class="story-name">Worktree Kanban（AI エージェントの作業ボード）</span>
+            <span class="story-cat">AI を使った業務の自動化</span>
+          </header>
+          <a class="story-shot fade" href="#contact" aria-label="Worktree Kanban（AI エージェントの作業ボード）">
+            <img src="images/works/worktree-kanban.jpg" alt="Worktree Kanban（AI エージェントの作業ボード） の画面" loading="lazy" width="1200" height="750">
+          </a>
+          <div class="story-body fade">
+            <p class="story-lead">Claude Code や Codex などの AI に、複数の作業を同時に任せて、カンバンボードで進み具合を見られるデスクトップアプリ。自分で作り、一般に公開・配布しています（Mac / Windows / Linux）。</p>
+            <ul class="story-points"><li>1つの作業ごとに別の作業場所（git worktree）を作り、AI 同士がぶつからない</li><li>「Codex が作って Claude が見直す」などの流れを、言葉や図で組み立てられる</li><li>AI が使うコマンドの許可や、取り込む前の差分の確認は人が行う</li><li>Mac と Windows の間で、別の PC からボードを操作できる</li><li>画面は日本語・英語など5か国語に対応</li></ul>
+            <p class="story-stack">Electron / Node.js / JavaScript / Claude Code / Codex など10種のAI</p><p class="story-note">個人で開発・公開しているアプリです。詳しくはご相談のときにご案内します。</p>
+            <div class="story-links"><a class="more" href="#contact">相談する</a></div>
+          </div>
+        </article>
+        <article class="story" id="w-booking-manager" data-index="1">
+          <header class="story-head">
+            <span class="story-no">(02)</span>
             <span class="story-name">小さなお店・教室向け 予約管理ツール</span>
             <span class="story-cat">小さな業務 Web ツール</span>
           </header>
@@ -89,9 +105,9 @@
             <div class="story-links"><a class="more" href="demos/booking-manager/">デモを触る</a><a class="more" href="https://github.com/himatsukuri-kobo/booking-manager" target="_blank" rel="noopener">View code</a></div>
           </div>
         </article>
-        <article class="story" id="w-inventory-manager" data-index="1">
+        <article class="story" id="w-inventory-manager" data-index="2">
           <header class="story-head">
-            <span class="story-no">(02)</span>
+            <span class="story-no">(03)</span>
             <span class="story-name">在庫・発注の管理ツール</span>
             <span class="story-cat">小さな業務 Web ツール</span>
           </header>
@@ -105,9 +121,9 @@
             <div class="story-links"><a class="more" href="demos/inventory-manager/">デモを触る</a><a class="more" href="https://github.com/himatsukuri-kobo/inventory-manager" target="_blank" rel="noopener">View code</a></div>
           </div>
         </article>
-        <article class="story" id="w-gas-sales-report" data-index="2">
+        <article class="story" id="w-gas-sales-report" data-index="3">
           <header class="story-head">
-            <span class="story-no">(03)</span>
+            <span class="story-no">(04)</span>
             <span class="story-name">売上日報の週報 自動作成</span>
             <span class="story-cat">スプレッドシート・Excel の自動化</span>
           </header>
@@ -121,9 +137,9 @@
             <div class="story-links"><a class="more" href="demos/gas-sales-report/">デモを触る</a><a class="more" href="https://github.com/himatsukuri-kobo/gas-sales-report" target="_blank" rel="noopener">View code</a></div>
           </div>
         </article>
-        <article class="story" id="w-gas-invoice" data-index="3">
+        <article class="story" id="w-gas-invoice" data-index="4">
           <header class="story-head">
-            <span class="story-no">(04)</span>
+            <span class="story-no">(05)</span>
             <span class="story-name">見積書・請求書の自動作成</span>
             <span class="story-cat">スプレッドシート・Excel の自動化</span>
           </header>
@@ -137,9 +153,9 @@
             <div class="story-links"><a class="more" href="demos/gas-invoice/">デモを触る</a><a class="more" href="https://github.com/himatsukuri-kobo/gas-invoice" target="_blank" rel="noopener">View code</a></div>
           </div>
         </article>
-        <article class="story" id="w-gas-form-router" data-index="4">
+        <article class="story" id="w-gas-form-router" data-index="5">
           <header class="story-head">
-            <span class="story-no">(05)</span>
+            <span class="story-no">(06)</span>
             <span class="story-name">フォームの自動仕分け・通知</span>
             <span class="story-cat">スプレッドシート・Excel の自動化</span>
           </header>
@@ -153,9 +169,9 @@
             <div class="story-links"><a class="more" href="demos/gas-form-router/">デモを触る</a><a class="more" href="https://github.com/himatsukuri-kobo/gas-form-router" target="_blank" rel="noopener">View code</a></div>
           </div>
         </article>
-        <article class="story" id="w-inquiry-assistant" data-index="5">
+        <article class="story" id="w-inquiry-assistant" data-index="6">
           <header class="story-head">
-            <span class="story-no">(06)</span>
+            <span class="story-no">(07)</span>
             <span class="story-name">問い合わせの分類・返信の下書き（AI）</span>
             <span class="story-cat">AI を使った業務の自動化</span>
           </header>
@@ -169,9 +185,9 @@
             <div class="story-links"><a class="more" href="demos/inquiry-assistant/">デモを触る</a><a class="more" href="https://github.com/himatsukuri-kobo/inquiry-assistant" target="_blank" rel="noopener">View code</a></div>
           </div>
         </article>
-        <article class="story" id="w-manual-qa" data-index="6">
+        <article class="story" id="w-manual-qa" data-index="7">
           <header class="story-head">
-            <span class="story-no">(07)</span>
+            <span class="story-no">(08)</span>
             <span class="story-name">社内マニュアル AI チャット</span>
             <span class="story-cat">AI を使った業務の自動化</span>
           </header>
@@ -185,9 +201,9 @@
             <div class="story-links"><a class="more" href="demos/manual-qa/">デモを触る</a><a class="more" href="https://github.com/himatsukuri-kobo/manual-qa" target="_blank" rel="noopener">View code</a></div>
           </div>
         </article>
-        <article class="story" id="w-line-assistant" data-index="7">
+        <article class="story" id="w-line-assistant" data-index="8">
           <header class="story-head">
-            <span class="story-no">(08)</span>
+            <span class="story-no">(09)</span>
             <span class="story-name">LINE 自動応答と前日リマインド</span>
             <span class="story-cat">LINE 連携</span>
           </header>
@@ -208,7 +224,7 @@
     <section class="statement statement-screens">
       <img src="images/mood/system-screens.jpg" alt="" loading="lazy" width="1800" height="1100">
       <dl class="figures">
-        <div class="fade"><dt>公開している作品</dt><dd>8<small>件</small></dd></div>
+        <div class="fade"><dt>公開している作品</dt><dd>9<small>件</small></dd></div>
         <div class="fade"><dt>毎月のサーバー費用</dt><dd>0<small>円〜</small></dd></div>
         <div class="fade"><dt>ご相談・お見積もり</dt><dd>無料</dd></div>
         <div class="fade"><dt>お返事</dt><dd>24<small>時間以内</small></dd></div>
@@ -239,7 +255,7 @@
           <span class="label">03 — MENU</span>
           <h3>AI を使った業務の自動化</h3>
           <p>問い合わせの振り分け・返信の下書き・社内マニュアルの Q&amp;A</p>
-          <span class="bento-foot"><span class="price">3万円〜</span><span class="count">作品 2件 →</span></span>
+          <span class="bento-foot"><span class="price">3万円〜</span><span class="count">作品 3件 →</span></span>
         </a>
         <a class="bento-card reveal is-wide" href="#works" data-filter="line">
           <span class="label">04 — MENU</span>

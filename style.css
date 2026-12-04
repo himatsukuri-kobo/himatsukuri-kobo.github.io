@@ -351,3 +351,4 @@ h1.poem { font-size: clamp(1.6rem, 2.7vw, 2.6rem); }
 /* 同意のチェックボックス: 入力欄用の「横幅いっぱい」を打ち消す */
 .contact-form label.agree { display: flex !important; align-items: flex-start; gap: 12px; line-height: 1.7; cursor: pointer; }
 .contact-form label.agree > input[type="checkbox"] { display: block; width: 18px; height: 18px; flex: none; margin: 3px 0 0; padding: 0; border: 0; accent-color: var(--ink); }
+.story-note { font-size: .82rem; color: var(--muted, #666); margin: 10px 0 18px; padding-left: 12px; border-left: 2px solid currentColor; }
