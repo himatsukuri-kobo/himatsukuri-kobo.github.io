@@ -343,3 +343,8 @@ h1.poem { font-size: clamp(1.6rem, 2.7vw, 2.6rem); }
 @media (min-width: 900px) {
   .services .bento-card:not(.bento-consult) { grid-template-columns: 100px minmax(0, 1.25fr) minmax(0, 1fr) 200px; }
 }
+
+/* システムらしい背景（作品の画面・ソースコード） */
+.statement-screens img { filter: saturate(.7) brightness(.42) !important; }
+.statement-dark img { filter: brightness(.85) !important; object-position: right center; }
+.statement-dark::after { background: linear-gradient(90deg, rgba(11, 14, 17, .92) 0%, rgba(11, 14, 17, .7) 45%, rgba(11, 14, 17, .1) 100%); }
