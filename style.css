@@ -348,3 +348,6 @@ h1.poem { font-size: clamp(1.6rem, 2.7vw, 2.6rem); }
 .statement-screens img { filter: saturate(.7) brightness(.42) !important; }
 .statement-dark img { filter: brightness(.85) !important; object-position: right center; }
 .statement-dark::after { background: linear-gradient(90deg, rgba(11, 14, 17, .92) 0%, rgba(11, 14, 17, .7) 45%, rgba(11, 14, 17, .1) 100%); }
+/* 同意のチェックボックス: 入力欄用の「横幅いっぱい」を打ち消す */
+.contact-form label.agree { display: flex !important; align-items: flex-start; gap: 12px; line-height: 1.7; cursor: pointer; }
+.contact-form label.agree > input[type="checkbox"] { display: block; width: 18px; height: 18px; flex: none; margin: 3px 0 0; padding: 0; border: 0; accent-color: var(--ink); }
