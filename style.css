@@ -262,3 +262,84 @@ h1.poem { font-size: clamp(1.6rem, 2.7vw, 2.6rem); }
   .float-card { display: none; }
   .ft { padding-bottom: 40px; }
 }
+
+/* =========================================================
+   ボタン（相談する・相談を申し込む・送信する など）
+   丸い矢印アイコンつきのピル。乗せると、真鍮色が左から満ちて、矢印が斜め上に抜ける
+   ========================================================= */
+.btn-fancy {
+  --btn-bg: var(--ink); --btn-fg: #fff; --btn-fill: var(--accent); --btn-icon-bg: #fff; --btn-icon-fg: var(--ink);
+  position: relative; isolation: isolate; overflow: hidden;
+  display: inline-flex; align-items: center; gap: 14px;
+  padding: 6px 6px 6px 22px; border-radius: 999px; border: 1px solid var(--btn-bg);
+  background: var(--btn-bg); color: var(--btn-fg); text-decoration: none; cursor: pointer;
+  font: inherit; font-size: .84rem; letter-spacing: .08em; white-space: nowrap;
+  transition: color .5s var(--ease), border-color .5s var(--ease), box-shadow .5s var(--ease);
+}
+.btn-fancy::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--btn-fill); border-radius: inherit; transform: translateX(-101%); transition: transform .6s var(--ease); }
+.btn-fancy:hover::before, .btn-fancy:focus-visible::before { transform: none; }
+.btn-fancy:hover { border-color: var(--btn-fill); box-shadow: 0 14px 30px -14px rgba(185, 119, 43, .7); }
+.btn-icon { position: relative; overflow: hidden; display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--btn-icon-bg); color: var(--btn-icon-fg); flex: none; transition: transform .5s var(--ease); }
+.btn-icon svg { width: 13px; height: 13px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; transition: transform .45s var(--ease); }
+.btn-fancy:hover .btn-icon { transform: rotate(45deg); }
+.btn-fancy:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.btn-ghost { --btn-bg: transparent; --btn-fg: var(--ink); --btn-icon-bg: var(--ink); --btn-icon-fg: #fff; border-color: var(--ink); }
+.btn-ghost:hover { --btn-fg: #fff; color: #fff; }
+.btn-light { --btn-bg: #fff; --btn-fg: var(--ink); --btn-icon-bg: var(--ink); --btn-icon-fg: #fff; border-color: #fff; }
+.btn-light:hover { color: #fff; }
+.btn-fancy.submit { justify-self: start; font-size: .88rem; padding: 7px 7px 7px 26px; }
+.btn-fancy.submit:disabled { opacity: .5; cursor: wait; }
+.hd .btn-fancy.hd-cta { padding: 4px 4px 4px 16px; gap: 10px; font-size: .78rem; }
+.hd .btn-fancy.hd-cta .btn-icon { width: 26px; height: 26px; }
+
+/* ---------- はじまりの文（具体的に） ---------- */
+.intro-lead { font-size: clamp(.95rem, 1.3vw, 1.05rem); line-height: 2.1; color: var(--ink-2); max-width: 30em; }
+.intro-tags { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.intro-tags li { font-size: .74rem; letter-spacing: .06em; padding: .35em 1em; border: 1px solid var(--line); border-radius: 999px; color: var(--ink-2); background: rgba(255, 255, 255, .35); }
+.intro-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+/* ---------- 写真の上の数字 ---------- */
+.figures { position: relative; margin: 0 auto; padding: 0 var(--pad); width: 100%; max-width: 1200px; display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; color: #fff; }
+.figures > div { padding: 28px 20px; border-top: 1px solid rgba(255, 255, 255, .35); }
+.figures dt { font-size: .74rem; letter-spacing: .1em; color: rgba(255, 255, 255, .75); }
+.figures dd { margin: 8px 0 0; font-family: var(--serif); font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1.1; }
+.figures dd small { font-family: var(--sans); font-size: .9rem; margin-left: 4px; color: rgba(255, 255, 255, .8); }
+
+/* ---------- 写真の上の案内 ---------- */
+.statement-cta { position: relative; padding: 0 var(--pad); color: #fff; display: grid; gap: 18px; justify-items: start; max-width: 720px; margin-left: 10%; }
+.statement-cta h2 { font-family: var(--serif); font-size: clamp(1.6rem, 3.2vw, 2.4rem); letter-spacing: .08em; }
+.statement-cta p { color: rgba(255, 255, 255, .82); font-size: .92rem; }
+.label-light { color: rgba(255, 255, 255, .7); }
+
+/* ---------- 右下のカード ---------- */
+.float-card { display: flex !important; align-items: center; gap: 14px; max-width: none; padding: 12px 12px 12px 18px; border-radius: 999px; background: rgba(21, 24, 27, .9); color: #fff; box-shadow: 0 18px 40px -18px rgba(0, 0, 0, .5); }
+.float-card .float-text { display: grid; line-height: 1.45; border: 0; }
+.float-card .float-text small { font-size: .62rem; letter-spacing: .14em; color: var(--accent); }
+.float-card .float-text b { font-weight: 600; font-size: .82rem; }
+.float-card .float-text span { font-size: .72rem; color: #b9c0c6; border: 0; }
+.float-card .btn-icon { --btn-icon-bg: #fff; background: #fff; color: var(--ink); width: 30px; height: 30px; }
+.float-card:hover .btn-icon { transform: rotate(45deg); }
+.float-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 0 rgba(185, 119, 43, .6); animation: pulse 2s infinite; flex: none; }
+@keyframes pulse { 70% { box-shadow: 0 0 0 10px rgba(185, 119, 43, 0); } 100% { box-shadow: 0 0 0 0 rgba(185, 119, 43, 0); } }
+
+/* スポット相談の帯のボタン */
+.consult-side .btn-fancy { margin-top: 6px; }
+
+@media (min-width: 900px) {
+  .figures { grid-template-columns: repeat(4, 1fr); }
+  .figures > div { padding: 32px 28px 32px 0; }
+}
+@media (max-width: 899px) {
+  .float-card { display: none !important; }
+  .statement-cta { margin-left: 0; }
+}
+@media (prefers-reduced-motion: reduce) { .float-dot { animation: none; } }
+/* 写真の上の数字を読みやすく */
+.statement:not(.statement-dark) img { filter: saturate(.5) brightness(.32) blur(1px); }
+.statement::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(15, 17, 19, .55), rgba(15, 17, 19, .15)); pointer-events: none; }
+.statement > *:not(img) { z-index: 1; }
+/* できること: 名前が途中で折れないように */
+.services .bento-card h3 { font-size: clamp(1.15rem, 1.7vw, 1.5rem); }
+@media (min-width: 900px) {
+  .services .bento-card:not(.bento-consult) { grid-template-columns: 100px minmax(0, 1.25fr) minmax(0, 1fr) 200px; }
+}

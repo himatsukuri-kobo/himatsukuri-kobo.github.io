@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ひまつくり工房｜その手作業、仕組みに置きかえます</title>
-  <meta name="description" content="スプレッドシートの自動化、小さな業務 Web ツール、AI・LINE を使った業務の自動化。手作業を片付けて、お客さまの「ひま」をつくる開発工房です。">
+  <meta name="description" content="スプレッドシートの自動化、小さな業務 Web ツール、AI・LINE を使った業務の自動化、iOS アプリの開発・リリース代行。手作業を片付けて、お客さまの「ひま」をつくる開発工房です。">
   <meta property="og:title" content="ひまつくり工房">
   <meta property="og:description" content="その手作業、仕組みに置きかえます。業務の自動化と小さなツールの開発工房">
   <meta property="og:image" content="https://himatsukuri-kobo.github.io/images/logo-512.png">
@@ -25,7 +25,7 @@
       <a href="#flow">進め方</a>
       <a href="#faq">よくある質問</a>
     </nav>
-    <a class="hd-cta" href="#contact">相談する<span class="box" aria-hidden="true">→</span></a>
+    <a class="btn-fancy hd-cta" href="#contact"><span class="btn-label">相談する</span><span class="btn-icon" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 12L12 4M6 4h6v6"/></svg></span></a>
     <button class="hd-menu" type="button" aria-label="メニュー" aria-expanded="false"><span></span><span></span></button>
   </header>
   <div class="drawer" hidden>
@@ -49,16 +49,13 @@
           <span class="line nw">その手作業、</span>
           <span class="line nw">仕組みに置きかえます。</span>
         </h1>
-        <div class="poem poem-sm">
-          <p class="line">毎週の集計に、一時間。</p>
-          <p class="line">予約の電話に、毎日何十分。</p>
-          <p class="line">その時間は、本当は</p>
-          <p class="line">なんのための時間だろう。</p>
-        </div>
-        <div class="poem poem-sm">
-          <p class="line">ひまつくり工房は、</p>
-          <p class="line">手作業を小さな仕組みに置きかえて、</p>
-          <p class="line">あなたの「ひま」をつくります。</p>
+        <p class="intro-lead fade">スプレッドシートの自動化、業務 Web ツール、AI・LINE 連携、iOS アプリまで。小さなお店・会社の毎日の手作業を、すぐ効く仕組みに置きかえる個人の開発工房です。</p>
+        <ul class="intro-tags fade">
+          <li>集計・帳票の自動化</li><li>予約・在庫の管理画面</li><li>AI で問い合わせ対応</li><li>LINE 自動応答</li><li>iOS アプリ</li>
+        </ul>
+        <div class="intro-actions fade">
+          <a class="btn-fancy" href="#works"><span class="btn-label">作品を見る</span><span class="btn-icon" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 12L12 4M6 4h6v6"/></svg></span></a>
+          <a class="btn-fancy btn-ghost" href="#contact"><span class="btn-label">無料で相談する</span><span class="btn-icon" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 12L12 4M6 4h6v6"/></svg></span></a>
         </div>
         <a class="scroll fade" href="#works">Scroll<span aria-hidden="true"></span></a>
       </div>
@@ -207,15 +204,15 @@
       </div>
     </section>
 
-    <!-- 3. 写真に文を重ねる -->
+    <!-- 3. 数字で見る（写真の上） -->
     <section class="statement">
       <img src="images/mood/mood-3.jpg" alt="" loading="lazy" width="1800" height="1200">
-      <div class="statement-text">
-        <p class="line">大きなシステムより、</p>
-        <p class="line">すぐ効く、小さな仕組みを。</p>
-        <p class="line line-gap">道具は、よく手入れされた</p>
-        <p class="line">はさみのように。</p>
-      </div>
+      <dl class="figures">
+        <div class="fade"><dt>公開している作品</dt><dd>8<small>件</small></dd></div>
+        <div class="fade"><dt>毎月のサーバー費用</dt><dd>0<small>円〜</small></dd></div>
+        <div class="fade"><dt>ご相談・お見積もり</dt><dd>無料</dd></div>
+        <div class="fade"><dt>お返事</dt><dd>24<small>時間以内</small></dd></div>
+      </dl>
     </section>
 
     <!-- 4. できること -->
@@ -250,21 +247,27 @@
           <p>よくある質問への自動返信、予約の前日リマインド</p>
           <span class="bento-foot"><span class="price">3万円〜</span><span class="count">作品 1件 →</span></span>
         </a>
+        <a class="bento-card reveal " href="#contact" data-filter="ios" data-topic="iOS アプリの開発・リリース代行">
+          <span class="label">05 — MENU</span>
+          <h3>iOS アプリの開発・リリース代行</h3>
+          <p>Swift / SwiftUI でのアプリ開発、App Store・TestFlight への申請と審査対応の代行、いまあるアプリのご相談</p>
+          <span class="bento-foot"><span class="price">3万円〜</span><span class="count">相談する →</span></span>
+        </a>
         <div class="bento-card bento-consult reveal">
           <div class="consult-head">
-            <span class="label">05 — SPOT CONSULTING</span>
+            <span class="label">06 — SPOT CONSULTING</span>
             <span class="badge-new">エンジニアでない方へ</span>
           </div>
           <div class="consult-body">
             <div>
               <h3>AI 導入のスポット相談</h3>
               <p>エンジニアではないけれど、AI を使って仕事の仕組みを入れたい方に。60分（オンライン通話 または チャット）。</p>
-              <ul class="consult-items"><li>いまの業務をうかがい、AI や自動化で楽になるところを一緒に洗い出す</li><li>ChatGPT・Claude・既製のサービス・作る、のどれが合うかを整理</li><li>かかる費用（月額・利用料・作る場合の目安）と、注意点（情報の扱い）をお伝え</li><li>相談のあとに、次にやることをまとめたメモをお送り</li></ul>
+              <ul class="consult-items"><li>いまの業務をうかがい、AI や自動化で楽になるところを一緒に洗い出す</li><li>ChatGPT・Gemini・Claude・既製のサービス・作る、のどれが合うかを整理</li><li>かかる費用（月額・利用料・作る場合の目安）と、注意点（情報の扱い）をお伝え</li><li>相談のあとに、次にやることをまとめたメモをお送り</li></ul>
             </div>
             <div class="consult-side">
               <span class="price">5,000円〜</span>
               <span class="small muted">価格は調整中</span>
-              <a class="pill pill-dark" href="#contact" data-topic="AI 導入のスポット相談">相談を申し込む</a>
+              <a class="btn-fancy btn-light" href="#contact" data-topic="AI 導入のスポット相談"><span class="btn-label">相談を申し込む</span><span class="btn-icon" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 12L12 4M6 4h6v6"/></svg></span></a>
             </div>
           </div>
         </div>
@@ -302,7 +305,7 @@
         </article>
       </div>
       <dl class="cost-notes fade">
-        <div><dt>AI の利用料</dt><dd>使った分だけの料金です。月の上限を決めて使いすぎを防ぎます。個人のお客さまは、ご自身の Claude の契約で動く形も選べます。</dd></div>
+        <div><dt>AI の利用料</dt><dd>ChatGPT・Gemini・Claude など、目的と予算に合う AI を選びます。どれも使った分だけの料金なので、月の上限を決めて使いすぎを防ぎます。個人のお客さまは、ご自身の契約（ChatGPT・Gemini・Claude）で動く形も選べます。</dd></div>
         <div><dt>いま使っているものを活かす</dt><dd>Google Workspace・LINE・Slack・Chatwork など、お持ちのサービスの上に作ります。</dd></div>
         <div><dt>費用は先にお見積もり</dt><dd>毎月の費用の目安も、作る前にお出しします。クラウドの料金や無料枠は、そのときの条件で確かめます。</dd></div>
       </dl>
@@ -340,12 +343,14 @@
       </div>
     </section>
 
-    <!-- 8. 写真に文を重ねる（ご相談の前） -->
+    <!-- 8. ご相談への案内（写真の上） -->
     <section class="statement statement-dark">
       <img src="images/mood/mood-4.jpg" alt="" loading="lazy" width="1800" height="1200">
-      <div class="statement-text">
-        <p class="line">まずは、いまの手作業を</p>
-        <p class="line">聞かせてください。</p>
+      <div class="statement-cta fade">
+        <p class="label label-light">— Contact</p>
+        <h2>ご相談・お見積もりは無料です</h2>
+        <p>「これって自動化できる？」の段階でもかまいません。フォーム・メール・LINE から、気軽にご連絡ください。</p>
+        <a class="btn-fancy btn-light" href="#contact"><span class="btn-label">相談する</span><span class="btn-icon" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 12L12 4M6 4h6v6"/></svg></span></a>
       </div>
     </section>
 
@@ -382,6 +387,7 @@
             <option>小さな業務 Web ツール</option>
             <option>AI を使った業務の自動化</option>
             <option>LINE 連携</option>
+            <option>iOS アプリの開発・リリース代行</option>
             <option>AI 導入のスポット相談</option>
             <option>その他・まだ決まっていない</option>
           </select>
@@ -389,7 +395,7 @@
         <label>ご相談の内容<span class="req">必須</span><textarea name="message" rows="6" required maxlength="2000" placeholder="例）毎週、3つのシートから売上をまとめて報告書を作るのに1時間かかっています。"></textarea></label>
         <label class="hp" aria-hidden="true">この欄は空のままにしてください<input name="website" tabindex="-1" autocomplete="off"></label>
         <label class="agree"><input type="checkbox" name="agree" required> いただいた情報は、このご相談への返信のためだけに使います（同意する）</label>
-        <button type="submit" class="submit">送信する<span class="box" aria-hidden="true">→</span></button>
+        <button type="submit" class="btn-fancy submit"><span class="btn-label">送信する</span><span class="btn-icon" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 12L12 4M6 4h6v6"/></svg></span></button>
         <p class="form-status" role="status" aria-live="polite"></p>
       </form>
     </section>
@@ -401,9 +407,10 @@
   </footer>
 
   <!-- 右下の小さなカード -->
-  <a class="float-card" href="#service" data-topic-link>
-    <small>New</small>
-    <span>AI 導入のスポット相談<br><b>5,000円〜</b> はじめました</span>
+  <a class="float-card" href="#service">
+    <span class="float-dot" aria-hidden="true"></span>
+    <span class="float-text"><small>New — Spot consulting</small><b>AI 導入のスポット相談</b><span>60分 5,000円〜</span></span>
+    <span class="btn-icon" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4 12L12 4M6 4h6v6"/></svg></span>
   </a>
 
   <script>
