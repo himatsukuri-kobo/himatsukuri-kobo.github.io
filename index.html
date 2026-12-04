@@ -501,10 +501,16 @@
       const slow = setTimeout(() => say('送信しています。少し時間がかかっています。このままお待ちください…'), 8000);
       const timer = setTimeout(() => ctrl.abort(), 60000);
       try {
-        await fetch(endpoint, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(data), signal: ctrl.signal });
+        // text/plain で送ると事前確認（preflight）なしで送れて、Google の返事（JSON）も読める
+        const res = await fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(data), signal: ctrl.signal });
+        const out = await res.json().catch(() => ({ ok: false }));
+        if (!out.ok) {
+          say((out.error || '送信できませんでした。') + ' うまくいかないときは、メールか LINE でご連絡ください。', 'error');
+          return;
+        }
         form.reset(); say('');
         form.classList.add('is-done');
-        form.insertAdjacentHTML('beforeend', '<div class="form-done" role="status"><span class="form-done-mark" aria-hidden="true">✓</span><strong>送信しました</strong><p>ご相談ありがとうございます。入力いただいたメールアドレスに、受け付けのメールをお送りしました。24時間以内にお返事します。</p><p class="small muted">確認のメールが届かないときは、迷惑メールのフォルダもご確認ください。</p><button type="button" class="more form-again">もう1件送る</button></div>');
+        form.insertAdjacentHTML('beforeend', '<div class="form-done" role="status"><span class="form-done-mark" aria-hidden="true">✓</span><strong>送信しました</strong><p>' + (out.no ? '受付番号 ' + out.no + '<br>' : '') + 'ご相談ありがとうございます。入力いただいたメールアドレスに、受け付けのメールをお送りしました。24時間以内にお返事します。</p><p class="small muted">確認のメールが届かないときは、迷惑メールのフォルダもご確認ください。</p><button type="button" class="more form-again">もう1件送る</button></div>');
         form.querySelector('.form-again').addEventListener('click', () => { form.querySelector('.form-done').remove(); form.classList.remove('is-done'); say(''); });
         form.scrollIntoView({ behavior: 'smooth', block: 'center' });
       } catch (err) {
