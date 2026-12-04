@@ -42,10 +42,10 @@
           </div>
         </div>
         <dl class="facts reveal">
-          <div><dt>エンジニア歴</dt><dd><span data-years-since="2018-10">8</span><small>年</small></dd><dd class="sub">2018年10月から・C# 中心</dd></div>
           <div><dt>作品</dt><dd>8<small>件</small></dd><dd class="sub">ソースコードを公開</dd></div>
           <div><dt>ご相談・お見積もり</dt><dd>0<small>円</small></dd><dd class="sub">チャットで完結</dd></div>
           <div><dt>返信</dt><dd>24<small>時間以内</small></dd><dd class="sub">平日夜・土日に対応</dd></div>
+          <div><dt>得意な技術</dt><dd>4<small>分野</small></dd><dd class="sub">C#・GAS・Python・TypeScript</dd></div>
         </dl>
       </div>
       <div class="hero-visual reveal" aria-hidden="true">
@@ -270,13 +270,6 @@
   </footer>
 
   <script>
-    // エンジニア歴: 開始年月から今日までの満年数（ページを開いた日で計算する）
-    document.querySelectorAll('[data-years-since]').forEach(el => {
-      const [y, m] = el.dataset.yearsSince.split('-').map(Number);
-      const now = new Date();
-      el.textContent = String(now.getFullYear() - y - (now.getMonth() + 1 < m ? 1 : 0));
-    });
-
     // 画面に入ったらふわっと出す（動きを減らす設定の人には出さない）
     const io = 'IntersectionObserver' in window ? new IntersectionObserver(entries => {
       entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } });
