@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>予約・在庫・顧客管理の小さな業務 Web ツールを開発｜スマホ対応｜ひまつくり工房</title>
+  <meta name="description" content="電話と紙の予約、Excel の在庫表、顧客の台帳を、スマホでも使える小さな Web ツールにします。予約管理・在庫管理のデモあり。8万円から。サーバー代は月数百円〜が目安です。">
+  <link rel="canonical" href="https://himatsukuri-kobo.github.io/services/web/">
+  <meta property="og:title" content="予約・在庫・顧客管理の小さな業務 Web ツールを開発｜スマホ対応｜ひまつくり工房">
+  <meta property="og:description" content="電話と紙の予約、Excel の在庫表、顧客の台帳を、スマホでも使える小さな Web ツールにします。予約管理・在庫管理のデモあり。8万円から。サーバー代は月数百円〜が目安です。">
+  <meta property="og:image" content="https://himatsukuri-kobo.github.io/images/works/booking-manager.jpg">
+  <meta property="og:url" content="https://himatsukuri-kobo.github.io/services/web/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ひまつくり工房">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="../../images/logo.svg" type="image/svg+xml">
+  <link rel="preload" href="../../fonts/noto-sans-jp-sub.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../fonts/schibsted-grotesk-sub.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ProfessionalService","@id":"https://himatsukuri-kobo.github.io/#org","name":"ひまつくり工房","url":"https://himatsukuri-kobo.github.io/","logo":"https://himatsukuri-kobo.github.io/images/logo-512.png","image":"https://himatsukuri-kobo.github.io/images/logo-512.png","description":"小さなお店・会社の手作業を減らす、業務の自動化と小さなツールの開発。","areaServed":{"@type":"Country","name":"JP"},"availableLanguage":"ja"},{"@type":"Service","name":"小さな業務 Web ツールの開発","description":"電話と紙の予約、Excel の在庫表、顧客の台帳を、スマホでも使える小さな Web ツールにします。予約管理・在庫管理のデモあり。8万円から。サーバー代は月数百円〜が目安です。","url":"https://himatsukuri-kobo.github.io/services/web/","areaServed":{"@type":"Country","name":"JP"},"provider":{"@id":"https://himatsukuri-kobo.github.io/#org"},"offers":[{"@type":"Offer","url":"https://himatsukuri-kobo.github.io/services/web/","priceCurrency":"JPY","itemOffered":{"@type":"Service","name":"小さな業務 Web ツール"},"priceSpecification":{"@type":"PriceSpecification","minPrice":"80000","priceCurrency":"JPY"}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ひまつくり工房","item":"https://himatsukuri-kobo.github.io/"},{"@type":"ListItem","position":2,"name":"小さな業務 Web ツールの開発","item":"https://himatsukuri-kobo.github.io/services/web/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"予約以外の管理もできますか？","acceptedAnswer":{"@type":"Answer","text":"はい。申込み・在庫・顧客・案件など、「入力して、一覧で見て、絞り込んで、CSV で出す」形のものが得意です。"}},{"@type":"Question","name":"毎月の費用はかかりますか？","acceptedAnswer":{"@type":"Answer","text":"サーバー代（お客さまのご契約）だけです。小さなツールなら月数百円〜数千円が目安です。作る前に目安をお出しします。"}},{"@type":"Question","name":"納品後に自分たちで直せますか？","acceptedAnswer":{"@type":"Answer","text":"ソースコード一式と、設置・設定の手順書をお渡しします。ほかのエンジニアにも引き継げる、一般的な作りにします。"}},{"@type":"Question","name":"ホットペッパービューティーなどの予約サイトと連携できますか？","acceptedAnswer":{"@type":"Answer","text":"誰でも使える公開の連携の仕組み（API）がないため、直接の接続はお約束できません。そのかわり、お店に届く予約の通知を読み取って台帳に取り込み、二重予約の確認や経路ごとの集計までを一つの画面で管理する形をご提案できます。"}},{"@type":"Question","name":"決済の機能も作れますか？","acceptedAnswer":{"@type":"Answer","text":"決済の仕組みはお受けしていません。必要な場合は、外部の決済サービスへのリンクでご相談ください。"}}]}]}</script>
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="hd">
+    <div class="wrap hd-inner">
+      <a class="brand" href="../../"><img src="../../images/logo.svg" alt="" width="28" height="28"><span>ひまつくり工房</span></a>
+      <nav class="hd-nav" aria-label="サイト内">
+        <a href="../../#works">作品</a>
+        <a href="../../#service">料金</a>
+        <a href="../../#cost">毎月の費用</a>
+        <a href="../../#flow">進め方</a>
+        <a href="../../#faq">よくある質問</a>
+      </nav>
+      <a class="btn btn-dark btn-sm" href="../../?topic=%E5%B0%8F%E3%81%95%E3%81%AA%E6%A5%AD%E5%8B%99%20Web%20%E3%83%84%E3%83%BC%E3%83%AB#contact">無料で相談する</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="svc-hero" aria-labelledby="svc-title">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="現在地"><a href="../../">ひまつくり工房</a><span aria-hidden="true">/</span><a href="../../#service">できることと料金</a><span aria-hidden="true">/</span><span>小さな業務 Web ツールの開発</span></nav>
+        <div class="svc-hero-inner">
+          <div class="svc-copy">
+            <h1 id="svc-title" class="h1 svc-h1"><span class="ph">小さな</span><span class="ph">業務</span> <span class="ph">Web</span> <span class="ph">ツールの</span><span class="ph">開発</span></h1>
+            <p class="hero-lead">予約・申込み・在庫・顧客など、「入力して、一覧で見て、絞り込んで、CSV で出す」形の管理画面を作ります。スマホ対応・ログイン付き。既製のサービスで足りるときは、そちらをおすすめすることもあります。</p>
+            <div class="hero-actions">
+              <a class="btn btn-accent" href="../../?topic=%E5%B0%8F%E3%81%95%E3%81%AA%E6%A5%AD%E5%8B%99%20Web%20%E3%83%84%E3%83%BC%E3%83%AB#contact">無料で相談する<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+              <a class="btn btn-line" href="../../#works">ほかの作品を見る</a>
+            </div>
+          </div>
+          <div class="svc-price-card">
+            <p class="svc-price-label">料金の目安</p>
+            <div class="svc-price"><span class="svc-price-name">小さな業務 Web ツール</span><b>8万円〜</b></div>
+            <p class="svc-price-foot">内容をうかがってから、範囲・金額・納期をお見積もりします（無料）。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="service svc-body" aria-label="内容">
+      <div class="wrap">
+        <div class="svc-cols">
+          <div>
+            <h2 class="svc-h">こんな方に</h2>
+            <ul class="checks"><li>電話と紙の台帳で予約を受けていて、二重予約が心配</li><li>在庫を Excel で管理していて、何人かで同時に使えない</li><li>お店独自のルールがあり、既製のサービスが合わない</li><li>毎月の利用料を抑えたい</li></ul>
+          </div>
+          <div>
+            <h2 class="svc-h">できること・含まれるもの</h2>
+            <ul class="checks"><li>入力フォームと、一覧・管理画面（ログイン付き）</li><li>カレンダー・検索・CSV 出力・設定画面（内容による）</li><li>予約・申込み時のお知らせ、前日のリマインド（内容による）</li><li>今の Excel・CSV からのデータの移し替え（内容による）</li><li>ソースコード一式と、設置・設定の手順書</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="works" aria-labelledby="svc-works">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 id="svc-works" class="h2">関係する作品</h2>
+          <p class="sec-lead">実際のお店・会社を想定して作ったデモです。ブラウザで触れて、ソースコードも公開しています。</p>
+        </div>
+        <div class="work-list is-all">
+          <article class="work">
+            <a class="work-shot" href="../../demos/booking-manager/" tabindex="-1" aria-hidden="true"><img src="../../images/works/booking-manager.jpg" alt="" loading="lazy" width="1200" height="750"></a>
+            <div class="work-body">
+              <h3 class="work-title"><span class="ph">小さな</span><span class="ph">お店・</span><span class="ph">教室向け</span> <span class="ph">予約管理ツール</span></h3>
+              <p class="work-lead"><span class="ph">ヨガ教室・</span><span class="ph">美容室・</span><span class="ph">整体院の</span><span class="ph">3業種に</span><span class="ph">切り替えられる</span><span class="ph"></span> <span class="ph">Web</span> <span class="ph">予約。</span><span class="ph">担当の</span><span class="ph">指名・</span><span class="ph">クラスの</span><span class="ph">定員・</span><span class="ph">確認メールと</span><span class="ph">前日の</span><span class="ph">お知らせ・</span><span class="ph">お客さま自身の</span><span class="ph">変更キャンセル・</span><span class="ph">電話予約。</span></p>
+              <div class="work-links"><a class="btn btn-light btn-sm" href="../../demos/booking-manager/">デモを触る<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><a class="link-ext" href="https://github.com/himatsukuri-kobo/booking-manager" target="_blank" rel="noopener">ソースコード<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a></div>
+            </div>
+          </article>
+          <article class="work">
+            <a class="work-shot" href="../../demos/inventory-manager/" tabindex="-1" aria-hidden="true"><img src="../../images/works/inventory-manager.jpg" alt="" loading="lazy" width="1200" height="750"></a>
+            <div class="work-body">
+              <h3 class="work-title"><span class="ph">在庫・</span><span class="ph">発注の</span><span class="ph">管理ツール</span></h3>
+              <p class="work-lead"><span class="ph">在庫が</span><span class="ph">発注点を</span><span class="ph">下回ったら</span><span class="ph">知らせ、</span><span class="ph">仕入先ごとの</span><span class="ph">発注リストと</span><span class="ph">発注書を</span><span class="ph">作る、</span><span class="ph">お店の</span><span class="ph">PC・</span><span class="ph">タブレット向けの</span><span class="ph"></span> <span class="ph">Web</span> <span class="ph">ツール。</span></p>
+              <div class="work-links"><a class="btn btn-light btn-sm" href="../../demos/inventory-manager/">デモを触る<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><a class="link-ext" href="https://github.com/himatsukuri-kobo/inventory-manager" target="_blank" rel="noopener">ソースコード<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="flow" aria-labelledby="svc-flow">
+      <div class="wrap">
+        <div class="sec-head"><h2 id="svc-flow" class="h2">進め方</h2></div>
+        <ol class="steps"><li><span class="step-no">1</span><h3>ご相談</h3><p>いまの作業のしかたと、困っていることを教えてください。</p><span class="step-tag">無料・チャットで</span></li><li><span class="step-no">2</span><h3>お見積もり</h3><p>作るものの範囲・金額・納期・毎月の費用を、文章でお出しします。</p><span class="step-tag">無料・2〜3日</span></li><li><span class="step-no">3</span><h3>作成と途中の確認</h3><p>途中で動くところをお見せします。直したいところはその場で。</p><span class="step-tag">週1回の確認</span></li><li><span class="step-no">4</span><h3>納品・サポート</h3><p>使い方の説明と手順書つき。納品後の不具合は無料で直します。</p><span class="step-tag">手順書つき</span></li></ol>
+      </div>
+    </section>
+
+    <section class="faq" aria-labelledby="svc-faq">
+      <div class="wrap faq-inner">
+        <h2 id="svc-faq" class="h2">よくある質問</h2>
+        <div class="faq-list"><details><summary>予約以外の管理もできますか？</summary><p>はい。申込み・在庫・顧客・案件など、「入力して、一覧で見て、絞り込んで、CSV で出す」形のものが得意です。</p></details><details><summary>毎月の費用はかかりますか？</summary><p>サーバー代（お客さまのご契約）だけです。小さなツールなら月数百円〜数千円が目安です。作る前に目安をお出しします。</p></details><details><summary>納品後に自分たちで直せますか？</summary><p>ソースコード一式と、設置・設定の手順書をお渡しします。ほかのエンジニアにも引き継げる、一般的な作りにします。</p></details><details><summary>ホットペッパービューティーなどの予約サイトと連携できますか？</summary><p>誰でも使える公開の連携の仕組み（API）がないため、直接の接続はお約束できません。そのかわり、お店に届く予約の通知を読み取って台帳に取り込み、二重予約の確認や経路ごとの集計までを一つの画面で管理する形をご提案できます。</p></details><details><summary>決済の機能も作れますか？</summary><p>決済の仕組みはお受けしていません。必要な場合は、外部の決済サービスへのリンクでご相談ください。</p></details></div>
+      </div>
+    </section>
+
+    <section class="cta" aria-labelledby="svc-cta">
+      <div class="wrap cta-inner">
+        <div class="cta-copy">
+          <h2 id="svc-cta" class="h2"><span class="nw">まずは、いまの作業を</span><span class="nw">教えてください。</span></h2>
+          <p>相談・お見積もりは無料です。フォーム・メール・LINE のどれからでも、24時間以内にお返事します。対応時間は平日 20:00〜23:00、土日は終日です。</p>
+          <div class="hero-actions">
+            <a class="btn btn-accent" href="../../?topic=%E5%B0%8F%E3%81%95%E3%81%AA%E6%A5%AD%E5%8B%99%20Web%20%E3%83%84%E3%83%BC%E3%83%AB#contact">無料で相談する<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          </div>
+        </div>
+        <nav class="svc-others" aria-label="ほかのサービス"><p>ほかのサービス</p><a href="../../services/sheet/">スプレッドシート・Excel の自動化</a><a href="../../services/ai/">AI を使った業務の自動化</a><a href="../../services/line/">LINE 連携</a><a href="../../services/ios/">iOS アプリの申請代行と開発</a><a href="../../services/review/">AI で作ったアプリの点検・修正</a><a href="../../services/consult/">AI 導入のスポット相談（60分）</a></nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ft">
+    <div class="wrap ft-inner">
+      <div class="ft-brand">
+        <a class="brand" href="../../"><img src="../../images/logo.svg" alt="" width="24" height="24"><span>ひまつくり工房</span></a>
+        <p>業務の自動化と、小さなツール開発。</p>
+      </div>
+      <nav class="ft-nav" aria-label="フッター">
+        <a href="../../#works">作品</a><a href="../../#service">料金</a><a href="../../#cost">毎月の費用</a><a href="../../#flow">進め方</a><a href="../../#faq">よくある質問</a><a href="../../?topic=%E5%B0%8F%E3%81%95%E3%81%AA%E6%A5%AD%E5%8B%99%20Web%20%E3%83%84%E3%83%BC%E3%83%AB#contact">ご相談</a>
+      </nav>
+      <p class="ft-note">作品の中のお店・会社・人物・データはすべて架空です。<br>© 2026 ひまつくり工房</p>
+    </div>
+  </footer>
+</body>
+</html>

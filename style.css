@@ -342,3 +342,40 @@ html.js .stage:not(.is-ready) .win-c { transform: rotateY(-10deg) rotateX(6deg) 
 .ft-nav a:hover, .ft-contact a:hover { color: var(--ink); }
 .ft-note { grid-column: 1 / -1; padding-top: 24px; border-top: 1px solid var(--line); font-size: .8rem; }
 @media (max-width: 760px) { .ft-inner { grid-template-columns: 1fr 1fr; } .ft-brand { grid-column: 1 / -1; } }
+
+/* ---------- 料金の行からサービスの紹介ページへ ---------- */
+.pr-main h3 a { text-decoration: none; }
+.pr-main h3 a:hover { text-decoration: underline; text-decoration-color: var(--line-2); }
+.consult-more { margin-top: 16px; font-size: .9rem; }
+.consult-more a { font-weight: 600; text-decoration-color: var(--accent-line); }
+
+/* ---------- サービスの紹介ページ（services/<id>/） ---------- */
+.svc-hero { padding: clamp(36px, 5vw, 64px) 0 clamp(40px, 5vw, 64px); border-bottom: 1px solid var(--line); }
+.crumbs { display: flex; flex-wrap: wrap; gap: 6px 10px; font-size: .82rem; color: var(--muted); margin-bottom: clamp(20px, 3vw, 32px); }
+.crumbs a { text-decoration: none; }
+.crumbs a:hover { color: var(--ink); text-decoration: underline; }
+.svc-hero-inner { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(260px, 1fr); gap: clamp(28px, 4vw, 56px); align-items: end; }
+.svc-copy { display: grid; gap: 22px; justify-items: start; }
+.svc-h1 { font-size: clamp(2rem, 3.8vw, 3.3rem); }
+.svc-price-card { display: grid; gap: 14px; padding: clamp(20px, 3vw, 28px); border-radius: var(--r); background: var(--accent-soft); border: 1px solid var(--accent-line); }
+.svc-price-label { font-size: .8rem; font-weight: 600; color: #8a5200; letter-spacing: .04em; }
+.svc-price { display: grid; gap: 2px; padding-bottom: 12px; border-bottom: 1px dashed var(--accent-line); }
+.svc-price-name { font-size: .9rem; color: var(--ink-2); }
+.svc-price b { font-family: var(--display); font-weight: 700; font-size: clamp(1.9rem, 3.2vw, 2.5rem); letter-spacing: -.02em; line-height: 1.2; }
+.svc-price small { font-size: .82rem; color: var(--ink-2); }
+.svc-price-foot { font-size: .82rem; color: var(--ink-2); }
+@media (max-width: 900px) { .svc-hero-inner { grid-template-columns: 1fr; align-items: start; } }
+.svc-body { padding: clamp(48px, 6vw, 88px) 0; }
+.svc-cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px clamp(28px, 5vw, 72px); }
+.svc-h { font-family: var(--display); font-weight: 700; font-size: clamp(1.3rem, 2vw, 1.6rem); letter-spacing: -.01em; }
+@media (max-width: 760px) { .svc-cols { grid-template-columns: 1fr; } }
+.svc-note { margin-top: clamp(32px, 4vw, 48px); display: grid; gap: 12px; justify-items: start; padding: clamp(20px, 3vw, 32px); border-radius: var(--r); border: 1px solid var(--line); background: var(--bg-2); }
+.svc-note h3 { font-family: var(--display); font-weight: 700; font-size: 1.15rem; }
+.svc-note p { color: var(--ink-2); font-size: .95rem; max-width: 46em; }
+.svc-body + .works, .works + .flow { margin-top: 0; }
+.svc-others { display: grid; gap: 8px; align-content: start; font-size: .92rem; }
+.svc-others p { color: var(--on-dark-2); font-size: .82rem; letter-spacing: .04em; }
+.svc-others a { color: var(--on-dark); text-decoration: none; padding: 8px 0; border-bottom: 1px solid var(--dark-line); }
+.svc-others a:hover { color: #fff; border-color: #3a404a; }
+.pr-more { display: inline-block; margin-top: 6px; font-size: .82rem; font-weight: 600; color: var(--ink); text-decoration-color: var(--line-2); }
+.pr-more:hover { text-decoration-color: var(--ink); }

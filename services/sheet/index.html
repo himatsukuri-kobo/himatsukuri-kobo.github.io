@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>スプレッドシート・Excel の自動化を依頼｜集計・転記・帳票 PDF・勤怠管理｜ひまつくり工房</title>
+  <meta name="description" content="毎週・毎月の集計やコピペ、請求書・週報の PDF 作成、複数店舗の勤怠管理を、Google スプレッドシート（GAS）や Excel で自動化します。1万円から。サーバー代は月0円の形が中心です。">
+  <link rel="canonical" href="https://himatsukuri-kobo.github.io/services/sheet/">
+  <meta property="og:title" content="スプレッドシート・Excel の自動化を依頼｜集計・転記・帳票 PDF・勤怠管理｜ひまつくり工房">
+  <meta property="og:description" content="毎週・毎月の集計やコピペ、請求書・週報の PDF 作成、複数店舗の勤怠管理を、Google スプレッドシート（GAS）や Excel で自動化します。1万円から。サーバー代は月0円の形が中心です。">
+  <meta property="og:image" content="https://himatsukuri-kobo.github.io/images/works/gas-sales-report.jpg">
+  <meta property="og:url" content="https://himatsukuri-kobo.github.io/services/sheet/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ひまつくり工房">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="../../images/logo.svg" type="image/svg+xml">
+  <link rel="preload" href="../../fonts/noto-sans-jp-sub.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../fonts/schibsted-grotesk-sub.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ProfessionalService","@id":"https://himatsukuri-kobo.github.io/#org","name":"ひまつくり工房","url":"https://himatsukuri-kobo.github.io/","logo":"https://himatsukuri-kobo.github.io/images/logo-512.png","image":"https://himatsukuri-kobo.github.io/images/logo-512.png","description":"小さなお店・会社の手作業を減らす、業務の自動化と小さなツールの開発。","areaServed":{"@type":"Country","name":"JP"},"availableLanguage":"ja"},{"@type":"Service","name":"スプレッドシート・Excel の自動化","description":"毎週・毎月の集計やコピペ、請求書・週報の PDF 作成、複数店舗の勤怠管理を、Google スプレッドシート（GAS）や Excel で自動化します。1万円から。サーバー代は月0円の形が中心です。","url":"https://himatsukuri-kobo.github.io/services/sheet/","areaServed":{"@type":"Country","name":"JP"},"provider":{"@id":"https://himatsukuri-kobo.github.io/#org"},"offers":[{"@type":"Offer","url":"https://himatsukuri-kobo.github.io/services/sheet/","priceCurrency":"JPY","itemOffered":{"@type":"Service","name":"スプレッドシート・Excel の自動化"},"priceSpecification":{"@type":"PriceSpecification","minPrice":"10000","priceCurrency":"JPY"}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ひまつくり工房","item":"https://himatsukuri-kobo.github.io/"},{"@type":"ListItem","position":2,"name":"スプレッドシート・Excel の自動化","item":"https://himatsukuri-kobo.github.io/services/sheet/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Excel でもできますか？","acceptedAnswer":{"@type":"Answer","text":"はい。Google スプレッドシートに置きかえて Apps Script で動かす方法か、Python のスクリプトで Excel ファイルを処理する方法をご提案します。"}},{"@type":"Question","name":"パソコンに詳しくなくても使えますか？","acceptedAnswer":{"@type":"Answer","text":"はい。メニューやボタンから動かせる形にし、使い方の説明をお付けします。"}},{"@type":"Question","name":"毎月の費用はかかりますか？","acceptedAnswer":{"@type":"Answer","text":"作ったものは、お客さまの Google アカウント（無料のものを含む）の中で動くので、毎月の費用はかかりません。保守をご希望の場合だけ、月額でお受けします。"}},{"@type":"Question","name":"データを渡すのが心配です","acceptedAnswer":{"@type":"Answer","text":"名前や金額を伏せたダミーのデータで作り、最後にお客さまのシートで動かしていただく形にできます。"}},{"@type":"Question","name":"見積もりだけでも大丈夫ですか？","acceptedAnswer":{"@type":"Answer","text":"はい、無料です。いまの作業の流れを教えてください。"}}]}]}</script>
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="hd">
+    <div class="wrap hd-inner">
+      <a class="brand" href="../../"><img src="../../images/logo.svg" alt="" width="28" height="28"><span>ひまつくり工房</span></a>
+      <nav class="hd-nav" aria-label="サイト内">
+        <a href="../../#works">作品</a>
+        <a href="../../#service">料金</a>
+        <a href="../../#cost">毎月の費用</a>
+        <a href="../../#flow">進め方</a>
+        <a href="../../#faq">よくある質問</a>
+      </nav>
+      <a class="btn btn-dark btn-sm" href="../../?topic=%E3%82%B9%E3%83%97%E3%83%AC%E3%83%83%E3%83%89%E3%82%B7%E3%83%BC%E3%83%88%E3%83%BBExcel%20%E3%81%AE%E8%87%AA%E5%8B%95%E5%8C%96#contact">無料で相談する</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="svc-hero" aria-labelledby="svc-title">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="現在地"><a href="../../">ひまつくり工房</a><span aria-hidden="true">/</span><a href="../../#service">できることと料金</a><span aria-hidden="true">/</span><span>スプレッドシート・Excel の自動化</span></nav>
+        <div class="svc-hero-inner">
+          <div class="svc-copy">
+            <h1 id="svc-title" class="h1 svc-h1"><span class="ph">スプレッドシート・</span><span class="ph">Excel</span> <span class="ph">の</span><span class="ph">自動化</span></h1>
+            <p class="hero-lead">毎週・毎月の「同じ集計」や「コピペ」を、Google スプレッドシート（Apps Script）や Excel（Python など）で自動にします。ふつうの Google アカウントの中で動くので、毎月のサーバー代はかかりません。</p>
+            <div class="hero-actions">
+              <a class="btn btn-accent" href="../../?topic=%E3%82%B9%E3%83%97%E3%83%AC%E3%83%83%E3%83%89%E3%82%B7%E3%83%BC%E3%83%88%E3%83%BBExcel%20%E3%81%AE%E8%87%AA%E5%8B%95%E5%8C%96#contact">無料で相談する<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+              <a class="btn btn-line" href="../../#works">ほかの作品を見る</a>
+            </div>
+          </div>
+          <div class="svc-price-card">
+            <p class="svc-price-label">料金の目安</p>
+            <div class="svc-price"><span class="svc-price-name">スプレッドシート・Excel の自動化</span><b>1万円〜</b></div>
+            <p class="svc-price-foot">内容をうかがってから、範囲・金額・納期をお見積もりします（無料）。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="service svc-body" aria-label="内容">
+      <div class="wrap">
+        <div class="svc-cols">
+          <div>
+            <h2 class="svc-h">こんな方に</h2>
+            <ul class="checks"><li>毎週の売上や作業の集計に、30分〜数時間かかっている</li><li>いくつものシートやファイルから、1つの表に手で転記している</li><li>決まった形の帳票（PDF）やメールを、毎回手で作って送っている</li><li>店舗ごとのタイムカードや出勤表を、月末に電卓で足している</li><li>関数が複雑になりすぎて、だれも直せなくなっている</li></ul>
+          </div>
+          <div>
+            <h2 class="svc-h">できること・含まれるもの</h2>
+            <ul class="checks"><li>日報から週ごと・月ごとの集計表を作る（前週比・ランキングなど）</li><li>複数のシート・ファイル・フォームの回答を1つにまとめる</li><li>集計結果を決まった形の PDF にして、メールで自動送信</li><li>Google フォームで打刻する、複数店舗の勤怠の集計と出勤簿の PDF</li><li>毎朝・毎週など、決まった時間に自動で動かす</li><li>使い方の説明と、納品後 7 日間の不具合修正</li></ul>
+          </div>
+        </div>
+        <div class="svc-note">
+          <h3>自分で設定できる方には、テンプレートもあります</h3>
+          <p>複数店舗の勤怠管理（Google フォームで打刻・月の集計・出勤簿の PDF）を、手順書とプログラム一式のテンプレートとして 2,000円で販売しています（ココナラのコンテンツマーケット）。お店に合わせた作り替えは、このページのご依頼でお受けします。</p>
+          <a class="btn btn-line btn-sm" href="../../?topic=%E3%82%B9%E3%83%97%E3%83%AC%E3%83%83%E3%83%89%E3%82%B7%E3%83%BC%E3%83%88%E3%83%BBExcel%20%E3%81%AE%E8%87%AA%E5%8B%95%E5%8C%96#contact">テンプレートについて問い合わせる<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="works" aria-labelledby="svc-works">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 id="svc-works" class="h2">関係する作品</h2>
+          <p class="sec-lead">実際のお店・会社を想定して作ったデモです。ブラウザで触れて、ソースコードも公開しています。</p>
+        </div>
+        <div class="work-list is-all">
+          <article class="work">
+            <a class="work-shot" href="../../demos/gas-attendance/" tabindex="-1" aria-hidden="true"><img src="../../images/works/gas-attendance.jpg" alt="" loading="lazy" width="1200" height="750"></a>
+            <div class="work-body">
+              <h3 class="work-title"><span class="ph">複数店舗の</span><span class="ph">勤怠管理</span></h3>
+              <p class="work-lead"><span class="ph">4店舗の</span><span class="ph">打刻を</span><span class="ph"></span> <span class="ph">Google</span> <span class="ph">フォームで</span><span class="ph">集め、</span><span class="ph">1人ずつの</span><span class="ph">実働・</span><span class="ph">残業・</span><span class="ph">有給・</span><span class="ph">応援を</span><span class="ph">集計して、</span><span class="ph">出勤簿の</span><span class="ph"></span> <span class="ph">PDF</span> <span class="ph">を</span><span class="ph">全員ぶん</span><span class="ph">作る。</span><span class="ph">打刻の</span><span class="ph">修正は</span><span class="ph">管理者だけが</span><span class="ph">理由つきで。</span></p>
+              <div class="work-links"><a class="btn btn-light btn-sm" href="../../demos/gas-attendance/">デモを触る<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><a class="link-ext" href="https://github.com/himatsukuri-kobo/gas-attendance" target="_blank" rel="noopener">ソースコード<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a></div>
+            </div>
+          </article>
+          <article class="work">
+            <a class="work-shot" href="../../demos/gas-sales-report/" tabindex="-1" aria-hidden="true"><img src="../../images/works/gas-sales-report.jpg" alt="" loading="lazy" width="1200" height="750"></a>
+            <div class="work-body">
+              <h3 class="work-title"><span class="ph">売上日報の</span><span class="ph">週報</span> <span class="ph">自動作成</span></h3>
+              <p class="work-lead"><span class="ph">日報シートを</span><span class="ph">週ごとに</span><span class="ph">集計し、</span><span class="ph">PDF</span> <span class="ph">の</span><span class="ph">週報を</span><span class="ph">作って</span><span class="ph">毎週</span><span class="ph">月曜の</span><span class="ph">朝に</span><span class="ph">メールで</span><span class="ph">自動送信。</span></p>
+              <div class="work-links"><a class="btn btn-light btn-sm" href="../../demos/gas-sales-report/">デモを触る<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><a class="link-ext" href="https://github.com/himatsukuri-kobo/gas-sales-report" target="_blank" rel="noopener">ソースコード<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a></div>
+            </div>
+          </article>
+          <article class="work">
+            <a class="work-shot" href="../../demos/gas-invoice/" tabindex="-1" aria-hidden="true"><img src="../../images/works/gas-invoice.jpg" alt="" loading="lazy" width="1200" height="750"></a>
+            <div class="work-body">
+              <h3 class="work-title"><span class="ph">見積書・</span><span class="ph">請求書の</span><span class="ph">自動作成</span></h3>
+              <p class="work-lead"><span class="ph">スプレッドシートの</span><span class="ph">一覧から、</span><span class="ph">インボイス制度の</span><span class="ph">記載事項を</span><span class="ph">満たした</span><span class="ph">見積書・</span><span class="ph">請求書の</span><span class="ph"></span> <span class="ph">PDF</span> <span class="ph">を</span><span class="ph">作り、</span><span class="ph">メールで</span><span class="ph">送る。</span></p>
+              <div class="work-links"><a class="btn btn-light btn-sm" href="../../demos/gas-invoice/">デモを触る<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><a class="link-ext" href="https://github.com/himatsukuri-kobo/gas-invoice" target="_blank" rel="noopener">ソースコード<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a></div>
+            </div>
+          </article>
+          <article class="work">
+            <a class="work-shot" href="../../demos/gas-form-router/" tabindex="-1" aria-hidden="true"><img src="../../images/works/gas-form-router.jpg" alt="" loading="lazy" width="1200" height="750"></a>
+            <div class="work-body">
+              <h3 class="work-title"><span class="ph">フォームの</span><span class="ph">自動仕分け・</span><span class="ph">通知</span></h3>
+              <p class="work-lead"><span class="ph">Google</span> <span class="ph">フォームの</span><span class="ph">回答を</span><span class="ph">整理・</span><span class="ph">仕分けし、</span><span class="ph">担当を</span><span class="ph">順番に</span><span class="ph">割り</span><span class="ph">振って</span><span class="ph"></span> <span class="ph">Slack・</span><span class="ph">Chatwork</span> <span class="ph">に</span><span class="ph">通知。</span><span class="ph">自動返信と</span><span class="ph">毎朝の</span><span class="ph">未対応まとめも。</span></p>
+              <div class="work-links"><a class="btn btn-light btn-sm" href="../../demos/gas-form-router/">デモを触る<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><a class="link-ext" href="https://github.com/himatsukuri-kobo/gas-form-router" target="_blank" rel="noopener">ソースコード<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="flow" aria-labelledby="svc-flow">
+      <div class="wrap">
+        <div class="sec-head"><h2 id="svc-flow" class="h2">進め方</h2></div>
+        <ol class="steps"><li><span class="step-no">1</span><h3>ご相談</h3><p>いまの作業のしかたと、困っていることを教えてください。</p><span class="step-tag">無料・チャットで</span></li><li><span class="step-no">2</span><h3>お見積もり</h3><p>作るものの範囲・金額・納期・毎月の費用を、文章でお出しします。</p><span class="step-tag">無料・2〜3日</span></li><li><span class="step-no">3</span><h3>作成と途中の確認</h3><p>途中で動くところをお見せします。直したいところはその場で。</p><span class="step-tag">週1回の確認</span></li><li><span class="step-no">4</span><h3>納品・サポート</h3><p>使い方の説明と手順書つき。納品後の不具合は無料で直します。</p><span class="step-tag">手順書つき</span></li></ol>
+      </div>
+    </section>
+
+    <section class="faq" aria-labelledby="svc-faq">
+      <div class="wrap faq-inner">
+        <h2 id="svc-faq" class="h2">よくある質問</h2>
+        <div class="faq-list"><details><summary>Excel でもできますか？</summary><p>はい。Google スプレッドシートに置きかえて Apps Script で動かす方法か、Python のスクリプトで Excel ファイルを処理する方法をご提案します。</p></details><details><summary>パソコンに詳しくなくても使えますか？</summary><p>はい。メニューやボタンから動かせる形にし、使い方の説明をお付けします。</p></details><details><summary>毎月の費用はかかりますか？</summary><p>作ったものは、お客さまの Google アカウント（無料のものを含む）の中で動くので、毎月の費用はかかりません。保守をご希望の場合だけ、月額でお受けします。</p></details><details><summary>データを渡すのが心配です</summary><p>名前や金額を伏せたダミーのデータで作り、最後にお客さまのシートで動かしていただく形にできます。</p></details><details><summary>見積もりだけでも大丈夫ですか？</summary><p>はい、無料です。いまの作業の流れを教えてください。</p></details></div>
+      </div>
+    </section>
+
+    <section class="cta" aria-labelledby="svc-cta">
+      <div class="wrap cta-inner">
+        <div class="cta-copy">
+          <h2 id="svc-cta" class="h2"><span class="nw">まずは、いまの作業を</span><span class="nw">教えてください。</span></h2>
+          <p>相談・お見積もりは無料です。フォーム・メール・LINE のどれからでも、24時間以内にお返事します。対応時間は平日 20:00〜23:00、土日は終日です。</p>
+          <div class="hero-actions">
+            <a class="btn btn-accent" href="../../?topic=%E3%82%B9%E3%83%97%E3%83%AC%E3%83%83%E3%83%89%E3%82%B7%E3%83%BC%E3%83%88%E3%83%BBExcel%20%E3%81%AE%E8%87%AA%E5%8B%95%E5%8C%96#contact">無料で相談する<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          </div>
+        </div>
+        <nav class="svc-others" aria-label="ほかのサービス"><p>ほかのサービス</p><a href="../../services/web/">小さな業務 Web ツールの開発</a><a href="../../services/ai/">AI を使った業務の自動化</a><a href="../../services/line/">LINE 連携</a><a href="../../services/ios/">iOS アプリの申請代行と開発</a><a href="../../services/review/">AI で作ったアプリの点検・修正</a><a href="../../services/consult/">AI 導入のスポット相談（60分）</a></nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ft">
+    <div class="wrap ft-inner">
+      <div class="ft-brand">
+        <a class="brand" href="../../"><img src="../../images/logo.svg" alt="" width="24" height="24"><span>ひまつくり工房</span></a>
+        <p>業務の自動化と、小さなツール開発。</p>
+      </div>
+      <nav class="ft-nav" aria-label="フッター">
+        <a href="../../#works">作品</a><a href="../../#service">料金</a><a href="../../#cost">毎月の費用</a><a href="../../#flow">進め方</a><a href="../../#faq">よくある質問</a><a href="../../?topic=%E3%82%B9%E3%83%97%E3%83%AC%E3%83%83%E3%83%89%E3%82%B7%E3%83%BC%E3%83%88%E3%83%BBExcel%20%E3%81%AE%E8%87%AA%E5%8B%95%E5%8C%96#contact">ご相談</a>
+      </nav>
+      <p class="ft-note">作品の中のお店・会社・人物・データはすべて架空です。<br>© 2026 ひまつくり工房</p>
+    </div>
+  </footer>
+</body>
+</html>

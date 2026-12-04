@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI で問い合わせ対応・業務を自動化｜ChatGPT・Claude の導入と開発｜ひまつくり工房</title>
+  <meta name="description" content="届いた問い合わせを AI がカテゴリと緊急度に振り分け、返信の下書きまで作る仕組みや、社内マニュアルに出典つきで答える AI チャットを作ります。個人情報は伏せてから AI に送ります。3万円から。">
+  <link rel="canonical" href="https://himatsukuri-kobo.github.io/services/ai/">
+  <meta property="og:title" content="AI で問い合わせ対応・業務を自動化｜ChatGPT・Claude の導入と開発｜ひまつくり工房">
+  <meta property="og:description" content="届いた問い合わせを AI がカテゴリと緊急度に振り分け、返信の下書きまで作る仕組みや、社内マニュアルに出典つきで答える AI チャットを作ります。個人情報は伏せてから AI に送ります。3万円から。">
+  <meta property="og:image" content="https://himatsukuri-kobo.github.io/images/works/worktree-kanban.jpg">
+  <meta property="og:url" content="https://himatsukuri-kobo.github.io/services/ai/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ひまつくり工房">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="../../images/logo.svg" type="image/svg+xml">
+  <link rel="preload" href="../../fonts/noto-sans-jp-sub.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../fonts/schibsted-grotesk-sub.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ProfessionalService","@id":"https://himatsukuri-kobo.github.io/#org","name":"ひまつくり工房","url":"https://himatsukuri-kobo.github.io/","logo":"https://himatsukuri-kobo.github.io/images/logo-512.png","image":"https://himatsukuri-kobo.github.io/images/logo-512.png","description":"小さなお店・会社の手作業を減らす、業務の自動化と小さなツールの開発。","areaServed":{"@type":"Country","name":"JP"},"availableLanguage":"ja"},{"@type":"Service","name":"AI を使った業務の自動化","description":"届いた問い合わせを AI がカテゴリと緊急度に振り分け、返信の下書きまで作る仕組みや、社内マニュアルに出典つきで答える AI チャットを作ります。個人情報は伏せてから AI に送ります。3万円から。","url":"https://himatsukuri-kobo.github.io/services/ai/","areaServed":{"@type":"Country","name":"JP"},"provider":{"@id":"https://himatsukuri-kobo.github.io/#org"},"offers":[{"@type":"Offer","url":"https://himatsukuri-kobo.github.io/services/ai/","priceCurrency":"JPY","itemOffered":{"@type":"Service","name":"AI を使った業務の自動化"},"priceSpecification":{"@type":"PriceSpecification","minPrice":"30000","priceCurrency":"JPY"}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ひまつくり工房","item":"https://himatsukuri-kobo.github.io/"},{"@type":"ListItem","position":2,"name":"AI を使った業務の自動化","item":"https://himatsukuri-kobo.github.io/services/ai/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"AI が間違えたらどうなりますか？","acceptedAnswer":{"@type":"Answer","text":"判断の理由を表示するので、人が確かめられます。返信は下書きまでで、送るのは人です。カテゴリやルールは、使いながら直せる作りにします。"}},{"@type":"Question","name":"個人情報を AI に送って大丈夫ですか？","acceptedAnswer":{"@type":"Answer","text":"メールアドレス・電話番号などを自動で伏せてから送れます。送る前に、送るデータと送り先をご説明し、ご了承をいただきます。"}},{"@type":"Question","name":"毎月いくらかかりますか？","acceptedAnswer":{"@type":"Answer","text":"個人で使う形は、お持ちの Claude の有料プランの範囲で動きます。会社で使う形は、件数に応じた API の利用料がかかります。お見積もりのときに、件数から目安を出します。"}},{"@type":"Question","name":"ChatGPT など、ほかの AI でも作れますか？","acceptedAnswer":{"@type":"Answer","text":"標準は Claude ですが、ほかの AI に差し替えられる作りにしています。ご希望があればご相談ください。"}}]}]}</script>
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="hd">
+    <div class="wrap hd-inner">
+      <a class="brand" href="../../"><img src="../../images/logo.svg" alt="" width="28" height="28"><span>ひまつくり工房</span></a>
+      <nav class="hd-nav" aria-label="サイト内">
+        <a href="../../#works">作品</a>
+        <a href="../../#service">料金</a>
+        <a href="../../#cost">毎月の費用</a>
+        <a href="../../#flow">進め方</a>
+        <a href="../../#faq">よくある質問</a>
+      </nav>
+      <a class="btn btn-dark btn-sm" href="../../?topic=AI%20%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E6%A5%AD%E5%8B%99%E3%81%AE%E8%87%AA%E5%8B%95%E5%8C%96#contact">無料で相談する</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="svc-hero" aria-labelledby="svc-title">
+      <div class="wrap">
+        <nav class="crumbs" aria-label="現在地"><a href="../../">ひまつくり工房</a><span aria-hidden="true">/</span><a href="../../#service">できることと料金</a><span aria-hidden="true">/</span><span>AI を使った業務の自動化</span></nav>
+        <div class="svc-hero-inner">
+          <div class="svc-copy">
+            <h1 id="svc-title" class="h1 svc-h1"><span class="ph">AI</span> <span class="ph">を</span><span class="ph">使った</span><span class="ph">業務の</span><span class="ph">自動化</span></h1>
+            <p class="hero-lead">問い合わせの仕分けと返信の下書き、文書の要約、社内マニュアルの Q&amp;A など、「読んで、分けて、下書きを作る」作業を AI に任せる仕組みを作ります。送るのは人、という形を基本にしています。</p>
+            <div class="hero-actions">
+              <a class="btn btn-accent" href="../../?topic=AI%20%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E6%A5%AD%E5%8B%99%E3%81%AE%E8%87%AA%E5%8B%95%E5%8C%96#contact">無料で相談する<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+              <a class="btn btn-line" href="../../#works">ほかの作品を見る</a>
+            </div>
+          </div>
+          <div class="svc-price-card">
+            <p class="svc-price-label">料金の目安</p>
+            <div class="svc-price"><span class="svc-price-name">AI を使った業務の自動化</span><b>3万円〜</b></div>
+            <p class="svc-price-foot">内容をうかがってから、範囲・金額・納期をお見積もりします（無料）。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="service svc-body" aria-label="内容">
+      <div class="wrap">
+        <div class="svc-cols">
+          <div>
+            <h2 class="svc-h">こんな方に</h2>
+            <ul class="checks"><li>毎朝、問い合わせを1通ずつ開いて、何の話か・急ぎかを判断している</li><li>似た返信を毎回ゼロから書いている</li><li>社内の規程やマニュアルについて、同じ質問に何度も答えている</li><li>AI を使ってみたいが、個人情報の扱いが心配</li></ul>
+          </div>
+          <div>
+            <h2 class="svc-h">できること・含まれるもの</h2>
+            <ul class="checks"><li>カテゴリと緊急度のルールの整理と、AI への指示文の作成</li><li>メールアドレス・電話番号などを伏せてから AI に送る処理</li><li>AI の判断の理由の表示と、出力の検証・やり直し</li><li>個人で使う形（ご自身の Claude の契約で動かす）と、会社で使う形（API）の2つ</li><li>セットアップの手順書と、納品後 7 日間の不具合修正</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="works" aria-labelledby="svc-works">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 id="svc-works" class="h2">関係する作品</h2>
+          <p class="sec-lead">実際のお店・会社を想定して作ったデモです。ブラウザで触れて、ソースコードも公開しています。</p>
+        </div>
+        <div class="work-list is-all">
+          <article class="work">
+            <a class="work-shot" href="../../demos/inquiry-assistant/" tabindex="-1" aria-hidden="true"><img src="../../images/works/inquiry-assistant.jpg" alt="" loading="lazy" width="1200" height="750"></a>
+            <div class="work-body">
+              <h3 class="work-title"><span class="ph">問い合わせの</span><span class="ph">分類・</span><span class="ph">返信の</span><span class="ph">下書き</span></h3>
+              <p class="work-lead"><span class="ph">問い合わせメールを</span><span class="ph">カテゴリと</span><span class="ph">緊急度に</span><span class="ph">振り分け、</span><span class="ph">返信の</span><span class="ph">下書きを</span><span class="ph">作成。</span><span class="ph">企業向けは</span><span class="ph"></span> <span class="ph">API、</span><span class="ph">個人向けは</span><span class="ph">お客さま自身の</span><span class="ph"></span> <span class="ph">Claude</span> <span class="ph">の</span><span class="ph">契約で</span><span class="ph">動く</span><span class="ph">コマンド版。</span></p>
+              <div class="work-links"><a class="btn btn-light btn-sm" href="../../demos/inquiry-assistant/">デモを触る<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><a class="link-ext" href="https://github.com/himatsukuri-kobo/inquiry-assistant" target="_blank" rel="noopener">ソースコード<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a></div>
+            </div>
+          </article>
+          <article class="work">
+            <a class="work-shot" href="../../demos/manual-qa/" tabindex="-1" aria-hidden="true"><img src="../../images/works/manual-qa.jpg" alt="" loading="lazy" width="1200" height="750"></a>
+            <div class="work-body">
+              <h3 class="work-title"><span class="ph">社内マニュアル</span> <span class="ph">AI</span> <span class="ph">チャット</span></h3>
+              <p class="work-lead"><span class="ph">就業規則・</span><span class="ph">経費精算などの</span><span class="ph">社内資料を</span><span class="ph">読み込ませて、</span><span class="ph">出典つきで</span><span class="ph">答える</span><span class="ph"></span> <span class="ph">AI</span> <span class="ph">チャット。</span><span class="ph">資料に</span><span class="ph">ない</span><span class="ph">ことは</span><span class="ph">「書かれていません」と</span><span class="ph">答える。</span></p>
+              <div class="work-links"><a class="btn btn-light btn-sm" href="../../demos/manual-qa/">デモを触る<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a><a class="link-ext" href="https://github.com/himatsukuri-kobo/manual-qa" target="_blank" rel="noopener">ソースコード<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3H3v10h10v-3M9 3h4v4M13 3L7 9"/></svg></a></div>
+            </div>
+          </article>
+          <article class="work">
+            <a class="work-shot" href="../../#w-worktree-kanban" tabindex="-1" aria-hidden="true"><img src="../../images/works/worktree-kanban.jpg" alt="" loading="lazy" width="1200" height="750"></a>
+            <div class="work-body">
+              <h3 class="work-title"><span class="ph">Worktree</span> <span class="ph">Kanban</span></h3>
+              <p class="work-lead"><span class="ph">Claude</span> <span class="ph">Code</span> <span class="ph">や</span><span class="ph"></span> <span class="ph">Codex</span> <span class="ph">などの</span><span class="ph"></span> <span class="ph">AI</span> <span class="ph">に、</span><span class="ph">複数の</span><span class="ph">作業を</span><span class="ph">同時に</span><span class="ph">任せて、</span><span class="ph">カンバンボードで</span><span class="ph">進み具合を</span><span class="ph">見られる</span><span class="ph">デスクトップアプリ。</span><span class="ph">自分で</span><span class="ph">作り、</span><span class="ph">一般に</span><span class="ph">公開・</span><span class="ph">配布しています</span><span class="ph">（Mac</span> <span class="ph">/</span> <span class="ph">Windows</span> <span class="ph">/</span> <span class="ph">Linux）。</span></p>
+              <div class="work-links"></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="flow" aria-labelledby="svc-flow">
+      <div class="wrap">
+        <div class="sec-head"><h2 id="svc-flow" class="h2">進め方</h2></div>
+        <ol class="steps"><li><span class="step-no">1</span><h3>ご相談</h3><p>いまの作業のしかたと、困っていることを教えてください。</p><span class="step-tag">無料・チャットで</span></li><li><span class="step-no">2</span><h3>お見積もり</h3><p>作るものの範囲・金額・納期・毎月の費用を、文章でお出しします。</p><span class="step-tag">無料・2〜3日</span></li><li><span class="step-no">3</span><h3>作成と途中の確認</h3><p>途中で動くところをお見せします。直したいところはその場で。</p><span class="step-tag">週1回の確認</span></li><li><span class="step-no">4</span><h3>納品・サポート</h3><p>使い方の説明と手順書つき。納品後の不具合は無料で直します。</p><span class="step-tag">手順書つき</span></li></ol>
+      </div>
+    </section>
+
+    <section class="faq" aria-labelledby="svc-faq">
+      <div class="wrap faq-inner">
+        <h2 id="svc-faq" class="h2">よくある質問</h2>
+        <div class="faq-list"><details><summary>AI が間違えたらどうなりますか？</summary><p>判断の理由を表示するので、人が確かめられます。返信は下書きまでで、送るのは人です。カテゴリやルールは、使いながら直せる作りにします。</p></details><details><summary>個人情報を AI に送って大丈夫ですか？</summary><p>メールアドレス・電話番号などを自動で伏せてから送れます。送る前に、送るデータと送り先をご説明し、ご了承をいただきます。</p></details><details><summary>毎月いくらかかりますか？</summary><p>個人で使う形は、お持ちの Claude の有料プランの範囲で動きます。会社で使う形は、件数に応じた API の利用料がかかります。お見積もりのときに、件数から目安を出します。</p></details><details><summary>ChatGPT など、ほかの AI でも作れますか？</summary><p>標準は Claude ですが、ほかの AI に差し替えられる作りにしています。ご希望があればご相談ください。</p></details></div>
+      </div>
+    </section>
+
+    <section class="cta" aria-labelledby="svc-cta">
+      <div class="wrap cta-inner">
+        <div class="cta-copy">
+          <h2 id="svc-cta" class="h2"><span class="nw">まずは、いまの作業を</span><span class="nw">教えてください。</span></h2>
+          <p>相談・お見積もりは無料です。フォーム・メール・LINE のどれからでも、24時間以内にお返事します。対応時間は平日 20:00〜23:00、土日は終日です。</p>
+          <div class="hero-actions">
+            <a class="btn btn-accent" href="../../?topic=AI%20%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E6%A5%AD%E5%8B%99%E3%81%AE%E8%87%AA%E5%8B%95%E5%8C%96#contact">無料で相談する<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+          </div>
+        </div>
+        <nav class="svc-others" aria-label="ほかのサービス"><p>ほかのサービス</p><a href="../../services/sheet/">スプレッドシート・Excel の自動化</a><a href="../../services/web/">小さな業務 Web ツールの開発</a><a href="../../services/line/">LINE 連携</a><a href="../../services/ios/">iOS アプリの申請代行と開発</a><a href="../../services/review/">AI で作ったアプリの点検・修正</a><a href="../../services/consult/">AI 導入のスポット相談（60分）</a></nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ft">
+    <div class="wrap ft-inner">
+      <div class="ft-brand">
+        <a class="brand" href="../../"><img src="../../images/logo.svg" alt="" width="24" height="24"><span>ひまつくり工房</span></a>
+        <p>業務の自動化と、小さなツール開発。</p>
+      </div>
+      <nav class="ft-nav" aria-label="フッター">
+        <a href="../../#works">作品</a><a href="../../#service">料金</a><a href="../../#cost">毎月の費用</a><a href="../../#flow">進め方</a><a href="../../#faq">よくある質問</a><a href="../../?topic=AI%20%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%9F%E6%A5%AD%E5%8B%99%E3%81%AE%E8%87%AA%E5%8B%95%E5%8C%96#contact">ご相談</a>
+      </nav>
+      <p class="ft-note">作品の中のお店・会社・人物・データはすべて架空です。<br>© 2026 ひまつくり工房</p>
+    </div>
+  </footer>
+</body>
+</html>
