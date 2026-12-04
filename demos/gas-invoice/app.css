@@ -1,0 +1,22 @@
+/* 見積・請求デモだけで使う見た目（税の計算パネル） */
+.iv-top { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; width: 100%; }
+.iv-calc-head { padding: 12px 14px 4px; }
+.iv-calc-title { font-size: 16px; font-weight: 700; font-family: Menlo, Consolas, monospace; }
+.iv-calc-sub { font-size: 12.5px; color: #5f6368; margin-top: 2px; line-height: 1.5; }
+.iv-calc-box { margin: 8px 12px; background: #fff; border: 1px solid #dadce0; border-radius: 8px; overflow: hidden; }
+.iv-calc-cap { font-size: 12px; font-weight: 700; color: #3c4043; padding: 8px 10px 4px; }
+.iv-calc-box table { width: 100%; border-collapse: collapse; font-size: 12px; }
+.iv-calc-box th { background: #1f3a5f; color: #fff; font-weight: 600; padding: 4px 6px; text-align: center; font-size: 11px; }
+.iv-calc-box td { border-top: 1px solid #eceff1; padding: 4px 6px; vertical-align: top; }
+.iv-calc-box td.n { text-align: right; white-space: nowrap; }
+.iv-calc-box td.c { text-align: center; white-space: nowrap; }
+.iv-calc-rates th { background: #eef2f7; color: #3c4043; }
+.iv-raw { font-size: 10.5px; color: #9a6700; white-space: nowrap; }
+.iv-calc-total { padding: 6px 10px 8px; border-top: 1px solid #dadce0; font-size: 13px; }
+.iv-calc-total div { display: flex; justify-content: space-between; padding: 2px 0; }
+.iv-calc-total .big { font-size: 15px; border-top: 1px solid #eceff1; margin-top: 4px; padding-top: 6px; }
+.iv-round { display: flex; align-items: center; gap: 6px; padding: 6px 10px 10px; font-size: 12.5px; border-top: 1px solid #eceff1; }
+.iv-hint { color: #80868b; font-size: 11.5px; }
+.iv-calc-err { margin: 8px 12px; padding: 8px 10px; background: #fce8e6; color: #a50e0e; border-radius: 6px; font-size: 12px; line-height: 1.5; }
+.iv-calc-help { margin: 6px 14px; font-size: 12px; color: #5f6368; line-height: 1.6; }
+.iv-calc-actions { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 12px 16px; }

@@ -189,3 +189,5 @@ details p { padding: 0 40px 26px 0; color: var(--ink-2); font-size: .95rem; }
   .steps li { border-bottom: 0; border-top: 1px solid var(--ink); padding-top: 22px; }
   .faq { grid-template-columns: 1fr 2fr; gap: 64px; }
 }
+
+.work-actions { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }

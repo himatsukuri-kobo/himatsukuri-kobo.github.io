@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>社内マニュアル AI チャット（デモ） | ひまつくり工房</title>
+<meta name="description" content="社内の規程・マニュアルから出典つきで答えるチャットのデモ（お試しモード・ブラウザだけで動きます）。制作: ひまつくり工房">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="demo-bar" id="demoBar">
+  <span><strong>デモ</strong>：データは保存されません（読み直すと元に戻ります）</span>
+  <button type="button" id="resetDemo">最初の状態に戻す</button>
+  <span class="grow"></span>
+  <a href="https://himatsukuri-kobo.github.io/#works">← ポートフォリオ</a>
+  <a href="https://github.com/himatsukuri-kobo/manual-qa" target="_blank" rel="noopener">ソースコード（GitHub）</a>
+</div>
+<header>
+  <button class="menu" id="menu" aria-label="資料の一覧">☰ 資料</button>
+  <div class="logo">Q</div>
+  <div class="titles">
+    <h1>社内マニュアル AI チャット</h1>
+    <p>株式会社サンプル商事（架空）の規程・マニュアルから、出典つきで答えます</p>
+  </div>
+  <div class="spacer"></div>
+  <span class="badge mock" title="AI は呼ばず、資料から質問に近い文を抜き出して答えます">お試し<span class="long">モード（AI 未接続）</span></span>
+</header>
+<div class="layout">
+  <aside id="side">
+    <section>
+      <h2>読み込んだ資料</h2>
+      <ul class="docs" id="docs"><li><span class="doc-meta">読み込んでいます…</span></li></ul>
+      <button class="reindex" id="reindex">↻ 資料を入れ直す</button>
+      <div class="built" id="built"></div>
+    </section>
+    <section>
+      <h2>質問の例</h2>
+      <div class="examples" id="examples"></div>
+    </section>
+    <section class="privacy">
+      <label><input type="checkbox" id="mask" checked> 抜粋のメール・電話番号を伏せてから AI に送る</label>
+      AI に送るのは「質問」と「検索で選んだ抜粋（最大4か所）」だけです。資料の全文は送りません。
+    </section>
+    <section class="demo-note">
+      <b>お試しモードで動いています。</b>検索（BM25）・見つからない判定・出典の表示はすべてこのブラウザの中で行い、AI には何も送りません。答えは資料の文を抜き出したものです。<br>
+      実際の導入では、Claude API（会社のキー）か、お客さん自身の Claude Code（<code>claude -p</code>）で、抜粋をもとに文章で答えます。
+    </section>
+    <div class="credit">制作: ひまつくり工房 · 実績用デモ（資料はすべて架空）</div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+  <main class="chat">
+    <div class="thread" id="thread"></div>
+    <div class="composer">
+      <form id="form">
+        <textarea id="q" rows="1" placeholder="質問を入力（例: 有給は何日前までに申請？）"></textarea>
+        <button class="send" id="send" type="submit">送信</button>
+      </form>
+      <div class="hint">Enter で送信 · Shift + Enter で改行 · 回答は必ず出典で確かめてください</div>
+    </div>
+  </main>
+</div>
+<template id="welcome">
+  <div class="msg bot welcome">
+    <div class="card">
+      <div class="who"><b>アシスタント</b></div>
+      <div class="answer">就業規則・経費精算・有給休暇・PCセキュリティ・新人向けFAQ・出張旅費規程について質問できます。
+        <ul>
+          <li>答えには <span class="cite">1</span> のような番号が付きます。押すと、もとの資料のその部分が開きます</li>
+          <li>資料に書かれていないことは「資料には書かれていません」と答え、問い合わせ先を案内します</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</template>
+<script type="module" src="app.js"></script>
+</body>
+</html>

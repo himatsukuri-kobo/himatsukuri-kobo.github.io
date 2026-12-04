@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>LINE風のお試し画面（デモ） | LINE 自動返信と前日リマインド | ひまつくり工房</title>
+    <meta name="description" content="LINE 公式アカウントの、よくある質問への自動返信と予約の前日リマインドを、ブラウザだけで試せるデモです。LINE には何も送りません。" />
+    <link rel="stylesheet" href="css/app.css" />
+    <link rel="stylesheet" href="css/demo.css" />
+  </head>
+  <body>
+    <div class="demo-banner" role="note">
+      <span class="db-text"><b>デモ</b>：データは保存されません<span class="db-long">（読み直すと元に戻ります）</span></span>
+      <button type="button" id="reset-btn" class="db-reset">最初の状態に戻す</button>
+      <span class="db-links">
+        <a href="https://himatsukuri-kobo.github.io/#works">← ポートフォリオ</a>
+        <a href="https://github.com/himatsukuri-kobo/line-assistant" target="_blank" rel="noopener">ソースコード（GitHub）</a>
+      </span>
+    </div>
+
+    <div class="stage">
+      <div class="phone-col">
+        <div class="phone" id="phone">
+          <!-- デモの操作（本物の画面にはない部分） -->
+          <div class="demo-bar">
+            <div class="demo-title">
+              <span class="demo-badge">デモ</span>
+              LINE風のお試し画面（デモ）
+              <button type="button" id="panel-btn" class="panel-btn" aria-controls="panel" aria-expanded="false">しくみ・送信ログ<span class="count" id="log-count-m">0</span></button>
+            </div>
+            <div class="demo-controls">
+              <select id="preset" aria-label="業種"></select>
+              <div class="seg" role="radiogroup" aria-label="時刻">
+                <button type="button" data-time="open" class="on" role="radio" aria-checked="true">営業時間内</button>
+                <button type="button" data-time="closed" role="radio" aria-checked="false">営業時間外</button>
+                <button type="button" data-time="holiday" role="radio" aria-checked="false">定休日</button>
+              </div>
+              <button type="button" id="reminder-btn" class="demo-btn">前日リマインド</button>
+            </div>
+          </div>
+
+          <!-- トーク画面 -->
+          <header class="chat-head">
+            <span class="back" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="22" height="22"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <div class="chat-title">
+              <div class="shop-name" id="shop-name">…</div>
+              <div class="shop-sub" id="shop-sub">公式アカウント（デモ）</div>
+            </div>
+            <span class="head-icons" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M16 16l4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+              <svg viewBox="0 0 24 24" width="20" height="20"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+          </header>
+
+          <main class="chat" id="chat" aria-live="polite"></main>
+
+          <div class="quick" id="quick" hidden></div>
+
+          <form class="composer" id="composer" autocomplete="off">
+            <button type="button" class="plus" id="sticker-btn" aria-label="スタンプを送る" title="スタンプを送る（文字以外のメッセージ）">
+              <svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </button>
+            <input id="input" type="text" placeholder="メッセージを入力" maxlength="200" aria-label="メッセージ" />
+            <button type="submit" class="send" aria-label="送信">
+              <svg viewBox="0 0 24 24" width="20" height="20"><path d="M3.5 11.2L20 4l-6.6 16.5-2.6-6.6z" fill="currentColor"/></svg>
+            </button>
+          </form>
+
+          <div class="richmenu" id="richmenu">
+            <button type="button" class="richmenu-bar" id="richmenu-bar" aria-expanded="true">
+              <span id="richmenu-label">メニュー</span>
+              <svg class="caret" viewBox="0 0 24 24" width="14" height="14"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="richmenu-grid" id="richmenu-grid"></div>
+          </div>
+
+          <div class="toast" id="toast" hidden></div>
+        </div>
+        <p class="credit">制作: ひまつくり工房 ／ お店・予約・お客さんはすべて架空のデータです。LINE には何も送っていません（LINE 社の画面やロゴではありません）。</p>
+      </div>
+
+      <!-- 裏側のしくみ（PC では右に、スマホでは「しくみ・送信ログ」で開く） -->
+      <aside class="panel" id="panel" aria-label="しくみと送信ログ">
+        <div class="panel-head">
+          <div class="tabs" role="tablist">
+            <button type="button" role="tab" class="tab on" data-tab="trace" aria-selected="true">裏側のしくみ</button>
+            <button type="button" role="tab" class="tab" data-tab="log" aria-selected="false">送信ログ <span class="count" id="log-count">0</span></button>
+          </div>
+          <button type="button" class="panel-close" id="panel-close" aria-label="閉じる">×</button>
+        </div>
+        <div class="panel-body" id="tab-trace" role="tabpanel"></div>
+        <div class="panel-body" id="tab-log" role="tabpanel" hidden>
+          <p class="log-note">LINE の Messaging API に<b>送るはずだった中身</b>です（元のアプリの mock モードと同じ形）。このデモは LINE に何も送っていません。</p>
+          <div id="log-list"></div>
+        </div>
+      </aside>
+    </div>
+    <div class="panel-backdrop" id="panel-backdrop" hidden></div>
+
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>

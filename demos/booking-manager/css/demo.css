@@ -1,0 +1,34 @@
+/* 静的デモ用の追加（デモの帯・読み込み中の表示など）。見た目の本体は site.css（元のアプリと同じ） */
+.demo-banner { background: #14181a; color: #e9ecea; font-size: .78rem; line-height: 1.4; position: relative; z-index: 40; }
+.demo-banner-inner { max-width: 1280px; margin: 0 auto; padding: 6px 16px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; }
+.demo-note strong { background: #d9a441; color: #1b1b1b; border-radius: 4px; padding: 0 .45em; margin-right: 2px; }
+.demo-switch { display: inline-flex; border: 1px solid #3d4643; border-radius: 99px; overflow: hidden; }
+.demo-switch button, .demo-reset { font: inherit; color: #e9ecea; background: transparent; border: 0; padding: .25em .8em; cursor: pointer; }
+.demo-switch button + button { border-left: 1px solid #3d4643; }
+.demo-switch button.on { background: #e9ecea; color: #14181a; font-weight: 700; }
+.demo-switch button:hover:not(.on) { background: #2a3330; }
+.demo-views { display: inline-flex; gap: 10px; }
+.demo-views a, .demo-links a { color: #cfd8d4; }
+.demo-views a.on { color: #fff; font-weight: 700; text-decoration: none; }
+.demo-reset { border: 1px solid #5b6662; border-radius: 99px; }
+.demo-reset:hover { background: #2a3330; }
+.demo-links { display: inline-flex; gap: 12px; margin-left: auto; }
+@media (max-width: 719px) { .demo-links { margin-left: 0; } .demo-banner-inner { padding: 6px 12px; } }
+
+#loading-bar { position: fixed; top: 0; left: 0; height: 3px; width: 0; background: var(--accent); z-index: 100; opacity: 0; transition: opacity .2s; }
+.is-loading #loading-bar { opacity: 1; width: 70%; transition: width 1.2s ease-out, opacity .1s; }
+.is-loading { cursor: progress; }
+.demo-boot { padding: 40px; text-align: center; color: #888; }
+.spinner { display: inline-block; width: 1em; height: 1em; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: spin .7s linear infinite; vertical-align: -2px; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.btn:disabled { opacity: .75; cursor: progress; }
+
+.demo-hint { background: var(--accent-soft); border: 1px dashed color-mix(in srgb, var(--accent) 50%, white); border-radius: var(--radius); padding: 14px 16px; font-size: .88rem; margin-bottom: 16px; }
+.demo-hint-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.demo-hint-list .btn { white-space: normal; text-align: left; }
+.admin-header .link-button { color: #d8e0dc; }
+@media (max-width: 719px) {
+  .admin-header-right { gap: 10px; font-size: .78rem; white-space: nowrap; }
+  .admin-header-right a.small { display: none; }
+  .admin-brand small { max-width: 11em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+}

@@ -1,0 +1,56 @@
+  :root { --bg:#f6f7f9; --card:#fff; --ink:#1f2933; --muted:#6b7280; --line:#e5e7eb; --accent:#2563eb;
+          --high:#dc2626; --mid:#d97706; --low:#059669; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: "Hiragino Sans","Noto Sans JP",system-ui,sans-serif; background:var(--bg); color:var(--ink); }
+  header { display:flex; align-items:center; justify-content:space-between; padding:14px 28px; background:#111827; color:#fff; }
+  header h1 { font-size:18px; margin:0; letter-spacing:.02em; }
+  header .badge { font-size:12px; padding:4px 10px; border-radius:999px; background:#374151; }
+  header .badge b { color:#93c5fd; }
+  main { display:grid; grid-template-columns: 1fr 1fr; gap:20px; padding:20px 28px; max-width:1280px; margin:0 auto; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px 20px; }
+  h2 { font-size:15px; margin:0 0 12px; color:var(--muted); font-weight:600; }
+  select, textarea, input[type=text] { width:100%; font:inherit; font-size:14px; border:1px solid var(--line); border-radius:8px; padding:8px 10px; }
+  textarea { height:300px; resize:vertical; line-height:1.6; }
+  .row { display:flex; gap:12px; align-items:center; margin:10px 0; font-size:13px; }
+  button { font:inherit; font-size:15px; font-weight:600; background:var(--accent); color:#fff; border:0; border-radius:8px; padding:10px 18px; cursor:pointer; }
+  button:disabled { opacity:.5; cursor:wait; }
+  .tags { display:flex; gap:10px; margin-bottom:14px; }
+  .tag { font-size:14px; font-weight:700; padding:6px 14px; border-radius:999px; background:#eef2ff; color:#3730a3; }
+  .tag.u-高 { background:#fee2e2; color:var(--high); }
+  .tag.u-中 { background:#fef3c7; color:var(--mid); }
+  .tag.u-低 { background:#d1fae5; color:var(--low); }
+  dl { margin:0; } dt { font-size:12px; color:var(--muted); margin-top:12px; } dd { margin:4px 0 0; font-size:14px; line-height:1.7; }
+  pre.draft { white-space:pre-wrap; background:#f9fafb; border:1px solid var(--line); border-radius:8px; padding:12px; font-family:inherit; font-size:14px; line-height:1.7; margin:4px 0 0; }
+  .meta { font-size:12px; color:var(--muted); margin-top:14px; }
+  .empty { color:var(--muted); font-size:14px; }
+  .error { color:var(--high); font-size:14px; }
+  .copy { font-size:12px; padding:4px 10px; background:#e5e7eb; color:var(--ink); float:right; }
+
+/* ---- 静的デモ用に足したもの ---- */
+.demo-bar { display:flex; flex-wrap:wrap; align-items:center; gap:6px 14px; padding:6px 28px; background:#fef3c7; color:#78350f; font-size:12px; line-height:1.5; border-bottom:1px solid #fde68a; }
+.demo-bar strong { font-weight:700; }
+.demo-bar .grow { flex:1; }
+.demo-bar a { color:#1d4ed8; text-decoration:none; white-space:nowrap; }
+.demo-bar a:hover { text-decoration:underline; }
+.demo-bar button { font-size:12px; font-weight:600; padding:3px 10px; border-radius:6px; background:#fff; color:#78350f; border:1px solid #fcd34d; }
+header .badge b { color:#93c5fd; }
+.note { font-size:12px; line-height:1.7; color:var(--muted); background:#f9fafb; border:1px dashed var(--line); border-radius:8px; padding:10px 12px; margin-top:14px; }
+.note b { color:var(--ink); }
+.check { margin-top:12px; font-size:12px; color:var(--muted); }
+.check summary { cursor:pointer; user-select:none; }
+.check ul { margin:8px 0; padding-left:0; list-style:none; }
+.check li { margin:2px 0; }
+.check li::before { content:"✓ "; color:var(--low); font-weight:700; }
+.check pre { white-space:pre-wrap; word-break:break-word; background:#f9fafb; border:1px solid var(--line); border-radius:8px; padding:10px 12px; font-size:11.5px; line-height:1.6; max-height:280px; overflow:auto; margin:6px 0 0; }
+.copy.done { background:#d1fae5; color:var(--low); }
+footer { text-align:center; font-size:12px; color:var(--muted); padding:4px 16px 24px; }
+footer a { color:var(--muted); }
+@media (max-width: 800px) {
+  header { padding:12px 16px; flex-wrap:wrap; gap:8px; }
+  header h1 span { display:block; font-size:13px; }
+  main { grid-template-columns:1fr; padding:14px 12px; gap:14px; }
+  .card { padding:16px 14px; }
+  textarea { height:220px; }
+  .demo-bar { padding:6px 12px; }
+  .row label { line-height:1.5; }
+}

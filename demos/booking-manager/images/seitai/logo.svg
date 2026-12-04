@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="ひだまり整体院">
+  <circle cx="24" cy="24" r="22" fill="#fdf1e6"/>
+  <circle cx="24" cy="20" r="7" fill="#f4a261"/>
+  <g stroke="#f4a261" stroke-width="2" stroke-linecap="round">
+    <path d="M24 7v3M12 11l2 2M36 11l-2 2M8 20h3M37 20h3"/>
+  </g>
+  <path d="M10 36c5-5 9-7 14-7s9 2 14 7" fill="none" stroke="#2a9d8f" stroke-width="3" stroke-linecap="round"/>
+</svg>

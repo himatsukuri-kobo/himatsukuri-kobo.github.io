@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>問い合わせアシスタント（デモ） | ひまつくり工房</title>
+<meta name="description" content="問い合わせメールをカテゴリと緊急度に振り分け、返信の下書きを作るツールのデモ（お試しモード・ブラウザだけで動きます）。制作: ひまつくり工房">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="demo-bar">
+  <span><strong>デモ</strong>：データは保存されません（読み直すと元に戻ります）</span>
+  <button type="button" id="resetDemo">最初の状態に戻す</button>
+  <span class="grow"></span>
+  <a href="https://himatsukuri-kobo.github.io/#works">← ポートフォリオ</a>
+  <a href="https://github.com/himatsukuri-kobo/inquiry-assistant" target="_blank" rel="noopener">ソースコード（GitHub）</a>
+</div>
+<header>
+  <h1>問い合わせアシスタント <span style="font-weight:400;opacity:.7">— 分類と返信の下書き</span></h1>
+  <span class="badge" title="AI は呼ばず、サンプルには決まった結果、それ以外はキーワードで判定します">お試しモード（AI 未接続） · モード: <b>mock</b></span>
+</header>
+<main>
+  <section class="card">
+    <h2>① 問い合わせ</h2>
+    <select id="sample">
+      <option value="">サンプルから選ぶ（すべて架空の問い合わせです）</option>
+    </select>
+    <div style="height:10px"></div>
+    <textarea id="text" placeholder="問い合わせメールの本文を貼り付けてください"></textarea>
+    <div class="row">
+      <label><input type="checkbox" id="mask" checked> AI に送る前にメール・電話番号などを伏せる</label>
+    </div>
+    <div class="row">
+      <input type="text" id="maskWords" placeholder="ほかに伏せる言葉（名前・店名など。カンマ区切り）">
+    </div>
+    <button id="run">分類して下書きを作る</button>
+    <p class="note"><b>このデモはお試しモードで動いています。</b>AI には何も送りません。同梱のサンプル10件には決まった結果を返し、自分で書いた文はキーワードで簡単に判定します（精度は低めです）。<br>
+      実際の導入では、Claude API（お客さんの会社のキー）か、お客さん自身の Claude Code（<code>claude -p</code>）で判定と下書きを作ります。出力の形の検証・やり直し・伏せ字の処理は、このデモと同じものが動きます。</p>
+  </section>
+  <section class="card" id="out">
+    <h2>② 結果</h2>
+    <p class="empty">左で問い合わせを選ぶか貼り付けて、ボタンを押してください。</p>
+  </section>
+</main>
+<footer>制作: ひまつくり工房 · 実績用デモ（問い合わせはすべて架空です）</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,108 @@
+/* フォーム振り分けデモだけで使う見た目 */
+/* ---- 左: フォーム風の画面（汎用のデザイン） ---- */
+.sk-left { background: #efeaf6; }
+.fr-left { padding: 12px 12px 24px; max-width: 640px; margin: 0 auto; }
+.fr-samplebar { position: sticky; top: -12px; z-index: 2; margin: -12px -12px 10px; padding: 10px 12px; background: rgba(239,234,246,.96); border-bottom: 1px solid #ddd3ea; }
+.fr-sample { width: 100%; border: 0; border-radius: 8px; padding: 10px 12px; background: #5b3e96; color: #fff; font-weight: 700; font-size: 14px; cursor: pointer; box-shadow: 0 1px 3px rgba(0,0,0,.2); }
+.fr-sample:hover { background: #4b3180; }
+.fr-sample-note { font-size: 11.5px; color: #5b4a75; margin-top: 5px; text-align: center; }
+.fr-card { background: #fff; border: 1px solid #dadce0; border-radius: 8px; padding: 14px 16px; margin-bottom: 10px; }
+.fr-card.bad { border-color: #d93025; }
+.fr-head { border-top: 8px solid #5b3e96; }
+.fr-title { font-size: 22px; line-height: 1.3; margin-bottom: 6px; }
+.fr-desc { font-size: 13px; color: #3c4043; line-height: 1.6; }
+.fr-reqnote { font-size: 12px; color: #d93025; margin-top: 10px; }
+.fr-q { display: flex; flex-direction: column; gap: 8px; }
+.fr-label { font-size: 14.5px; color: #202124; }
+.fr-req { color: #d93025; }
+.fr-q input[type=text], .fr-q input[type=tel], .fr-q textarea {
+  border: 0; border-bottom: 1px solid #c4c7c5; padding: 6px 0; outline: 0; font-size: 14px; background: transparent; width: 100%; resize: vertical; line-height: 1.5;
+}
+.fr-q input:focus, .fr-q textarea:focus { border-bottom: 2px solid #5b3e96; }
+.fr-err { font-size: 12px; color: #d93025; }
+.fr-radios { display: flex; flex-direction: column; gap: 8px; }
+.fr-radio { display: flex; align-items: center; gap: 10px; font-size: 14px; cursor: pointer; }
+.fr-radio input { width: 18px; height: 18px; accent-color: #5b3e96; margin: 0; }
+.fr-actions { display: flex; justify-content: space-between; align-items: center; margin-top: 4px; }
+.fr-submit { background: #5b3e96; color: #fff; border: 0; border-radius: 4px; padding: 9px 24px; font-size: 14px; font-weight: 700; cursor: pointer; }
+.fr-submit:disabled { opacity: .6; }
+.fr-clear { background: none; border: 0; color: #5b3e96; font-size: 13.5px; cursor: pointer; }
+.fr-form.fr-filled .fr-card { animation: fr-fill .9s ease; }
+@keyframes fr-fill { 0%, 40% { box-shadow: 0 0 0 3px rgba(253,230,138,.9); } 100% { box-shadow: none; } }
+.fr-foot { font-size: 11.5px; color: #6b5f80; line-height: 1.6; margin-top: 8px; }
+.fr-link { background: none; border: 0; color: #5b3e96; text-decoration: underline; padding: 8px 0 0; cursor: pointer; font-size: 13.5px; }
+.fr-what-title { font-weight: 700; font-size: 15px; margin-bottom: 8px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.fr-what dl { display: grid; grid-template-columns: 7.2em 1fr; gap: 7px 10px; margin: 0; font-size: 13px; align-items: baseline; }
+.fr-what dt { color: #5f6368; }
+.fr-what dd { margin: 0; display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: baseline; word-break: break-all; }
+.fr-what p { font-size: 13px; line-height: 1.6; margin: 6px 0 0; }
+.fr-what .mono { font-family: Menlo, Consolas, monospace; }
+.fr-why { font-size: 11.5px; color: #5f6368; }
+.fr-small { font-size: 12.5px; }
+.fr-warn { color: #9a3412; font-weight: 700; }
+.fr-what-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+.fr-pre { white-space: pre-wrap; word-break: break-all; font-size: 12px; line-height: 1.55; background: #f8f9fa; border: 1px solid #e0e0e0; border-radius: 6px; padding: 10px; max-height: 60vh; overflow: auto; margin: 0; }
+
+/* ---- 状態のチップ（受付一覧の上） ---- */
+.fr-chip { display: inline-block; padding: 1px 8px; border-radius: 999px; font-size: 11.5px; font-weight: 700; background: rgba(0,0,0,.06); white-space: nowrap; }
+.fr-chip.st-未対応 { background: #fff8e1; border: 1px solid #f2d27a; }
+.fr-chip.st-対応中 { background: #e3f2fd; border: 1px solid #9cc7ef; }
+.fr-chip.st-完了 { background: #e8f5e9; border: 1px solid #a5d6a7; }
+.fr-chip.st-重複 { background: #eeeeee; border: 1px solid #ccc; }
+.fr-chip.late { background: #f8d7da; border: 1px solid #e8a3aa; color: #a50e0e; }
+.fr-chip.pri-高 { background: #fde2e1; color: #c62828; }
+.fr-chip.pri-中 { background: #fff1c2; color: #7b5800; }
+.fr-chip.ch { background: #e8f0fe; color: #174ea6; }
+.fr-chip.test { background: #fff3cd; color: #6b4f00; }
+.fr-chip.ok { background: #e6f4ea; color: #137333; }
+.fr-sum { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; width: 100%; }
+.fr-sum-hint { margin-left: auto; color: #5f6368; font-size: 12px; }
+.fr-stafftop { display: flex; flex-direction: column; gap: 6px; color: #5f6368; }
+.fr-rr { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+
+/* ---- 右: Slack風（docs/mockups/01-slack-message.html と同じ見た目） ---- */
+.fr-slack { background: #fff; min-height: 100%; color: #1d1c1d; }
+.fr-slack .top, .fr-cw .top { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 10px 14px; border-bottom: 1px solid #e3e3e3; position: sticky; top: 0; background: #fff; z-index: 1; flex-wrap: wrap; }
+.fr-slack .channel { font-weight: 800; font-size: 15px; }
+.fr-slack .day { text-align: center; font-size: 11.5px; font-weight: 700; color: #616061; margin: 10px 0 2px; }
+.fr-slack .msg, .fr-cw .msg { display: flex; gap: 10px; padding: 10px 14px; }
+.fr-slack .msg.fresh { animation: fr-new 2s ease; }
+.fr-cw .msg.fresh { animation: fr-new 2s ease; }
+@keyframes fr-new { 0%, 30% { background: #fff8d6; } 100% { background: transparent; } }
+.fr-slack .avatar { flex: 0 0 34px; height: 34px; border-radius: 8px; background: #2f6f5e; color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center; font-size: 15px; }
+.fr-slack .body, .fr-cw .body { flex: 1; min-width: 0; }
+.fr-slack .meta { font-size: 13.5px; margin-bottom: 3px; }
+.fr-slack .name { font-weight: 800; }
+.fr-slack .app { font-size: 9.5px; background: #e8e8e8; color: #616061; padding: 1px 4px; border-radius: 3px; margin: 0 6px; vertical-align: 2px; }
+.fr-slack .time { font-size: 11.5px; color: #616061; }
+.fr-slack .card { border-left: 4px solid #d6d6d6; padding: 2px 0 2px 12px; font-size: 13px; line-height: 1.55; margin-bottom: 6px; }
+.fr-slack .b-header { font-size: 15px; font-weight: 800; margin: 2px 0 6px; }
+.fr-slack .b-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 16px; margin-bottom: 8px; word-break: break-all; }
+.fr-slack .b-section { margin-bottom: 8px; }
+.fr-slack .quote { border-left: 4px solid #ddd; padding-left: 10px; color: #333; margin-top: 2px; }
+.fr-slack .b-context { font-size: 11.5px; color: #616061; margin: 4px 0 6px; }
+.fr-slack .b-actions { margin: 2px 0 6px; }
+.fr-slack .btn { display: inline-block; font-size: 12.5px; font-weight: 700; padding: 5px 12px; border-radius: 6px; border: 1px solid #ccc; background: #fff; cursor: pointer; }
+.fr-slack .btn.primary { background: #007a5a; color: #fff; border-color: #007a5a; }
+.fr-slack .btn.danger { background: #c4314b; color: #fff; border-color: #c4314b; }
+.fr-slack .mention { background: #e8f5fa; color: #1264a3; border-radius: 3px; padding: 0 3px; }
+.fr-slack .dot { display: inline-block; width: 11px; height: 11px; border-radius: 50%; margin-right: 5px; vertical-align: -1px; }
+.fr-slack .warn { display: inline-block; width: 14px; height: 14px; line-height: 14px; text-align: center; border-radius: 3px; background: #ecb22e; color: #fff; font-weight: 800; font-size: 10px; margin-right: 4px; }
+
+/* ---- 右: Chatwork風（docs/mockups/02-chatwork-message.html と同じ見た目） ---- */
+.fr-cw { background: #fff; min-height: 100%; color: #23313f; }
+.fr-cw .top { background: #f3f6f8; border-bottom-color: #dde3e8; }
+.fr-cw .room { font-weight: 700; font-size: 15px; }
+.fr-cw .msg { border-bottom: 1px solid #eef1f4; padding: 12px 14px; }
+.fr-cw .avatar { flex: 0 0 36px; height: 36px; border-radius: 50%; background: #c8522a; color: #fff; font-weight: 800; display: flex; align-items: center; justify-content: center; font-size: 15px; }
+.fr-cw .meta { display: flex; justify-content: space-between; gap: 6px; font-size: 11.5px; color: #6b7a88; margin-bottom: 5px; flex-wrap: wrap; }
+.fr-cw .name { font-weight: 700; color: #23313f; font-size: 13px; }
+.fr-cw .text { font-size: 13px; line-height: 1.65; margin-bottom: 6px; word-break: break-all; }
+.fr-cw .to { margin-bottom: 5px; }
+.fr-cw .to-chip { display: inline-block; font-size: 10.5px; font-weight: 800; background: #2a9d8f; color: #fff; border-radius: 3px; padding: 0 6px; margin-right: 6px; vertical-align: 1px; }
+.fr-cw .info { border: 1px solid #c9d6e2; border-radius: 4px; overflow: hidden; }
+.fr-cw .info-title { background: #eaf1f7; padding: 5px 10px; font-weight: 700; border-bottom: 1px solid #c9d6e2; }
+.fr-cw .i { display: inline-block; width: 16px; height: 16px; line-height: 16px; text-align: center; border-radius: 50%; background: #4a90c2; color: #fff; font-size: 10.5px; font-style: italic; font-family: Georgia, serif; margin-right: 7px; vertical-align: 1px; }
+.fr-cw .info-body { padding: 7px 10px; }
+.fr-cw .info-body hr { border: 0; border-top: 1px solid #dfe6ec; margin: 6px 0; }
+.fr-cw .link { color: #2f6fb0; text-decoration: underline; }
