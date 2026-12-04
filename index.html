@@ -497,13 +497,21 @@
       const data = Object.fromEntries(new FormData(form)); data.page = location.href;
       btn.disabled = true; btn.classList.add('is-sending'); label.textContent = '送信中…';
       say('送信しています。数秒かかることがあります…');
-      const ctrl = new AbortController();
       const slow = setTimeout(() => say('送信しています。少し時間がかかっています。このままお待ちください…'), 8000);
-      const timer = setTimeout(() => ctrl.abort(), 60000);
+      const ctrl = new AbortController(); const timer = setTimeout(() => ctrl.abort(), 30000);
       try {
-        // text/plain で送ると事前確認（preflight）なしで送れて、Google の返事（JSON）も読める
-        const res = await fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(data), signal: ctrl.signal });
-        const out = await res.json().catch(() => ({ ok: false }));
+        let out;
+        try {
+          const res = await fetch(endpoint, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(data), signal: ctrl.signal, cache: 'no-store' });
+          out = await res.json().catch(() => ({ ok: false }));
+        } catch (err) {
+          // Google が混んでいると、受け付けは済んでいても返事だけが遅れることがある。送り直すと二重になるので、確認メールを見てもらう
+          if (err.name === 'AbortError') {
+            say('返事が届くまでに時間がかかっています。送信は届いていることが多いので、数分のうちに受け付けのメールが届くかご確認ください。届かないときは、メールか LINE でご連絡ください。', 'error');
+            return;
+          }
+          throw err;
+        }
         if (!out.ok) {
           say((out.error || '送信できませんでした。') + ' うまくいかないときは、メールか LINE でご連絡ください。', 'error');
           return;
@@ -517,7 +525,7 @@
         console.error(err);
         say('送信できませんでした。通信の状態を確かめて、もう一度お試しください。うまくいかないときは、メールか LINE でご連絡ください。', 'error');
       } finally {
-        clearTimeout(timer); clearTimeout(slow); btn.disabled = false; btn.classList.remove('is-sending'); label.textContent = '送信する';
+        clearTimeout(slow); clearTimeout(timer); btn.disabled = false; btn.classList.remove('is-sending'); label.textContent = '送信する';
       }
     });
   </script>
