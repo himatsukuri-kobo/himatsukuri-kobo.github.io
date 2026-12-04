@@ -21,6 +21,7 @@
       <nav class="nav-links" aria-label="ページ内">
         <a href="#menu">できること</a>
         <a href="#works">作品</a>
+        <a href="#cost">サーバー費用</a>
         <a href="#flow">進め方</a>
         <a href="#faq">よくある質問</a>
       </nav>
@@ -92,6 +93,24 @@
           <p>よくある質問への自動返信、予約の前日リマインド</p>
           <span class="bento-foot"><span class="price">3万円〜</span><span class="count">作品 1件 →</span></span>
         </a>
+        <div class="bento-card bento-consult reveal">
+          <div class="consult-head">
+            <span class="label">05 — SPOT CONSULTING</span>
+            <span class="badge-new">エンジニアでない方へ</span>
+          </div>
+          <div class="consult-body">
+            <div>
+              <h3>AI 導入のスポット相談</h3>
+              <p>エンジニアではないけれど、AI を使って仕事の仕組みを入れたい方に。60分（オンライン通話 または チャット）。</p>
+              <ul class="consult-items"><li>いまの業務をうかがい、AI や自動化で楽になるところを一緒に洗い出す</li><li>ChatGPT・Claude・既製のサービス・作る、のどれが合うかを整理</li><li>かかる費用（月額・利用料・作る場合の目安）と、注意点（情報の扱い）をお伝え</li><li>相談のあとに、次にやることをまとめたメモをお送り</li></ul>
+            </div>
+            <div class="consult-side">
+              <span class="price">5,000円〜</span>
+              <span class="small muted">価格は調整中</span>
+              <a class="pill pill-dark" href="#contact" data-topic="AI 導入のスポット相談">相談を申し込む</a>
+            </div>
+          </div>
+        </div>
         </div>
       </div>
     </section>
@@ -238,6 +257,43 @@
       </div>
     </section>
 
+
+    <!-- サーバー費用をおさえる作り -->
+    <section id="cost" class="section">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker">Low running cost</p>
+          <h2 class="display-2">サーバー費用は、<br>できるだけかけない。</h2>
+          <p class="muted">作ったあとに毎月かかる費用を小さくするのが基本方針です。お客さまがすでに使っているサービスを活かし、使われていない時間はお金がかからない仕組みを選びます。</p>
+        </div>
+        <div class="tiers">
+          <article class="tier reveal">
+            <p class="tier-cost"><span>月</span>0<small>円〜</small></p>
+            <h3>スプレッドシート＋自動処理</h3>
+            <p>Google スプレッドシートと Google Apps Script で動かします。サーバーは借りません。</p>
+            <ul><li>売上日報の週報</li><li>見積書・請求書</li><li>フォームの自動仕分け</li></ul>
+          </article>
+          <article class="tier tier-main reveal">
+            <p class="tier-cost"><span>月</span>0<small>〜数百円</small></p>
+            <h3>使った分だけのクラウド</h3>
+            <p>使われていない時間は止まり、動いた分だけ払う仕組み（サーバーレス）に置きます。小さなお店の予約・在庫なら、無料枠の範囲で収まることも多いです。</p>
+            <ul><li>予約管理・在庫管理</li><li>LINE 自動応答</li><li>ホームページ（静的サイトは0円）</li></ul>
+          </article>
+          <article class="tier reveal">
+            <p class="tier-cost"><span>月</span>数千円<small>〜</small></p>
+            <h3>常に動く小さなサーバー</h3>
+            <p>多くの人が一日中使う管理画面や、すぐに返事が要る仕組みのときだけ選びます。</p>
+            <ul><li>大人数で使う業務システム</li><li>常に動かす連携処理</li></ul>
+          </article>
+        </div>
+        <div class="cost-notes reveal">
+          <div><h3>AI の利用料</h3><p>使った分だけの料金です。月の上限を決めておき、使いすぎを防ぎます。個人のお客さまには、ご自身の Claude の契約で動く形も選べます。</p></div>
+          <div><h3>いま使っているものを活かす</h3><p>Google Workspace・LINE・Slack・Chatwork など、すでにお持ちのサービスの上に作り、新しい契約を増やしません。</p></div>
+          <div><h3>費用は先にお見積もり</h3><p>作る前に、毎月かかる費用の目安もお出しします。クラウドの料金や無料枠の条件は変わることがあるので、そのときの最新の条件で確かめます。</p></div>
+        </div>
+      </div>
+    </section>
+
     <!-- 進め方 -->
     <section id="flow" class="section">
       <div class="wrap">
@@ -245,11 +301,34 @@
           <p class="kicker">How we work</p>
           <h2 class="display-2">進め方</h2>
         </div>
-        <ol class="steps">
-          <li class="reveal"><span class="step-no">01</span><h3>ご相談</h3><p>今の作業のしかたと、困っていることをメッセージで教えてください。</p></li>
-          <li class="reveal"><span class="step-no">02</span><h3>お見積もり</h3><p>作るものの範囲・金額・納期を、文章でお出しします（無料）。</p></li>
-          <li class="reveal"><span class="step-no">03</span><h3>開発</h3><p>週に1回、途中の画面をお見せします。直したいところはその場で。</p></li>
-          <li class="reveal"><span class="step-no">04</span><h3>納品</h3><p>使い方の説明と手順書つき。納品後の不具合は無料で直します。</p></li>
+        <ol class="flow">
+          <li class="flow-step reveal">
+            <span class="flow-no">01</span>
+            <h3>ご相談</h3>
+            <p>いまの作業のしかたと、困っていることを教えてください。</p>
+            <span class="flow-tag">無料・チャットで</span>
+          </li>
+          <li class="flow-arrow" aria-hidden="true"><svg viewBox="0 0 48 24"><path d="M2 12h40M34 4l8 8-8 8"/></svg></li>
+          <li class="flow-step reveal">
+            <span class="flow-no">02</span>
+            <h3>お見積もり</h3>
+            <p>作るものの範囲・金額・納期・毎月の費用を、文章でお出しします。</p>
+            <span class="flow-tag">無料・2〜3日</span>
+          </li>
+          <li class="flow-arrow" aria-hidden="true"><svg viewBox="0 0 48 24"><path d="M2 12h40M34 4l8 8-8 8"/></svg></li>
+          <li class="flow-step reveal">
+            <span class="flow-no">03</span>
+            <h3>開発</h3>
+            <p>週に1回、途中の画面をお見せします。直したいところはその場で。</p>
+            <span class="flow-tag">週1回の確認</span>
+          </li>
+          <li class="flow-arrow" aria-hidden="true"><svg viewBox="0 0 48 24"><path d="M2 12h40M34 4l8 8-8 8"/></svg></li>
+          <li class="flow-step flow-last reveal">
+            <span class="flow-no">04</span>
+            <h3>納品・サポート</h3>
+            <p>使い方の説明と手順書つき。納品後の不具合は無料で直します。</p>
+            <span class="flow-tag">手順書つき</span>
+          </li>
         </ol>
       </div>
     </section>
@@ -273,15 +352,49 @@
 
     <!-- ご相談 -->
     <section id="contact" class="cta">
-      <div class="wrap">
-        <img class="cta-logo reveal" src="images/logo.svg" alt="" width="72" height="72">
-        <h2 class="display-2 reveal">まずは、いまの手作業を<br>聞かせてください。</h2>
-        <p class="reveal">ご依頼・ご相談は、次のサービスのメッセージからお願いします。</p>
-        <div class="cta-actions reveal">
-          <span class="pill pill-light is-disabled" aria-disabled="true">ココナラ（準備中）</span>
-          <span class="pill pill-light is-disabled" aria-disabled="true">クラウドワークス（準備中）</span>
-          <a class="pill pill-outline" href="https://github.com/himatsukuri-kobo" target="_blank" rel="noopener">GitHub</a>
+      <div class="wrap contact-grid">
+        <div class="contact-intro">
+          <img class="cta-logo reveal" src="images/logo.svg" alt="" width="64" height="64">
+          <h2 class="display-2 reveal">まずは、<br>いまの手作業を<br>聞かせてください。</h2>
+          <p class="reveal">フォーム・メール・LINE のどれからでも、気軽にご連絡ください。24時間以内にお返事します（平日夜・土日に対応）。</p>
+          <div class="channels reveal">
+          <a class="channel " href="#contact-form">
+            <span class="channel-icon" aria-hidden="true">✎</span>
+            <span><strong>問い合わせフォーム</strong><small>準備中</small></span>
+          </a>
+          <span class="channel" aria-disabled="true">
+            <span class="channel-icon" aria-hidden="true">✉</span>
+            <span><strong>メール</strong><small>準備中</small></span>
+          </span>
+          <span class="channel" aria-disabled="true">
+            <span class="channel-icon channel-line" aria-hidden="true">L</span>
+            <span><strong>LINE 公式アカウント</strong><small>準備中</small></span>
+          </span>
+          </div>
         </div>
+        <form id="contact-form" class="contact-form reveal" data-endpoint="" novalidate>
+          <h3>問い合わせフォーム</h3>
+          <div class="f-row">
+            <label>お名前<span class="req">必須</span><input name="name" autocomplete="name" required maxlength="50"></label>
+            <label>会社名・屋号<span class="opt">任意</span><input name="company" autocomplete="organization" maxlength="80"></label>
+          </div>
+          <label>メールアドレス<span class="req">必須</span><input name="email" type="email" autocomplete="email" required maxlength="100"></label>
+          <label>ご相談の種類
+            <select name="topic">
+              <option>スプレッドシート・Excel の自動化</option>
+              <option>小さな業務 Web ツール</option>
+              <option>AI を使った業務の自動化</option>
+              <option>LINE 連携</option>
+              <option>AI 導入のスポット相談</option>
+              <option>その他・まだ決まっていない</option>
+            </select>
+          </label>
+          <label>ご相談の内容<span class="req">必須</span><textarea name="message" rows="5" required maxlength="2000" placeholder="例）毎週、3つのシートから売上をまとめて報告書を作るのに1時間かかっています。"></textarea></label>
+          <label class="hp" aria-hidden="true">この欄は空のままにしてください<input name="website" tabindex="-1" autocomplete="off"></label>
+          <label class="agree"><input type="checkbox" name="agree" required> いただいた情報は、このご相談への返信のためだけに使います（同意する）</label>
+          <button type="submit" class="pill pill-light">送信する</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
       </div>
     </section>
   </main>
@@ -304,6 +417,35 @@
     const nav = document.querySelector('.nav');
     const onScroll = () => nav.classList.toggle('is-scrolled', window.scrollY > 8);
     onScroll(); window.addEventListener('scroll', onScroll, { passive: true });
+
+    // メールアドレスは、ページの中では分けて持ち、押したときに組み立てる（迷惑メール対策）
+    document.querySelectorAll('.js-mail').forEach(a => a.addEventListener('click', e => {
+      e.preventDefault(); location.href = 'mailto:' + a.dataset.u + '@' + a.dataset.d + '?subject=' + encodeURIComponent('ご相談（ひまつくり工房のサイトから）');
+    }));
+
+    // 「相談を申し込む」から来たら、ご相談の種類を選んでおく
+    const form = document.getElementById('contact-form');
+    document.querySelectorAll('[data-topic]').forEach(a => a.addEventListener('click', () => { form.topic.value = a.dataset.topic; }));
+
+    // 問い合わせフォーム: Google Apps Script（サーバー費0円）に送る
+    form.addEventListener('submit', async e => {
+      e.preventDefault();
+      const status = form.querySelector('.form-status');
+      const endpoint = form.dataset.endpoint;
+      if (!endpoint) { status.textContent = 'フォームは準備中です。お手数ですが、ほかの方法でご連絡ください。'; return; }
+      if (!form.checkValidity()) { form.reportValidity(); return; }
+      if (form.website.value) return; // ボット対策（人には見えない欄）
+      const data = Object.fromEntries(new FormData(form));
+      data.page = location.href;
+      const btn = form.querySelector('button'); btn.disabled = true; status.textContent = '送信しています…';
+      try {
+        // text/plain で送ると、事前の確認（プリフライト）なしで Apps Script に届く
+        await fetch(endpoint, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(data) });
+        form.reset(); status.textContent = '送信しました。確認のメールをお送りします。24時間以内にお返事します。';
+      } catch {
+        status.textContent = '送信できませんでした。時間をおいて、もう一度お試しください。';
+      } finally { btn.disabled = false; }
+    });
 
     // 作品の絞り込み（JavaScript がなくても全部表示される）
     const chips = document.querySelectorAll('.filters .chip');

@@ -191,3 +191,95 @@ details p { padding: 0 40px 26px 0; color: var(--ink-2); font-size: .95rem; }
 }
 
 .work-actions { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+
+/* ---------- AI 導入のスポット相談（ベントの最後、横いっぱい） ---------- */
+.bento-consult { background: var(--ink); color: var(--bg); border-color: var(--ink); min-height: 0; }
+.bento-consult:hover { transform: none; box-shadow: none; }
+.bento-consult::after { opacity: .5; background: radial-gradient(circle, rgba(185, 119, 43, .45), transparent 70%); width: 320px; height: 320px; right: -80px; top: -120px; }
+.bento-consult .label, .bento-consult .small { color: #b5aea2; }
+.bento-consult p { color: #d9d3c7; }
+.consult-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.badge-new { font-size: .72rem; font-weight: 700; padding: .25em .8em; border-radius: 999px; background: var(--accent); color: #fff; white-space: nowrap; }
+.consult-body { display: grid; gap: 24px; position: relative; z-index: 1; }
+.consult-items { list-style: none; padding: 0; margin: 16px 0 0; display: grid; gap: 8px; font-size: .9rem; color: #e9e4da; }
+.consult-items li { padding-left: 22px; position: relative; }
+.consult-items li::before { content: ""; position: absolute; left: 0; top: .8em; width: 12px; height: 1px; background: var(--accent); }
+.consult-side { display: flex; flex-direction: column; gap: 10px; align-items: flex-start; justify-content: flex-end; }
+.consult-side .price { font-family: var(--serif); font-size: 2.4rem; line-height: 1; }
+.consult-side .pill-dark { background: var(--bg); color: var(--ink); }
+.consult-side .pill-dark:hover { background: #fff; }
+
+/* ---------- サーバー費用 ---------- */
+.tiers { display: grid; gap: 14px; }
+.tier { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 30px; display: flex; flex-direction: column; gap: 12px; }
+.tier-main { border-color: var(--accent); box-shadow: 0 24px 60px -40px rgba(185, 119, 43, .6); position: relative; }
+.tier-main::before { content: "いちばん多い形"; position: absolute; top: -12px; left: 24px; font-size: .72rem; font-weight: 700; background: var(--accent); color: #fff; padding: .2em .8em; border-radius: 999px; }
+.tier-cost { font-family: var(--serif); font-size: 3rem; line-height: 1; display: flex; align-items: baseline; gap: 6px; }
+.tier-cost span { font-family: var(--sans); font-size: .9rem; color: var(--muted); }
+.tier-cost small { font-family: var(--sans); font-size: 1rem; color: var(--ink-2); }
+.tier h3 { font-family: var(--serif); font-weight: 500; font-size: 1.35rem; }
+.tier p { color: var(--ink-2); font-size: .92rem; }
+.tier ul { list-style: none; padding: 14px 0 0; margin: auto 0 0; border-top: 1px solid var(--line); display: grid; gap: 6px; font-size: .86rem; color: var(--ink-2); }
+.tier ul li::before { content: "▸ "; color: var(--accent); }
+.cost-notes { display: grid; gap: 24px; margin-top: 40px; padding-top: 32px; border-top: 1px solid var(--line-2); }
+.cost-notes h3 { font-size: 1rem; margin-bottom: 6px; }
+.cost-notes p { color: var(--ink-2); font-size: .9rem; }
+
+/* ---------- 進め方（矢印でつなぐ） ---------- */
+.flow { list-style: none; padding: 0; margin: 0; display: grid; gap: 0; }
+.flow-step { position: relative; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px 26px; display: grid; gap: 10px; align-content: start; transition: transform .35s var(--ease), box-shadow .35s var(--ease), border-color .3s; }
+.flow-step:hover { transform: translateY(-4px); border-color: var(--line-2); box-shadow: 0 24px 50px -32px rgba(25, 23, 20, .4); }
+.flow-no { font-family: var(--serif); font-size: 2.6rem; line-height: 1; color: transparent; -webkit-text-stroke: 1px var(--accent); }
+.flow-step h3 { font-family: var(--serif); font-weight: 500; font-size: 1.45rem; }
+.flow-step p { color: var(--ink-2); font-size: .9rem; }
+.flow-tag { justify-self: start; margin-top: 6px; font-size: .74rem; font-weight: 700; padding: .3em .9em; border-radius: 999px; background: var(--accent-soft); color: #7a4c16; }
+.flow-last { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.flow-last p { color: #d9d3c7; }
+.flow-last .flow-tag { background: var(--accent); color: #fff; }
+.flow-arrow { display: grid; place-items: center; height: 44px; }
+.flow-arrow svg { width: 40px; height: 20px; transform: rotate(90deg); fill: none; stroke: var(--accent); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.js .flow-arrow svg path:first-child { stroke-dasharray: 40; stroke-dashoffset: 40; animation: draw 1.6s var(--ease) infinite; }
+@keyframes draw { 50% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -40; } }
+
+/* ---------- ご相談 ---------- */
+.cta .contact-grid { display: grid; gap: 48px; text-align: left; justify-items: stretch !important; align-items: start; }
+.cta .contact-intro { display: grid; gap: 22px; justify-items: start; }
+.channels { display: grid; gap: 10px; width: 100%; max-width: 460px; }
+.channel { display: flex; align-items: center; gap: 14px; padding: 14px 18px; border-radius: 14px; border: 1px solid rgba(245, 243, 238, .16); background: rgba(245, 243, 238, .04); color: var(--bg); text-decoration: none; transition: background .2s, border-color .2s, transform .2s var(--ease); }
+.channel span:last-child { display: grid; line-height: 1.5; }
+.channel small { color: #a9a296; font-size: .78rem; }
+.channel.is-ready:hover { background: rgba(245, 243, 238, .1); border-color: rgba(245, 243, 238, .35); transform: translateX(4px); }
+.channel[aria-disabled="true"] { opacity: .55; }
+.channel-icon { width: 38px; height: 38px; border-radius: 10px; display: grid; place-items: center; background: rgba(245, 243, 238, .1); font-size: 1.1rem; flex: none; }
+.channel-line { background: #06c755; color: #fff; font-weight: 800; font-family: var(--sans); }
+.contact-form { background: var(--bg); color: var(--ink); border-radius: 22px; padding: 30px; display: grid; gap: 14px; box-shadow: 0 40px 80px -40px rgba(0, 0, 0, .6); }
+.contact-form h3 { font-family: var(--serif); font-weight: 500; font-size: 1.5rem; margin-bottom: 4px; }
+.contact-form label { display: block; font-size: .85rem; font-weight: 600; }
+.contact-form label > input, .contact-form label > select, .contact-form label > textarea { display: block; margin-top: 6px; }
+.contact-form input, .contact-form select, .contact-form textarea { font: inherit; font-weight: 400; font-size: 16px; padding: .7em .9em; border: 1px solid var(--line-2); border-radius: 10px; background: var(--surface); color: var(--ink); width: 100%; }
+.contact-form input:focus, .contact-form select:focus, .contact-form textarea:focus { outline: 3px solid rgba(185, 119, 43, .25); border-color: var(--accent); }
+.contact-form .req, .contact-form .opt { font-size: .68rem; margin-left: 6px; padding: .1em .5em; border-radius: 4px; font-weight: 700; }
+.contact-form .req { background: #f6dede; color: #9b2c2c; }
+.contact-form .opt { background: var(--bg-2); color: var(--muted); }
+.contact-form .f-row { display: grid; gap: 14px; }
+.contact-form .agree { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; color: var(--ink-2); }
+.contact-form .agree input { width: 18px; height: 18px; margin-top: 3px; accent-color: var(--accent); flex: none; }
+.contact-form button { justify-self: start; background: var(--ink); color: var(--bg); border: 0; cursor: pointer; font: inherit; font-weight: 700; }
+.contact-form button:disabled { opacity: .6; cursor: wait; }
+.form-status { font-size: .88rem; color: var(--ink-2); min-height: 1.4em; }
+.hp { position: absolute !important; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+@media (min-width: 820px) {
+  .nav-links { gap: 22px; }
+  .bento-consult { grid-column: 1 / -1; }
+  .consult-body { grid-template-columns: 2fr 1fr; align-items: end; }
+  .consult-side { align-items: flex-end; text-align: right; }
+  .tiers { grid-template-columns: repeat(3, 1fr); }
+  .cost-notes { grid-template-columns: repeat(3, 1fr); }
+  .flow { grid-template-columns: 1fr 56px 1fr 56px 1fr 56px 1fr; align-items: stretch; }
+  .flow-arrow { height: auto; }
+  .flow-arrow svg { transform: none; }
+  .cta .contact-grid { grid-template-columns: 1fr 1.1fr; gap: 64px; }
+  .contact-form .f-row { grid-template-columns: 1fr 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { .js .flow-arrow svg path:first-child { animation: none; stroke-dashoffset: 0; } }
